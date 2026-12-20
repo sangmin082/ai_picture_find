@@ -39,9 +39,12 @@ struct GameView: View {
                 .foregroundStyle(Theme.ink)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.top, 6)
+            // The footer is sized first, then the grid takes what is left.
             grid
+                .layoutPriority(0.5)
             Spacer(minLength: 0)
             footer
+                .layoutPriority(1)
         }
         .padding(.horizontal, 20)
         .padding(.bottom, 12)
@@ -124,19 +127,26 @@ struct GameView: View {
         .animation(.default, value: engine.score)
     }
 
+    /// Two rows of two. Plain stacks (not a lazy grid) so the tiles shrink to
+    /// whatever height is left on small screens instead of pushing the footer out.
     private var grid: some View {
-        let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
-        return LazyVGrid(columns: columns, spacing: 12) {
-            ForEach(Array(engine.question.images.enumerated()), id: \.element.id) { index, image in
-                TileView(image: image, number: index + 1, state: tileState(index))
-                    .onTapGesture { tapped(index) }
-                    .onLongPressGesture(minimumDuration: 0.3) { showInfo(index) }
-                    .accessibilityElement(children: .ignore)
-                    .accessibilityAddTraits(.isButton)
-                    .accessibilityLabel(Text("그림 \(index + 1)"))
-                    .accessibilityIdentifier(tileIdentifier(index, image))
+        let images = Array(engine.question.images.enumerated())
+        return VStack(spacing: 12) {
+            ForEach(0..<2, id: \.self) { row in
+                HStack(alignment: .top, spacing: 14) {
+                    ForEach(images[(row * 2)..<min(row * 2 + 2, images.count)], id: \.element.id) { index, image in
+                        TileView(image: image, number: index + 1, state: tileState(index))
+                            .onTapGesture { tapped(index) }
+                            .onLongPressGesture(minimumDuration: 0.3) { showInfo(index) }
+                            .accessibilityElement(children: .ignore)
+                            .accessibilityAddTraits(.isButton)
+                            .accessibilityLabel(Text("그림 \(index + 1)"))
+                            .accessibilityIdentifier(tileIdentifier(index, image))
+                    }
+                }
             }
         }
+        .frame(maxWidth: .infinity)
         .id(engine.questionsStarted)
         .transition(.opacity)
         .animation(.easeInOut(duration: 0.2), value: engine.phase)
@@ -330,6 +340,7 @@ struct TileView: View {
             caption
                 .font(.system(size: 11))
                 .lineLimit(1)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 

@@ -67,17 +67,25 @@ jobs:
           xcrun simctl bootstatus "$SIM_UDID" -b
           xcrun simctl status_bar "$SIM_UDID" override --time "9:41" --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
           mkdir -p preview
-          xcrun simctl io "$SIM_UDID" recordVideo --codec h264 --force preview/playthrough.mov &
-          recorder=$!
-          sleep 2
           status=0
+          xcrun simctl terminate "$SIM_UDID" "$APP_ID" 2>/dev/null || true
           xcodebuild test-without-building \
             -project SpotTheAI.xcodeproj -scheme SpotTheAI \
             -destination "platform=iOS Simulator,id=$SIM_UDID" \
             -derivedDataPath build -parallel-testing-enabled NO \
             -only-testing:SpotTheAIUITests/PlaythroughUITests/testPlayThroughAGame \
-            CODE_SIGNING_ALLOWED=NO 2>&1 | tee uitest.log | grep -E "error:|Test Case|TEST|Executed" || true
+            CODE_SIGNING_ALLOWED=NO > uitest.log 2>&1 &
+          runner=$!
+          # Start recording only once the app itself is running, so the video has no home screen.
+          while kill -0 "$runner" 2>/dev/null; do
+            xcrun simctl spawn "$SIM_UDID" launchctl list 2>/dev/null | grep -q "UIKitApplication:$APP_ID\[" && break
+            sleep 0.3
+          done
+          xcrun simctl io "$SIM_UDID" recordVideo --codec h264 --force preview/playthrough.mov &
+          recorder=$!
+          wait "$runner" || true
           kill -INT "$recorder" && wait "$recorder" || true
+          grep -E "error:|Test Case|TEST|Executed" uitest.log || true
           grep -q "TEST EXECUTE SUCCEEDED" uitest.log || status=1
           xcodebuild test-without-building \
             -project SpotTheAI.xcodeproj -scheme SpotTheAI \

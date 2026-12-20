@@ -27,7 +27,7 @@ final class PlaythroughUITests: XCTestCase {
     func testPlayThroughAGame() {
         let start = element("start")
         XCTAssertTrue(start.waitForExistence(timeout: 20))
-        pause(1.5)
+        pause(3.5)  // CI starts recording once the app is up; leave the home screen on view
         start.tap()
 
         // Three correct answers: the score rises and a combo builds.
