@@ -95,7 +95,7 @@ def search_ids(query: str, department: int, tags_only: bool):
             return
 
 
-def accept(obj: dict, tags: set[str]) -> str | None:
+def accept(obj: dict, tags: set[str], forbid: set[str] = frozenset()) -> str | None:
     """Return None if the object qualifies, otherwise the reason it does not."""
     if not obj.get("isPublicDomain"):
         return "not public domain"
@@ -108,6 +108,8 @@ def accept(obj: dict, tags: set[str]) -> str | None:
         return "tag mismatch"
     if obj_tags & EXCLUDE_TAGS:
         return "excluded subject"
+    if obj_tags & forbid:
+        return "off-category subject"
     return None
 
 
@@ -116,6 +118,36 @@ def is_grayscale(img: Image.Image) -> bool:
     small = img.convert("RGB").resize((64, 64)).convert("HSV")
     saturation = small.getchannel("S")
     return sum(saturation.getdata()) / (64 * 64) < MIN_SATURATION
+
+
+def has_flat_corners(img: Image.Image) -> bool:
+    """True when two or more corners are a flat colour: a round or arched panel,
+    or a photo that includes the frame and the wall behind it."""
+    gray = img.convert("L")
+    w, h = gray.size
+    pw, ph = max(4, w // 16), max(4, h // 16)
+    flat = 0
+    for x, y in ((0, 0), (w - pw, 0), (0, h - ph), (w - pw, h - ph)):
+        values = list(gray.crop((x, y, x + pw, y + ph)).getdata())
+        mean = sum(values) / len(values)
+        spread = (sum((v - mean) ** 2 for v in values) / len(values)) ** 0.5
+        # Pure black (a mask around a round panel) or a pale wall or mount.
+        # A dark painted background is flat too, but never this black.
+        if spread < 3.0 and (mean < 6 or mean > 170):
+            flat += 1
+    return flat >= 2
+
+
+def load_excluded() -> set[int]:
+    path = Path(__file__).resolve().parent / "exclude_ids.txt"
+    if not path.exists():
+        return set()
+    ids = set()
+    for line in path.read_text().splitlines():
+        line = line.split("#")[0].strip()
+        if line:
+            ids.add(int(line))
+    return ids
 
 
 def download_image(url: str) -> Image.Image | None:
@@ -130,7 +162,7 @@ def download_image(url: str) -> Image.Image | None:
     w, h = img.size
     if min(w, h) < MIN_SIDE or max(w, h) / min(w, h) > MAX_ASPECT:
         return None
-    if is_grayscale(img):
+    if is_grayscale(img) or has_flat_corners(img):
         return None
     img = img.convert("RGB")
     img.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
@@ -154,19 +186,25 @@ def main() -> int:
     catalog: list[dict] = json.loads(catalog_path.read_text()) if catalog_path.exists() else []
     # Drop entries whose file went missing so they are fetched again.
     catalog = [e for e in catalog if (args.out / e["file"]).exists()]
-    for e in [e for e in catalog if is_grayscale(Image.open(args.out / e["file"]))]:
-        print(f"  - dropping black-and-white image {e['file']}")
-        (args.out / e["file"]).unlink()
-        catalog.remove(e)
+    excluded = load_excluded()
+    for e in list(catalog):
+        img = Image.open(args.out / e["file"])
+        reason = ("hand-excluded" if e["id"] in excluded else
+                  "black-and-white" if is_grayscale(img) else
+                  "flat corners" if has_flat_corners(img) else None)
+        if reason:
+            print(f"  - dropping {e['file']} ({reason})")
+            (args.out / e["file"]).unlink()
+            catalog.remove(e)
     seen = {e["id"] for e in catalog}
-    rejected: set[int] = set()
+    rejected: set[int] = set(excluded)
 
     def save():
         catalog.sort(key=lambda e: (e["category"], e["id"]))
         catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
 
     try:
-        collect(wanted, args, catalog, seen, rejected, save)
+        collect(wanted, args, catalog, seen, rejected, save, excluded)
     except Blocked as e:
         save()
         print(f"stopped: {e}\nThe run is resumable; try again later.", file=sys.stderr)
@@ -177,12 +215,25 @@ def main() -> int:
     return 0
 
 
-def collect(wanted, args, catalog, seen, rejected, save) -> None:
+def collect(wanted, args, catalog, seen, rejected, save, excluded=frozenset()) -> None:
     for cat in wanted:
         spec = CATEGORIES[cat]
         have = sum(1 for e in catalog if e["category"] == cat)
         print(f"[{cat}] have {have}/{args.per_category}")
         (args.out / cat).mkdir(exist_ok=True)
+        # Objects already turned down for this category, kept between runs so a
+        # resumed run does not ask the API about them again. Delete the file after
+        # changing the rules in categories.py.
+        cache_path = args.out / f".rejected-{cat}.json"
+        if cache_path.exists():
+            rejected.update(json.loads(cache_path.read_text()))
+        cat_rejected: set[int] = set(json.loads(cache_path.read_text())) if cache_path.exists() else set()
+
+        def reject(oid: int) -> None:
+            rejected.add(oid)
+            cat_rejected.add(oid)
+            if len(cat_rejected) % 20 == 0:
+                cache_path.write_text(json.dumps(sorted(cat_rejected)))
         done = have >= args.per_category
         # Tag searches first (precise), then free-text queries to fill up.
         searches = [(t, True) for t in sorted(spec["tags"])] + [(q, False) for q in spec["queries"]]
@@ -193,19 +244,19 @@ def collect(wanted, args, catalog, seen, rejected, save) -> None:
                 if done:
                     break
                 for oid in search_ids(query, dept, tags_only):
-                    if oid in seen or oid in rejected:
+                    if oid in seen or oid in excluded or oid in cat_rejected:
                         continue
                     r = get(f"{OBJECT}/{oid}")
                     if r.status_code != 200:
-                        rejected.add(oid)
+                        reject(oid)
                         continue
                     obj = r.json()
-                    if accept(obj, spec["tags"]):
-                        rejected.add(oid)
+                    if accept(obj, spec["tags"], spec.get("forbid", frozenset())):
+                        reject(oid)
                         continue
                     img = download_image(obj["primaryImage"])
                     if img is None:
-                        rejected.add(oid)
+                        reject(oid)
                         continue
                     rel = f"{cat}/{oid}.jpg"
                     img.save(args.out / rel, "JPEG", quality=85, optimize=True)
@@ -233,6 +284,7 @@ def collect(wanted, args, catalog, seen, rejected, save) -> None:
                     if have >= args.per_category:
                         done = True
                         break
+        cache_path.write_text(json.dumps(sorted(cat_rejected)))
         if not done:
             print(f"  ! only {have} found for {cat}", file=sys.stderr)
 

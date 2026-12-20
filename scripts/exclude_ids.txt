@@ -1,0 +1,88 @@
+# Met object IDs rejected by hand: off-category, visible frame or mount, too dark,
+# or a subject unsuited to the app. fetch_human.py skips these and removes them
+# from the catalog. One ID per line; text after # is a note.
+
+435852  # animals: Annibale Carracci, Two Children Teasing a Cat
+435907  # animals: Claude Lorrain (Claude Gellée), Sunrise
+436100  # animals: Gerard David, The Nativity
+436504  # animals: Giotto di Bondone, The Adoration of the Magi
+436516  # animals: Giovanni di ser Giovanni Guidi (called Scheggia), The Triumph of Fame; (reverse) Impresa of
+436545  # animals: Goya (Francisco de Goya y Lucientes), Manuel Osorio Manrique de Zuñiga (1784–1792)
+436570  # animals: El Greco (Domenikos Theotokopoulos), The Adoration of the Shepherds
+436836  # animals: Laurent de La Hyre, Allegory of Music
+436870  # animals: Alexandre-Louis Leloir, Choosing the Dinner
+437157  # animals: Moretto da Brescia (Alessandro Bonvicino), Christ in the Wilderness
+437376  # animals: Giuseppe Recco, A Cat Stealing Fish
+437518  # animals: Théodore Rousseau, A River in a Meadow
+437528  # animals: Peter Paul Rubens, The Holy Family with Saints Francis and Anne and the Infant Saint John t
+437936  # animals: George Frederic Watts, Ariadne
+438128  # animals: Giovanni Battista Tiepolo, The Flight into Egypt
+459069  # animals: David Teniers the Younger, Adam and Eve in Paradise
+435746  # cityscape: François Boucher, Washerwomen
+435877  # cityscape: Paul Cézanne, Mont Sainte-Victoire and the Viaduct of the Arc River Valley
+437189  # cityscape: Pieter Neeffs the Younger, Interior of a Gothic Church at Night
+437246  # cityscape: Giovanni Paolo Panini, Interior of Saint Peter's, Rome
+437548  # cityscape: Jacob van Ruisdael, Mountain Torrent
+437915  # cityscape: Hendrick van Vliet, Interior of the Oude Kerk, Delft
+437973  # cityscape: François Marius Granet, Ponte San Rocco and Waterfalls, Tivoli
+438490  # cityscape: Emanuel de Witte, Interior of the Oude Kerk, Delft
+459034  # cityscape: Francesco Guardi, Capriccio with a Circular Tower, Two Houses, and a Bridge
+435573  # flowers: Jacopo Amigoni, Flora and Zephyr
+436216  # flowers: François Hubert Drouais, Portrait of a Young Woman as a Vestal Virgin
+436946  # flowers: Edouard Manet, The Brioche
+437398  # flowers: Rembrandt (Rembrandt van Rijn), Flora
+437402  # flowers: Rembrandt (Rembrandt van Rijn), Woman with a Pink
+437848  # flowers: Wilhelm Trübner, Rose Hedge
+437984  # flowers: Vincent van Gogh, La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851
+435616  # horses: Bartolomeo degli Erri, Saint Dominic Resuscitating Napoleone Orsini
+435626  # horses: Jean-Frédéric Bazille, Porte de la Reine at Aigues-Mortes
+435707  # horses: Richard Parkes Bonington, Roadside Halt
+436115  # horses: Alexandre-Gabriel Decamps, The Good Samaritan
+436815  # horses: Wilhelm von Kaulbach, Crusaders before Jerusalem
+436945  # horses: Edouard Manet, Mademoiselle V. . . in the Costume of an Espada
+436974  # horses: Jacob Maris, Canal Side
+437251  # horses: Alberto Pasini, A Mosque
+437252  # horses: Alberto Pasini, A Mosque
+437811  # horses: Giovanni Domenico Tiepolo, Allegorical Figure Representing Asia
+437839  # horses: Henri de Toulouse-Lautrec, Émilie
+436069  # interior: Bernardo Daddi, Saint Reparata before the Emperor Decius
+436149  # interior: Edgar Degas, Madame Théodore Gobillard (Yves Morisot, 1838–1893)
+436975  # interior: Matthys Maris, Reverie
+437489  # interior: Juan de Flandes, Christ Appearing to His Mother
+435590  # landscape: Jacques d'Arthois, Family Group in a Landscape
+435756  # landscape: Sébastien Bourdon, A Classical Landscape
+436248  # landscape: Dutch Painter, A Young Woman in a Landscape
+436451  # landscape: Paul Gauguin, Tahitian Landscape
+436594  # landscape: Francesco Guardi, Fantastic Landscape
+436595  # landscape: Francesco Guardi, Fantastic Landscape
+437039  # landscape: Henri Mauperché, Classical Landscape with Figures
+437983  # landscape: Goffredo Wals, A Roman Landscape with Figures
+436950  # mythology: Edouard Manet, The Dead Christ with Angels
+437180  # mythology: Charles Joseph Natoire, The Rebuke of Adam and Eve
+441965  # mythology: Francesco Trevisani, Dead Christ Supported by Angels
+435856  # portrait: Eugène Carrière, Self-Portrait
+436210  # portrait: Gerrit Dou, Self-Portrait
+436521  # portrait: Hugo van der Goes, Portrait of a Man
+437390  # portrait: Rembrandt (Rembrandt van Rijn), Portrait of a Woman
+436445  # seascape: Saturnino Gatti, The Translation of the Holy House of Loreto
+436947  # seascape: Edouard Manet, Boating
+436949  # seascape: Edouard Manet, Copy after Delacroix's "Bark of Dante"
+437988  # seascape: Eugène Boudin, Princess Pauline Metternich (1836–1921) on the Beach
+438952  # seascape: Martinus Rørbye, View from the Citadel Ramparts in Copenhagen by Moonlight
+436531  # still_life: Vincent van Gogh, Peasant Woman Cooking by a Fireplace
+436805  # still_life: Willem Kalf, Still Life with Fruit, Glassware, and a Wanli Bowl
+436976  # still_life: Otto Marseus van Schrieck, Still Life with Poppy, Insects, and Reptiles
+437034  # still_life: Master of the Story of Joseph, Joseph Interpreting the Dreams of His Fellow Prisoners
+435737  # animals: François Boucher, Imaginary Landscape with the Palatine Hill from Campo Vaccino
+435922  # animals: John Constable, Salisbury Cathedral from the Bishop's Grounds
+436011  # animals: Gustave Courbet, The Deer
+437262  # animals: Robert Peake the Elder, Henry Frederick (1594–1612), Prince of Wales, with Sir John Haringt
+437526  # animals: Peter Paul Rubens, A Forest at Dawn with a Deer Hunt
+437586  # animals: Salomon van Ruysdael, A Country Road
+459099  # animals: Jules Dupré, Landscape with Cattle at Limousin
+712013  # animals: Bartolomeo Cavarozzi, Grape Vines and Fruit, with Three Birds
+875634  # flowers: Rachel Ruysch, Rachel Ruysch (1664–1750)
+437084  # horses: Jan Miel, Landscape with a Battle between Two Rams
+437329  # horses: Nicolas Poussin, The Abduction of the Sabine Women
+437891  # horses: Paolo Veronese (Paolo Caliari), Mars and Venus United by Love
+442488  # mythology: Nicolas Poussin, The Agony in the Garden

@@ -6,6 +6,12 @@ Each category has:
   ko / en  - display names used by the app
 """
 
+# Subjects that push a picture out of a category even when the category tag is present
+# (a Nativity with an ox is not an "animals" painting).
+RELIGIOUS = {"Madonna and Child", "Virgin Mary", "Christ", "Saints", "Angels", "Nativity",
+             "Holy Family", "Adoration of the Magi", "Annunciation", "Crucifixion", "Putti"}
+FIGURES = RELIGIOUS | {"Portraits", "Self-portraits", "Men", "Women", "Girls", "Boys", "Children", "Infants"}
+
 CATEGORIES = {
     "portrait": {
         "ko": "초상화", "en": "Portraits",
@@ -16,41 +22,51 @@ CATEGORIES = {
         "ko": "풍경", "en": "Landscapes",
         "queries": ["landscape"],
         "tags": {"Landscapes", "Mountains", "Trees", "Forests"},
+        "forbid": FIGURES | {"Interiors"},
     },
     "still_life": {
         "ko": "정물", "en": "Still Life",
         "queries": ["still life"],
         "tags": {"Still Life", "Fruit", "Food"},
+        "forbid": FIGURES,
     },
     "animals": {
         "ko": "동물", "en": "Animals",
         "queries": ["animals", "dog", "cattle", "cat", "birds", "sheep"],
-        "tags": {"Animals", "Dogs", "Cats", "Cows", "Sheep", "Birds", "Deer", "Bulls", "Goats", "Lions"},
+        "tags": {"Animals", "Dogs", "Cats", "Cows", "Sheep", "Birds", "Deer", "Bulls", "Goats", "Lions",
+                 "Rabbits", "Hares", "Foxes", "Monkeys", "Parrots", "Ducks", "Chickens", "Roosters",
+                 "Swans", "Peacocks", "Donkeys", "Oxen", "Pigs", "Hunting"},
+        "forbid": FIGURES - {"Men"},
     },
     "flowers": {
         "ko": "꽃", "en": "Flowers",
         "queries": ["flowers", "roses", "bouquet"],
         "tags": {"Flowers", "Roses", "Tulips", "Lilies", "Bouquets"},
+        "forbid": RELIGIOUS | {"Portraits", "Self-portraits", "Infants"},
     },
     "seascape": {
         "ko": "바다", "en": "Seascapes",
         "queries": ["seascape", "ships", "boats", "coast"],
         "tags": {"Seascapes", "Ships", "Boats", "Sea", "Beaches", "Harbors", "Coastlines", "Waves"},
+        "forbid": RELIGIOUS | {"Portraits"},
     },
     "cityscape": {
         "ko": "도시와 건축", "en": "Cities & Buildings",
         "queries": ["city view", "street", "architecture", "venice", "paris"],
         "tags": {"Cities", "Streets", "Buildings", "Architecture", "Bridges", "Churches", "Houses", "Canals", "Ruins"},
+        "forbid": RELIGIOUS | {"Portraits", "Interiors"},
     },
     "interior": {
         "ko": "실내", "en": "Interiors",
         "queries": ["interior", "room"],
         "tags": {"Interiors"},
+        "forbid": RELIGIOUS | {"Portraits"},
     },
     "horses": {
         "ko": "말", "en": "Horses",
         "queries": ["horse", "horses", "riding"],
         "tags": {"Horses", "Horse Riding"},
+        "forbid": RELIGIOUS | {"Portraits"},
     },
     "mythology": {
         "ko": "신화와 성서", "en": "Myth & Scripture",

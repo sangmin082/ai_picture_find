@@ -10,9 +10,12 @@ SwiftUI · iOS 17+ · 세로 고정 · 백엔드 없음.
 | `scripts/fetch_human.py` | Met Museum Open Access API에서 퍼블릭 도메인 회화 수집 |
 | `scripts/build_rounds.py` | 사람 그림 3장 + AI 1장을 묶어 `rounds.json` 생성 |
 | `scripts/categories.py` | 10개 카테고리 정의, 기본 힌트 |
+| `scripts/exclude_ids.txt` | 검수에서 제외한 작품 ID (카테고리 불일치, 액자·여백 노출 등) |
 | `content/human/catalog.json` | 수집한 작품의 제목·작가·연도·출처 URL (이미지 원본은 git 제외) |
 | `ai/<카테고리>/` | AI 이미지를 직접 넣는 곳 |
-| `SpotTheAI/` | 앱 소스, 리소스, 테스트 |
+| `SpotTheAI/` | 앱 소스, 리소스, 단위 테스트, UI 테스트 |
+| `fastlane/` | 스토어 문구(ko, en-US), TestFlight 업로드 레인 |
+| `docs/` | AI 이미지 제작 가이드, 출시 체크리스트, 개인정보 처리방침 |
 | `project.yml` | XcodeGen 프로젝트 정의 |
 
 ## 콘텐츠 파이프라인
@@ -49,7 +52,9 @@ open SpotTheAI.xcodeproj
 ```
 
 `.xcodeproj` 와 `Info.plist` 는 `project.yml` 에서 생성되므로 커밋하지 않는다.
-푸시하면 GitHub Actions(`.github/workflows/ios.yml`)가 시뮬레이터 빌드와 테스트를 돌린다.
+푸시하면 GitHub Actions(`.github/workflows/ios.yml`)가 시뮬레이터에서 빌드, 단위 테스트,
+한 판을 실제로 플레이하는 UI 테스트를 돌리고 스크린샷(`screenshots`)과
+앱 미리보기 영상(`preview`)을 아티팩트로 남긴다.
 
 ## 이미지 라이선스
 

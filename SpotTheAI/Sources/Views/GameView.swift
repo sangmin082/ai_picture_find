@@ -306,42 +306,44 @@ struct TileView: View {
     let state: Mark
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 7) {
-            Color.black.opacity(0.08)
-                .aspectRatio(1, contentMode: .fit)
-                .overlay {
-                    if let uiImage = ContentStore.shared.image(named: image.file) {
-                        Image(uiImage: uiImage)
-                            .resizable()
-                            .scaledToFill()
-                    }
+        Color.black.opacity(0.08)
+            .aspectRatio(1, contentMode: .fit)
+            .overlay {
+                if let uiImage = ContentStore.shared.image(named: image.file) {
+                    Image(uiImage: uiImage)
+                        .resizable()
+                        .scaledToFill()
                 }
-                .clipped()
-                .modifier(Hung(border: state == .ai ? Theme.vermilion : Theme.ink.opacity(0.35),
-                               width: state == .ai ? 3 : 0.5))
-                .overlay(alignment: .topTrailing) {
-                    if state == .ai {
-                        Stamp(text: Text(verbatim: "AI"), size: 22)
-                            .padding(10)
-                            .transition(.scale(scale: 1.6).combined(with: .opacity))
-                    }
+            }
+            .clipped()
+            .modifier(Hung(border: state == .ai ? Theme.vermilion : Theme.ink.opacity(0.35),
+                           width: state == .ai ? 3 : 0.5))
+            .overlay(alignment: .topTrailing) {
+                if state == .ai {
+                    Stamp(text: Text(verbatim: "AI"), size: 22)
+                        .padding(10)
+                        .transition(.scale(scale: 1.6).combined(with: .opacity))
                 }
-                .overlay(alignment: .topLeading) {
-                    if state == .wrongPick {
-                        Text("내 선택")
-                            .font(.system(size: 11, weight: .semibold))
-                            .foregroundStyle(Theme.paper)
-                            .padding(.horizontal, 7)
-                            .padding(.vertical, 4)
-                            .background(Theme.ink)
-                    }
+            }
+            .overlay(alignment: .topLeading) {
+                if state == .wrongPick {
+                    Text("내 선택")
+                        .font(.system(size: 11, weight: .semibold))
+                        .foregroundStyle(Theme.paper)
+                        .padding(.horizontal, 7)
+                        .padding(.vertical, 4)
+                        .background(Theme.ink)
                 }
-                .contentShape(Rectangle())
-            caption
-                .font(.system(size: 11))
-                .lineLimit(1)
-                .fixedSize(horizontal: false, vertical: true)
-        }
+            }
+            .contentShape(Rectangle())
+            // The caption hangs in a fixed band under the frame and never widens the tile.
+            .padding(.bottom, 21)
+            .overlay(alignment: .bottomLeading) {
+                caption
+                    .font(.system(size: 11))
+                    .lineLimit(1)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
     }
 
     /// Wall-label line under the frame: a number while playing, the artist once revealed.

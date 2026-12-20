@@ -52,14 +52,6 @@
    },
    "images": [
     {
-     "file": "h_437146.jpg",
-     "isAI": false,
-     "title": "Portrait of a Woman",
-     "artist": "Francesco Montemezzano",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437146"
-    },
-    {
      "file": "h_437000.jpg",
      "isAI": false,
      "title": "Portrait of a Woman",
@@ -68,12 +60,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437000"
     },
     {
-     "file": "h_435615.jpg",
+     "file": "h_436631.jpg",
      "isAI": false,
-     "title": "Portrait of a Man",
-     "artist": "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
-     "date": "shortly after 1497",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435615"
+     "title": "Self-Portrait",
+     "artist": "George Henry Harlow",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436631"
+    },
+    {
+     "file": "h_435581.jpg",
+     "isAI": false,
+     "title": "Portrait of a Young Man",
+     "artist": "Antonello da Messina (Antonello di Giovanni d'Antonio)",
+     "date": "ca. 1470",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435581"
     },
     {
      "isAI": true,
@@ -107,12 +107,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437610"
     },
     {
-     "file": "h_437390.jpg",
+     "file": "h_437146.jpg",
      "isAI": false,
      "title": "Portrait of a Woman",
-     "artist": "Rembrandt (Rembrandt van Rijn)",
-     "date": "1633",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437390"
+     "artist": "Francesco Montemezzano",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437146"
     },
     {
      "isAI": true,
@@ -130,20 +130,20 @@
    },
    "images": [
     {
-     "file": "h_435980.jpg",
+     "file": "h_435779.jpg",
      "isAI": false,
-     "title": "Portrait of a Child",
-     "artist": "Camille Corot",
-     "date": "ca. 1835",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435980"
+     "title": "Portrait of a Woman",
+     "artist": "British Painter",
+     "date": "ca. 1600",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435779"
     },
     {
-     "file": "h_436480.jpg",
+     "file": "h_436258.jpg",
      "isAI": false,
-     "title": "Portrait of a Man",
-     "artist": "German (Nuremberg) Painter",
-     "date": "1491",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436480"
+     "title": "Self-Portrait",
+     "artist": "Anthony van Dyck",
+     "date": "ca. 1620–21",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436258"
     },
     {
      "file": "h_437893.jpg",
@@ -169,12 +169,12 @@
    },
    "images": [
     {
-     "file": "h_435895.jpg",
+     "file": "h_435598.jpg",
      "isAI": false,
-     "title": "Self-Portrait",
-     "artist": "George Chinnery",
-     "date": "1825–28",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435895"
+     "title": "Portrait of a Man, Possibly a Botanist",
+     "artist": "David Bailly",
+     "date": "1641",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435598"
     },
     {
      "file": "h_437859.jpg",
@@ -185,12 +185,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437859"
     },
     {
-     "file": "h_436521.jpg",
+     "file": "h_436480.jpg",
      "isAI": false,
      "title": "Portrait of a Man",
-     "artist": "Hugo van der Goes",
-     "date": "ca. 1475",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436521"
+     "artist": "German (Nuremberg) Painter",
+     "date": "1491",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436480"
     },
     {
      "isAI": true,
@@ -247,28 +247,28 @@
    },
    "images": [
     {
-     "file": "h_436210.jpg",
+     "file": "h_435895.jpg",
      "isAI": false,
      "title": "Self-Portrait",
-     "artist": "Gerrit Dou",
-     "date": "ca. 1665",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436210"
+     "artist": "George Chinnery",
+     "date": "1825–28",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435895"
     },
     {
-     "file": "h_435856.jpg",
+     "file": "h_435597.jpg",
      "isAI": false,
-     "title": "Self-Portrait",
-     "artist": "Eugène Carrière",
-     "date": "ca. 1893",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435856"
-    },
-    {
-     "file": "h_436490.jpg",
-     "isAI": false,
-     "title": "Portrait of a Man",
-     "artist": "Domenico Ghirlandaio (Domenico Bigordi)",
+     "title": "Portrait of an Old Woman",
+     "artist": "Jacob Backer",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436490"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435597"
+    },
+    {
+     "file": "h_436297.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Henri Fantin-Latour",
+     "date": "ca. 1858",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436297"
     },
     {
      "isAI": true,
@@ -286,20 +286,20 @@
    },
    "images": [
     {
-     "file": "h_436258.jpg",
+     "file": "h_436211.jpg",
      "isAI": false,
-     "title": "Self-Portrait",
-     "artist": "Anthony van Dyck",
-     "date": "ca. 1620–21",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436258"
+     "title": "Portrait of a Man (Self-Portrait?)",
+     "artist": "Willem Drost",
+     "date": "1653 or 1655",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436211"
     },
     {
-     "file": "h_435951.jpg",
+     "file": "h_435615.jpg",
      "isAI": false,
      "title": "Portrait of a Man",
-     "artist": "Corneille de Lyon",
-     "date": "ca. 1540–50",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435951"
+     "artist": "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+     "date": "shortly after 1497",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435615"
     },
     {
      "file": "h_437397.jpg",
@@ -325,20 +325,20 @@
    },
    "images": [
     {
-     "file": "h_435779.jpg",
+     "file": "h_435596.jpg",
      "isAI": false,
-     "title": "Portrait of a Woman",
-     "artist": "British Painter",
-     "date": "ca. 1600",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435779"
+     "title": "Old Woman in an Armchair",
+     "artist": "Jacob Backer",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435596"
     },
     {
-     "file": "h_436631.jpg",
+     "file": "h_436490.jpg",
      "isAI": false,
-     "title": "Self-Portrait",
-     "artist": "George Henry Harlow",
+     "title": "Portrait of a Man",
+     "artist": "Domenico Ghirlandaio (Domenico Bigordi)",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436631"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436490"
     },
     {
      "file": "h_437843.jpg",
@@ -372,12 +372,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437400"
     },
     {
-     "file": "h_436211.jpg",
+     "file": "h_435951.jpg",
      "isAI": false,
-     "title": "Portrait of a Man (Self-Portrait?)",
-     "artist": "Willem Drost",
-     "date": "1653 or 1655",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436211"
+     "title": "Portrait of a Man",
+     "artist": "Corneille de Lyon",
+     "date": "ca. 1540–50",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435951"
     },
     {
      "file": "h_437874.jpg",
@@ -403,20 +403,20 @@
    },
    "images": [
     {
+     "file": "h_435980.jpg",
+     "isAI": false,
+     "title": "Portrait of a Child",
+     "artist": "Camille Corot",
+     "date": "ca. 1835",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435980"
+    },
+    {
      "file": "h_436254.jpg",
      "isAI": false,
      "title": "Portrait of a Man",
      "artist": "Anthony van Dyck",
      "date": "ca. 1618",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436254"
-    },
-    {
-     "file": "h_436297.jpg",
-     "isAI": false,
-     "title": "Self-Portrait",
-     "artist": "Henri Fantin-Latour",
-     "date": "ca. 1858",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436297"
     },
     {
      "file": "h_437728.jpg",
@@ -458,12 +458,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/438640"
     },
     {
-     "file": "h_435964.jpg",
+     "file": "h_435975.jpg",
      "isAI": false,
-     "title": "Landscape with Figures (Les Bohémiens)",
+     "title": "A Lane through the Trees",
      "artist": "Camille Corot",
-     "date": "1872",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435964"
+     "date": "ca. 1870–73",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435975"
     },
     {
      "isAI": true,
@@ -481,28 +481,28 @@
    },
    "images": [
     {
-     "file": "h_435857.jpg",
+     "file": "h_435906.jpg",
      "isAI": false,
-     "title": "Landscape with a Cave",
-     "artist": "Théodore Caruelle d'Aligny",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435857"
+     "title": "Pastoral Landscape: The Roman Campagna",
+     "artist": "Claude Lorrain (Claude Gellée)",
+     "date": "ca. 1639",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435906"
     },
     {
-     "file": "h_437983.jpg",
+     "file": "h_437760.jpg",
      "isAI": false,
-     "title": "A Roman Landscape with Figures",
-     "artist": "Goffredo Wals",
-     "date": "probably 1630s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437983"
+     "title": "Landscape with Cattle",
+     "artist": "Jacob van Strij",
+     "date": "probably ca. 1800",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437760"
     },
     {
-     "file": "h_436826.jpg",
+     "file": "h_436455.jpg",
      "isAI": false,
-     "title": "Winter Landscape, Holland",
-     "artist": "Barend Cornelis Koekkoek",
-     "date": "1833",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436826"
+     "title": "Evening: Landscape with an Aqueduct",
+     "artist": "Théodore Géricault",
+     "date": "1818",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436455"
     },
     {
      "isAI": true,
@@ -520,28 +520,28 @@
    },
    "images": [
     {
-     "file": "h_437545.jpg",
+     "file": "h_437519.jpg",
      "isAI": false,
-     "title": "Landscape with a Village in the Distance",
-     "artist": "Jacob van Ruisdael",
-     "date": "1646",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437545"
+     "title": "A River Landscape",
+     "artist": "Théodore Rousseau",
+     "date": "ca. 1845–50",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437519"
     },
     {
-     "file": "h_436248.jpg",
+     "file": "h_436177.jpg",
      "isAI": false,
-     "title": "A Young Woman in a Landscape",
-     "artist": "Dutch Painter",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436248"
+     "title": "George Sand's Garden at Nohant",
+     "artist": "Eugène Delacroix",
+     "date": "ca. 1842–43",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436177"
     },
     {
-     "file": "h_437039.jpg",
+     "file": "h_436832.jpg",
      "isAI": false,
-     "title": "Classical Landscape with Figures",
-     "artist": "Henri Mauperché",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437039"
+     "title": "Wide River Landscape",
+     "artist": "Philips Koninck",
+     "date": "ca. 1648–49",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436832"
     },
     {
      "isAI": true,
@@ -559,20 +559,20 @@
    },
    "images": [
     {
-     "file": "h_437760.jpg",
+     "file": "h_437657.jpg",
      "isAI": false,
-     "title": "Landscape with Cattle",
-     "artist": "Jacob van Strij",
-     "date": "probably ca. 1800",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437760"
+     "title": "Landscape at Saint-Ouen",
+     "artist": "Georges Seurat",
+     "date": "1878 or 1879",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437657"
     },
     {
-     "file": "h_435906.jpg",
+     "file": "h_435964.jpg",
      "isAI": false,
-     "title": "Pastoral Landscape: The Roman Campagna",
-     "artist": "Claude Lorrain (Claude Gellée)",
-     "date": "ca. 1639",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435906"
+     "title": "Landscape with Figures (Les Bohémiens)",
+     "artist": "Camille Corot",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435964"
     },
     {
      "file": "h_438849.jpg",
@@ -598,14 +598,6 @@
    },
    "images": [
     {
-     "file": "h_436594.jpg",
-     "isAI": false,
-     "title": "Fantastic Landscape",
-     "artist": "Francesco Guardi",
-     "date": "ca. 1765",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436594"
-    },
-    {
      "file": "h_436229.jpg",
      "isAI": false,
      "title": "Imaginary Landscape",
@@ -614,12 +606,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436229"
     },
     {
-     "file": "h_436595.jpg",
+     "file": "h_436090.jpg",
      "isAI": false,
-     "title": "Fantastic Landscape",
-     "artist": "Francesco Guardi",
-     "date": "ca. 1765",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436595"
+     "title": "Landscape with a Sunlit Stream",
+     "artist": "Charles-François Daubigny",
+     "date": "ca. 1877",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436090"
+    },
+    {
+     "file": "h_436441.jpg",
+     "isAI": false,
+     "title": "Wooded Upland Landscape",
+     "artist": "Thomas Gainsborough",
+     "date": "probably 1783",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436441"
     },
     {
      "isAI": true,
@@ -637,28 +637,28 @@
    },
    "images": [
     {
-     "file": "h_437519.jpg",
+     "file": "h_437512.jpg",
      "isAI": false,
-     "title": "A River Landscape",
-     "artist": "Théodore Rousseau",
-     "date": "ca. 1845–50",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437519"
+     "title": "The Banks of the Bièvre near Bicêtre",
+     "artist": "Henri Rousseau (le Douanier)",
+     "date": "ca. 1908–09",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437512"
     },
     {
-     "file": "h_436441.jpg",
+     "file": "h_436193.jpg",
      "isAI": false,
-     "title": "Wooded Upland Landscape",
-     "artist": "Thomas Gainsborough",
-     "date": "probably 1783",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436441"
+     "title": "The Edge of the Woods",
+     "artist": "Narcisse-Virgile Diaz de la Peña",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436193"
     },
     {
-     "file": "h_436090.jpg",
+     "file": "h_436009.jpg",
      "isAI": false,
-     "title": "Landscape with a Sunlit Stream",
-     "artist": "Charles-François Daubigny",
-     "date": "ca. 1877",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436090"
+     "title": "A Brook in a Clearing (possibly \"Brook, Valley of Fontcouverte; Study\")",
+     "artist": "Gustave Courbet",
+     "date": "probably 1862",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436009"
     },
     {
      "isAI": true,
@@ -676,20 +676,20 @@
    },
    "images": [
     {
-     "file": "h_436831.jpg",
+     "file": "h_436826.jpg",
      "isAI": false,
-     "title": "An Extensive Wooded Landscape",
-     "artist": "Philips Koninck",
-     "date": "1670s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436831"
+     "title": "Winter Landscape, Holland",
+     "artist": "Barend Cornelis Koekkoek",
+     "date": "1833",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436826"
     },
     {
-     "file": "h_435590.jpg",
+     "file": "h_435684.jpg",
      "isAI": false,
-     "title": "Family Group in a Landscape",
-     "artist": "Jacques d'Arthois",
-     "date": "ca. 1645",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435590"
+     "title": "Roman Landscape",
+     "artist": "Arnold Böcklin",
+     "date": "ca. 1850–52",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435684"
     },
     {
      "file": "h_439844.jpg",
@@ -723,20 +723,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437191"
     },
     {
-     "file": "h_435684.jpg",
+     "file": "h_435857.jpg",
      "isAI": false,
-     "title": "Roman Landscape",
-     "artist": "Arnold Böcklin",
-     "date": "ca. 1850–52",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435684"
+     "title": "Landscape with a Cave",
+     "artist": "Théodore Caruelle d'Aligny",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435857"
     },
     {
-     "file": "h_436455.jpg",
+     "file": "h_436196.jpg",
      "isAI": false,
-     "title": "Evening: Landscape with an Aqueduct",
-     "artist": "Théodore Géricault",
-     "date": "1818",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436455"
+     "title": "The Forest of Fontainebleau",
+     "artist": "Narcisse-Virgile Diaz de la Peña",
+     "date": "1874",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436196"
     },
     {
      "isAI": true,
@@ -754,20 +754,20 @@
    },
    "images": [
     {
-     "file": "h_436832.jpg",
+     "file": "h_436831.jpg",
      "isAI": false,
-     "title": "Wide River Landscape",
+     "title": "An Extensive Wooded Landscape",
      "artist": "Philips Koninck",
-     "date": "ca. 1648–49",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436832"
+     "date": "1670s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436831"
     },
     {
-     "file": "h_435756.jpg",
+     "file": "h_435880.jpg",
      "isAI": false,
-     "title": "A Classical Landscape",
-     "artist": "Sébastien Bourdon",
-     "date": "probably 1660s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435756"
+     "title": "Rocks at Fontainebleau",
+     "artist": "Paul Cézanne",
+     "date": "1890s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435880"
     },
     {
      "file": "h_437323.jpg",
@@ -793,20 +793,20 @@
    },
    "images": [
     {
-     "file": "h_436451.jpg",
+     "file": "h_436195.jpg",
      "isAI": false,
-     "title": "Tahitian Landscape",
-     "artist": "Paul Gauguin",
-     "date": "1892",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436451"
+     "title": "A Vista through Trees: Fontainebleau",
+     "artist": "Narcisse-Virgile Diaz de la Peña",
+     "date": "1873",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436195"
     },
     {
-     "file": "h_437657.jpg",
+     "file": "h_437545.jpg",
      "isAI": false,
-     "title": "Landscape at Saint-Ouen",
-     "artist": "Georges Seurat",
-     "date": "1878 or 1879",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437657"
+     "title": "Landscape with a Village in the Distance",
+     "artist": "Jacob van Ruisdael",
+     "date": "1646",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437545"
     },
     {
      "file": "h_437102.jpg",
@@ -832,28 +832,28 @@
    },
    "images": [
     {
-     "file": "h_436293.jpg",
-     "isAI": false,
-     "title": "Still Life with Flowers and Fruit",
-     "artist": "Henri Fantin-Latour",
-     "date": "1866",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436293"
-    },
-    {
-     "file": "h_436450.jpg",
-     "isAI": false,
-     "title": "Still Life",
-     "artist": "Paul Gauguin",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436450"
-    },
-    {
      "file": "h_436292.jpg",
      "isAI": false,
      "title": "Still Life with Roses and Fruit",
      "artist": "Henri Fantin-Latour",
      "date": "1863",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436292"
+    },
+    {
+     "file": "h_436345.jpg",
+     "isAI": false,
+     "title": "Still Life with Strawberries",
+     "artist": "Italian Painter",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436345"
+    },
+    {
+     "file": "h_436186.jpg",
+     "isAI": false,
+     "title": "Still Life with Silver",
+     "artist": "Alexandre François Desportes",
+     "date": "1720s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436186"
     },
     {
      "isAI": true,
@@ -887,12 +887,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/888924"
     },
     {
-     "file": "h_816519.jpg",
+     "file": "h_816523.jpg",
      "isAI": false,
-     "title": "Still Life of Grapes and Peaches",
-     "artist": "Panfilo Nuvolone",
-     "date": "ca. 1617",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/816519"
+     "title": "Fruit and Flowers",
+     "artist": "Orsola Maddalena Caccia",
+     "date": "ca. 1630",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816523"
     },
     {
      "isAI": true,
@@ -910,28 +910,28 @@
    },
    "images": [
     {
+     "file": "h_436294.jpg",
+     "isAI": false,
+     "title": "Still Life with Pansies",
+     "artist": "Henri Fantin-Latour",
+     "date": "1874",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436294"
+    },
+    {
+     "file": "h_436450.jpg",
+     "isAI": false,
+     "title": "Still Life",
+     "artist": "Paul Gauguin",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436450"
+    },
+    {
      "file": "h_436305.jpg",
      "isAI": false,
      "title": "Still Life",
      "artist": "Georg Flegel",
      "date": "probably ca. 1625–30",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436305"
-    },
-    {
-     "file": "h_436531.jpg",
-     "isAI": false,
-     "title": "Peasant Woman Cooking by a Fireplace",
-     "artist": "Vincent van Gogh",
-     "date": "1885",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436531"
-    },
-    {
-     "file": "h_436345.jpg",
-     "isAI": false,
-     "title": "Still Life with Strawberries",
-     "artist": "Italian Painter",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436345"
     },
     {
      "isAI": true,
@@ -957,20 +957,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436636"
     },
     {
-     "file": "h_437428.jpg",
+     "file": "h_437429.jpg",
      "isAI": false,
-     "title": "Still Life with Peaches and Grapes",
+     "title": "Still Life with Peaches",
      "artist": "Auguste Renoir",
      "date": "1881",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437428"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437429"
     },
     {
-     "file": "h_435882.jpg",
+     "file": "h_435881.jpg",
      "isAI": false,
-     "title": "Still Life with Apples and a Pot of Primroses",
+     "title": "Still Life with a Ginger Jar and Eggplants",
      "artist": "Paul Cézanne",
-     "date": "ca. 1890",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435882"
+     "date": "1893–94",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435881"
     },
     {
      "isAI": true,
@@ -988,6 +988,14 @@
    },
    "images": [
     {
+     "file": "h_438543.jpg",
+     "isAI": false,
+     "title": "Still Life with Shells and a Chip-Wood Box",
+     "artist": "Sebastian Stoskopff",
+     "date": "late 1620s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438543"
+    },
+    {
      "file": "h_437999.jpg",
      "isAI": false,
      "title": "Still Life with Teapot and Fruit",
@@ -996,20 +1004,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437999"
     },
     {
-     "file": "h_437916.jpg",
+     "file": "h_437053.jpg",
      "isAI": false,
-     "title": "Still Life with Cheese",
-     "artist": "Antoine Vollon",
-     "date": "probably late 1870s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437916"
-    },
-    {
-     "file": "h_436976.jpg",
-     "isAI": false,
-     "title": "Still Life with Poppy, Insects, and Reptiles",
-     "artist": "Otto Marseus van Schrieck",
-     "date": "ca. 1670",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436976"
+     "title": "The Afternoon Meal (La Merienda)",
+     "artist": "Luis Meléndez",
+     "date": "ca. 1772",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437053"
     },
     {
      "isAI": true,
@@ -1027,12 +1027,20 @@
    },
    "images": [
     {
-     "file": "h_436805.jpg",
+     "file": "h_436671.jpg",
      "isAI": false,
-     "title": "Still Life with Fruit, Glassware, and a Wanli Bowl",
-     "artist": "Willem Kalf",
-     "date": "1659",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436805"
+     "title": "Peacocks",
+     "artist": "Melchior d' Hondecoeter",
+     "date": "1683",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436671"
+    },
+    {
+     "file": "h_437916.jpg",
+     "isAI": false,
+     "title": "Still Life with Cheese",
+     "artist": "Antoine Vollon",
+     "date": "probably late 1870s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437916"
     },
     {
      "file": "h_437513.jpg",
@@ -1041,14 +1049,6 @@
      "artist": "Philippe Rousseau",
      "date": "1870s",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437513"
-    },
-    {
-     "file": "h_437429.jpg",
-     "isAI": false,
-     "title": "Still Life with Peaches",
-     "artist": "Auguste Renoir",
-     "date": "1881",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437429"
     },
     {
      "isAI": true,
@@ -1066,20 +1066,20 @@
    },
    "images": [
     {
-     "file": "h_436186.jpg",
+     "file": "h_435884.jpg",
      "isAI": false,
-     "title": "Still Life with Silver",
-     "artist": "Alexandre François Desportes",
-     "date": "1720s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436186"
+     "title": "Still Life with Jar, Cup, and Apples",
+     "artist": "Paul Cézanne",
+     "date": "ca. 1877",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435884"
     },
     {
-     "file": "h_438543.jpg",
+     "file": "h_441104.jpg",
      "isAI": false,
-     "title": "Still Life with Shells and a Chip-Wood Box",
-     "artist": "Sebastian Stoskopff",
-     "date": "late 1620s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438543"
+     "title": "Still Life with Flowers and Prickly Pears",
+     "artist": "Auguste Renoir",
+     "date": "ca. 1885",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441104"
     },
     {
      "file": "h_436637.jpg",
@@ -1105,20 +1105,12 @@
    },
    "images": [
     {
-     "file": "h_441104.jpg",
+     "file": "h_442356.jpg",
      "isAI": false,
-     "title": "Still Life with Flowers and Prickly Pears",
-     "artist": "Auguste Renoir",
-     "date": "ca. 1885",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/441104"
-    },
-    {
-     "file": "h_435884.jpg",
-     "isAI": false,
-     "title": "Still Life with Jar, Cup, and Apples",
-     "artist": "Paul Cézanne",
-     "date": "ca. 1877",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435884"
+     "title": "Still Life with Silver and Gold Plate, Shells, and a Sword",
+     "artist": "Meiffren Conte",
+     "date": "fourth quarter 17th century",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/442356"
     },
     {
      "file": "h_435883.jpg",
@@ -1127,6 +1119,14 @@
      "artist": "Paul Cézanne",
      "date": "ca. 1891–92",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/435883"
+    },
+    {
+     "file": "h_435882.jpg",
+     "isAI": false,
+     "title": "Still Life with Apples and a Pot of Primroses",
+     "artist": "Paul Cézanne",
+     "date": "ca. 1890",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435882"
     },
     {
      "isAI": true,
@@ -1152,20 +1152,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/816624"
     },
     {
-     "file": "h_442356.jpg",
+     "file": "h_816519.jpg",
      "isAI": false,
-     "title": "Still Life with Silver and Gold Plate, Shells, and a Sword",
-     "artist": "Meiffren Conte",
-     "date": "fourth quarter 17th century",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/442356"
+     "title": "Still Life of Grapes and Peaches",
+     "artist": "Panfilo Nuvolone",
+     "date": "ca. 1617",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816519"
     },
     {
-     "file": "h_437034.jpg",
+     "file": "h_437317.jpg",
      "isAI": false,
-     "title": "Joseph Interpreting the Dreams of His Fellow Prisoners",
-     "artist": "Master of the Story of Joseph",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437034"
+     "title": "Still Life with Apples and Pitcher",
+     "artist": "Camille Pissarro",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437317"
     },
     {
      "isAI": true,
@@ -1183,28 +1183,28 @@
    },
    "images": [
     {
-     "file": "h_435881.jpg",
+     "file": "h_435866.jpg",
      "isAI": false,
-     "title": "Still Life with a Ginger Jar and Eggplants",
+     "title": "Apples",
      "artist": "Paul Cézanne",
-     "date": "1893–94",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435881"
+     "date": "1878–79",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435866"
     },
     {
-     "file": "h_436294.jpg",
+     "file": "h_436293.jpg",
      "isAI": false,
-     "title": "Still Life with Pansies",
+     "title": "Still Life with Flowers and Fruit",
      "artist": "Henri Fantin-Latour",
-     "date": "1874",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436294"
+     "date": "1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436293"
     },
     {
-     "file": "h_437317.jpg",
+     "file": "h_437428.jpg",
      "isAI": false,
-     "title": "Still Life with Apples and Pitcher",
-     "artist": "Camille Pissarro",
-     "date": "1872",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437317"
+     "title": "Still Life with Peaches and Grapes",
+     "artist": "Auguste Renoir",
+     "date": "1881",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437428"
     },
     {
      "isAI": true,
@@ -1222,28 +1222,28 @@
    },
    "images": [
     {
-     "file": "h_436545.jpg",
+     "file": "h_436425.jpg",
      "isAI": false,
-     "title": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+     "title": "A Hare and Birds",
+     "artist": "Jan Fyt",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436425"
+    },
+    {
+     "file": "h_436554.jpg",
+     "isAI": false,
+     "title": "Bullfight in a Divided Ring",
      "artist": "Goya (Francisco de Goya y Lucientes)",
-     "date": "1787–88",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436545"
+     "date": "ca. 1810",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436554"
     },
     {
-     "file": "h_436870.jpg",
+     "file": "h_437095.jpg",
      "isAI": false,
-     "title": "Choosing the Dinner",
-     "artist": "Alexandre-Louis Leloir",
-     "date": "1872",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436870"
-    },
-    {
-     "file": "h_816621.jpg",
-     "isAI": false,
-     "title": "Roman Landscape with a Shepherd and Sheep",
-     "artist": "Giovanni Benedetto Castiglione (Il Grechetto)",
-     "date": "late 1640s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/816621"
+     "title": "Calling the Cows Home",
+     "artist": "Jean-François Millet",
+     "date": "ca. 1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437095"
     },
     {
      "isAI": true,
@@ -1261,28 +1261,28 @@
    },
    "images": [
     {
-     "file": "h_459069.jpg",
+     "file": "h_436062.jpg",
      "isAI": false,
-     "title": "Adam and Eve in Paradise",
-     "artist": "David Teniers the Younger",
-     "date": "1650s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/459069"
+     "title": "Piping Shepherds",
+     "artist": "Aelbert Cuyp",
+     "date": "ca. 1643–44",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436062"
     },
     {
-     "file": "h_436516.jpg",
+     "file": "h_438636.jpg",
      "isAI": false,
-     "title": "The Triumph of Fame; (reverse) Impresa of the Medici Family and Arms of the Medici and Tornabuoni Families",
-     "artist": "Giovanni di ser Giovanni Guidi (called Scheggia)",
-     "date": "ca. 1449",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436516"
+     "title": "Cow in a Barn",
+     "artist": "Camille Corot",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438636"
     },
     {
-     "file": "h_436014.jpg",
+     "file": "h_782306.jpg",
      "isAI": false,
-     "title": "Hunting Dogs with Dead Hare",
-     "artist": "Gustave Courbet",
-     "date": "1857",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436014"
+     "title": "A Deerhound",
+     "artist": "Sir Edwin Henry Landseer",
+     "date": "1826",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/782306"
     },
     {
      "isAI": true,
@@ -1300,28 +1300,28 @@
    },
    "images": [
     {
-     "file": "h_437846.jpg",
+     "file": "h_436427.jpg",
      "isAI": false,
-     "title": "Going to Market",
-     "artist": "Constant Troyon",
-     "date": "1860",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437846"
+     "title": "A Partridge and Small Game Birds",
+     "artist": "Jan Fyt",
+     "date": "1650s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436427"
     },
     {
-     "file": "h_436836.jpg",
+     "file": "h_436971.jpg",
      "isAI": false,
-     "title": "Allegory of Music",
-     "artist": "Laurent de La Hyre",
-     "date": "1649",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436836"
+     "title": "The Flood Gate",
+     "artist": "Emile van Marcke",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436971"
     },
     {
-     "file": "h_437157.jpg",
+     "file": "h_782307.jpg",
      "isAI": false,
-     "title": "Christ in the Wilderness",
-     "artist": "Moretto da Brescia (Alessandro Bonvicino)",
-     "date": "ca. 1515–20",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437157"
+     "title": "Dying Stag",
+     "artist": "Sir Edwin Henry Landseer",
+     "date": "ca. 1830",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/782307"
     },
     {
      "isAI": true,
@@ -1339,12 +1339,20 @@
    },
    "images": [
     {
-     "file": "h_436504.jpg",
+     "file": "h_437780.jpg",
      "isAI": false,
-     "title": "The Adoration of the Magi",
-     "artist": "Giotto di Bondone",
-     "date": "possibly ca. 1320",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436504"
+     "title": "Shepherds and Sheep",
+     "artist": "David Teniers the Younger",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437780"
+    },
+    {
+     "file": "h_436014.jpg",
+     "isAI": false,
+     "title": "Hunting Dogs with Dead Hare",
+     "artist": "Gustave Courbet",
+     "date": "1857",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436014"
     },
     {
      "file": "h_437234.jpg",
@@ -1353,14 +1361,6 @@
      "artist": "Jean-Baptiste Oudry",
      "date": "1753",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437234"
-    },
-    {
-     "file": "h_436570.jpg",
-     "isAI": false,
-     "title": "The Adoration of the Shepherds",
-     "artist": "El Greco (Domenikos Theotokopoulos)",
-     "date": "ca. 1605–10",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436570"
     },
     {
      "isAI": true,
@@ -1378,12 +1378,20 @@
    },
    "images": [
     {
-     "file": "h_782307.jpg",
+     "file": "h_816621.jpg",
      "isAI": false,
-     "title": "Dying Stag",
-     "artist": "Sir Edwin Henry Landseer",
-     "date": "ca. 1830",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/782307"
+     "title": "Roman Landscape with a Shepherd and Sheep",
+     "artist": "Giovanni Benedetto Castiglione (Il Grechetto)",
+     "date": "late 1640s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816621"
+    },
+    {
+     "file": "h_437764.jpg",
+     "isAI": false,
+     "title": "The Third Duke of Dorset's Hunter with a Groom and a Dog",
+     "artist": "George Stubbs",
+     "date": "1768",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437764"
     },
     {
      "file": "h_436007.jpg",
@@ -1392,14 +1400,6 @@
      "artist": "Gustave Courbet",
      "date": "ca. 1859",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436007"
-    },
-    {
-     "file": "h_435907.jpg",
-     "isAI": false,
-     "title": "Sunrise",
-     "artist": "Claude Lorrain (Claude Gellée)",
-     "date": "possibly 1646–47",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435907"
     },
     {
      "isAI": true,
@@ -1417,28 +1417,28 @@
    },
    "images": [
     {
-     "file": "h_782306.jpg",
+     "file": "h_436424.jpg",
      "isAI": false,
-     "title": "A Deerhound",
-     "artist": "Sir Edwin Henry Landseer",
-     "date": "1826",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/782306"
-    },
-    {
-     "file": "h_438128.jpg",
-     "isAI": false,
-     "title": "The Flight into Egypt",
-     "artist": "Giovanni Battista Tiepolo",
-     "date": "ca. 1767–70",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438128"
-    },
-    {
-     "file": "h_438636.jpg",
-     "isAI": false,
-     "title": "Cow in a Barn",
-     "artist": "Camille Corot",
+     "title": "A Basket and Birds",
+     "artist": "Jan Fyt",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438636"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436424"
+    },
+    {
+     "file": "h_435703.jpg",
+     "isAI": false,
+     "title": "Weaning the Calves",
+     "artist": "Rosa Bonheur",
+     "date": "1879",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435703"
+    },
+    {
+     "file": "h_436064.jpg",
+     "isAI": false,
+     "title": "Young Herdsmen with Cows",
+     "artist": "Aelbert Cuyp",
+     "date": "ca. 1655–60",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436064"
     },
     {
      "isAI": true,
@@ -1456,84 +1456,6 @@
    },
    "images": [
     {
-     "file": "h_436100.jpg",
-     "isAI": false,
-     "title": "The Nativity",
-     "artist": "Gerard David",
-     "date": "early 1480s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436100"
-    },
-    {
-     "file": "h_437518.jpg",
-     "isAI": false,
-     "title": "A River in a Meadow",
-     "artist": "Théodore Rousseau",
-     "date": "ca. 1840",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437518"
-    },
-    {
-     "file": "h_437764.jpg",
-     "isAI": false,
-     "title": "The Third Duke of Dorset's Hunter with a Groom and a Dog",
-     "artist": "George Stubbs",
-     "date": "1768",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437764"
-    },
-    {
-     "isAI": true,
-     "placeholder": true,
-     "file": "a_placeholder_animals_007.jpg"
-    }
-   ]
-  },
-  {
-   "id": "animals-008",
-   "category": "animals",
-   "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
-   },
-   "images": [
-    {
-     "file": "h_435704.jpg",
-     "isAI": false,
-     "title": "A Limier Briquet Hound",
-     "artist": "Rosa Bonheur",
-     "date": "ca. 1856",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435704"
-    },
-    {
-     "file": "h_437780.jpg",
-     "isAI": false,
-     "title": "Shepherds and Sheep",
-     "artist": "David Teniers the Younger",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437780"
-    },
-    {
-     "file": "h_436062.jpg",
-     "isAI": false,
-     "title": "Piping Shepherds",
-     "artist": "Aelbert Cuyp",
-     "date": "ca. 1643–44",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436062"
-    },
-    {
-     "isAI": true,
-     "placeholder": true,
-     "file": "a_placeholder_animals_008.jpg"
-    }
-   ]
-  },
-  {
-   "id": "animals-009",
-   "category": "animals",
-   "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
-   },
-   "images": [
-    {
      "file": "h_438822.jpg",
      "isAI": false,
      "title": "The Repast of the Lion",
@@ -1542,36 +1464,13 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/438822"
     },
     {
-     "file": "h_437528.jpg",
+     "file": "h_437846.jpg",
      "isAI": false,
-     "title": "The Holy Family with Saints Francis and Anne and the Infant Saint John the Baptist",
-     "artist": "Peter Paul Rubens",
-     "date": "early or mid-1630s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437528"
+     "title": "Going to Market",
+     "artist": "Constant Troyon",
+     "date": "1860",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437846"
     },
-    {
-     "file": "h_437376.jpg",
-     "isAI": false,
-     "title": "A Cat Stealing Fish",
-     "artist": "Giuseppe Recco",
-     "date": "late 1660s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437376"
-    },
-    {
-     "isAI": true,
-     "placeholder": true,
-     "file": "a_placeholder_animals_009.jpg"
-    }
-   ]
-  },
-  {
-   "id": "animals-010",
-   "category": "animals",
-   "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
-   },
-   "images": [
     {
      "file": "h_435887.jpg",
      "isAI": false,
@@ -1581,25 +1480,9 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/435887"
     },
     {
-     "file": "h_437936.jpg",
-     "isAI": false,
-     "title": "Ariadne",
-     "artist": "George Frederic Watts",
-     "date": "1894",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437936"
-    },
-    {
-     "file": "h_435852.jpg",
-     "isAI": false,
-     "title": "Two Children Teasing a Cat",
-     "artist": "Annibale Carracci",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435852"
-    },
-    {
      "isAI": true,
      "placeholder": true,
-     "file": "a_placeholder_animals_010.jpg"
+     "file": "a_placeholder_animals_007.jpg"
     }
    ]
   },
@@ -1612,28 +1495,28 @@
    },
    "images": [
     {
+     "file": "h_436290.jpg",
+     "isAI": false,
+     "title": "Flowers by a Stone Vase",
+     "artist": "Peter Faes",
+     "date": "1786",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436290"
+    },
+    {
+     "file": "h_437985.jpg",
+     "isAI": false,
+     "title": "Pansies",
+     "artist": "Henri Fantin-Latour",
+     "date": "1903",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437985"
+    },
+    {
      "file": "h_437867.jpg",
      "isAI": false,
      "title": "A Bouquet of Flowers in a Crystal Vase",
      "artist": "Nicolaes van Veerendael",
      "date": "1662",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437867"
-    },
-    {
-     "file": "h_437848.jpg",
-     "isAI": false,
-     "title": "Rose Hedge",
-     "artist": "Wilhelm Trübner",
-     "date": "1910",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437848"
-    },
-    {
-     "file": "h_437148.jpg",
-     "isAI": false,
-     "title": "Flowers in a Blue Vase",
-     "artist": "Adolphe Monticelli",
-     "date": "1879–1883",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437148"
     },
     {
      "isAI": true,
@@ -1651,20 +1534,20 @@
    },
    "images": [
     {
-     "file": "h_437378.jpg",
+     "file": "h_437381.jpg",
      "isAI": false,
-     "title": "Bouquet in a Chinese Vase",
+     "title": "Etruscan Vase with Flowers",
      "artist": "Odilon Redon",
-     "date": "ca. 1912–14",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437378"
+     "date": "1900–1910",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437381"
     },
     {
-     "file": "h_436175.jpg",
+     "file": "h_438012.jpg",
      "isAI": false,
-     "title": "Basket of Flowers",
-     "artist": "Eugène Delacroix",
-     "date": "1848–49",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436175"
+     "title": "Bouquet of Chrysanthemums",
+     "artist": "Auguste Renoir",
+     "date": "1881",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438012"
     },
     {
      "file": "h_827660.jpg",
@@ -1690,28 +1573,28 @@
    },
    "images": [
     {
-     "file": "h_437382.jpg",
+     "file": "h_437920.jpg",
      "isAI": false,
-     "title": "Vase of Flowers (Pink Background)",
-     "artist": "Odilon Redon",
-     "date": "ca. 1906",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437382"
+     "title": "A Vase with Flowers",
+     "artist": "Jacob Vosmaer",
+     "date": "probably 1613",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437920"
     },
     {
-     "file": "h_437402.jpg",
+     "file": "h_437995.jpg",
      "isAI": false,
-     "title": "Woman with a Pink",
-     "artist": "Rembrandt (Rembrandt van Rijn)",
-     "date": "early 1660s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437402"
+     "title": "Roses in a Bowl",
+     "artist": "Henri Fantin-Latour",
+     "date": "1883",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437995"
     },
     {
-     "file": "h_437984.jpg",
+     "file": "h_437997.jpg",
      "isAI": false,
-     "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
-     "artist": "Vincent van Gogh",
-     "date": "1889",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437984"
+     "title": "Asters and Fruit on a Table",
+     "artist": "Henri Fantin-Latour",
+     "date": "1868",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437997"
     },
     {
      "isAI": true,
@@ -1729,28 +1612,28 @@
    },
    "images": [
     {
-     "file": "h_437864.jpg",
+     "file": "h_437382.jpg",
      "isAI": false,
-     "title": "Vase of Flowers and Conch Shell",
-     "artist": "Anne Vallayer-Coster",
-     "date": "1780",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437864"
+     "title": "Vase of Flowers (Pink Background)",
+     "artist": "Odilon Redon",
+     "date": "ca. 1906",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437382"
     },
     {
-     "file": "h_437920.jpg",
+     "file": "h_816522.jpg",
      "isAI": false,
-     "title": "A Vase with Flowers",
-     "artist": "Jacob Vosmaer",
-     "date": "probably 1613",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437920"
+     "title": "Flowers in a Grotesque Vase",
+     "artist": "Orsola Maddalena Caccia",
+     "date": "ca. 1635",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816522"
     },
     {
-     "file": "h_679686.jpg",
+     "file": "h_436634.jpg",
      "isAI": false,
-     "title": "Hortensia",
-     "artist": "Fernand Khnopff",
-     "date": "1884",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/679686"
+     "title": "A Vase of Flowers",
+     "artist": "Margareta Haverman",
+     "date": "1716",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436634"
     },
     {
      "isAI": true,
@@ -1768,28 +1651,28 @@
    },
    "images": [
     {
-     "file": "h_816522.jpg",
+     "file": "h_437378.jpg",
      "isAI": false,
-     "title": "Flowers in a Grotesque Vase",
-     "artist": "Orsola Maddalena Caccia",
-     "date": "ca. 1635",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/816522"
+     "title": "Bouquet in a Chinese Vase",
+     "artist": "Odilon Redon",
+     "date": "ca. 1912–14",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437378"
     },
     {
-     "file": "h_436530.jpg",
+     "file": "h_679686.jpg",
      "isAI": false,
-     "title": "Oleanders",
-     "artist": "Vincent van Gogh",
+     "title": "Hortensia",
+     "artist": "Fernand Khnopff",
+     "date": "1884",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/679686"
+    },
+    {
+     "file": "h_437996.jpg",
+     "isAI": false,
+     "title": "Roses and Lilies",
+     "artist": "Henri Fantin-Latour",
      "date": "1888",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436530"
-    },
-    {
-     "file": "h_436946.jpg",
-     "isAI": false,
-     "title": "The Brioche",
-     "artist": "Edouard Manet",
-     "date": "1870",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436946"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437996"
     },
     {
      "isAI": true,
@@ -1807,28 +1690,28 @@
    },
    "images": [
     {
-     "file": "h_437381.jpg",
+     "file": "h_629928.jpg",
      "isAI": false,
-     "title": "Etruscan Vase with Flowers",
-     "artist": "Odilon Redon",
-     "date": "1900–1910",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437381"
-    },
-    {
-     "file": "h_437398.jpg",
-     "isAI": false,
-     "title": "Flora",
-     "artist": "Rembrandt (Rembrandt van Rijn)",
-     "date": "ca. 1654",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437398"
-    },
-    {
-     "file": "h_438031.jpg",
-     "isAI": false,
-     "title": "Summer Flowers",
+     "title": "Potted Pansies",
      "artist": "Henri Fantin-Latour",
-     "date": "1880",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438031"
+     "date": "1883",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/629928"
+    },
+    {
+     "file": "h_436121.jpg",
+     "isAI": false,
+     "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+     "artist": "Edgar Degas",
+     "date": "1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436121"
+    },
+    {
+     "file": "h_435639.jpg",
+     "isAI": false,
+     "title": "Vase of Flowers in a Niche",
+     "artist": "Michel Bruno Bellengé",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435639"
     },
     {
      "isAI": true,
@@ -1846,20 +1729,12 @@
    },
    "images": [
     {
-     "file": "h_435814.jpg",
+     "file": "h_436534.jpg",
      "isAI": false,
-     "title": "A Basket of Flowers",
-     "artist": "Jan Brueghel the Younger",
-     "date": "probably 1620s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435814"
-    },
-    {
-     "file": "h_435573.jpg",
-     "isAI": false,
-     "title": "Flora and Zephyr",
-     "artist": "Jacopo Amigoni",
-     "date": "1730s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435573"
+     "title": "Roses",
+     "artist": "Vincent van Gogh",
+     "date": "1890",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436534"
     },
     {
      "file": "h_436528.jpg",
@@ -1868,6 +1743,14 @@
      "artist": "Vincent van Gogh",
      "date": "1890",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436528"
+    },
+    {
+     "file": "h_438031.jpg",
+     "isAI": false,
+     "title": "Summer Flowers",
+     "artist": "Henri Fantin-Latour",
+     "date": "1880",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438031"
     },
     {
      "isAI": true,
@@ -1885,111 +1768,33 @@
    },
    "images": [
     {
-     "file": "h_436290.jpg",
+     "file": "h_436175.jpg",
      "isAI": false,
-     "title": "Flowers by a Stone Vase",
-     "artist": "Peter Faes",
-     "date": "1786",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436290"
+     "title": "Basket of Flowers",
+     "artist": "Eugène Delacroix",
+     "date": "1848–49",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436175"
     },
     {
-     "file": "h_437985.jpg",
+     "file": "h_437148.jpg",
      "isAI": false,
-     "title": "Pansies",
-     "artist": "Henri Fantin-Latour",
-     "date": "1903",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437985"
+     "title": "Flowers in a Blue Vase",
+     "artist": "Adolphe Monticelli",
+     "date": "1879–1883",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437148"
     },
     {
-     "file": "h_436121.jpg",
+     "file": "h_436530.jpg",
      "isAI": false,
-     "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
-     "artist": "Edgar Degas",
-     "date": "1865",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436121"
+     "title": "Oleanders",
+     "artist": "Vincent van Gogh",
+     "date": "1888",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436530"
     },
     {
      "isAI": true,
      "placeholder": true,
      "file": "a_placeholder_flowers_008.jpg"
-    }
-   ]
-  },
-  {
-   "id": "flowers-009",
-   "category": "flowers",
-   "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
-   },
-   "images": [
-    {
-     "file": "h_437995.jpg",
-     "isAI": false,
-     "title": "Roses in a Bowl",
-     "artist": "Henri Fantin-Latour",
-     "date": "1883",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437995"
-    },
-    {
-     "file": "h_438012.jpg",
-     "isAI": false,
-     "title": "Bouquet of Chrysanthemums",
-     "artist": "Auguste Renoir",
-     "date": "1881",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438012"
-    },
-    {
-     "file": "h_436634.jpg",
-     "isAI": false,
-     "title": "A Vase of Flowers",
-     "artist": "Margareta Haverman",
-     "date": "1716",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436634"
-    },
-    {
-     "isAI": true,
-     "placeholder": true,
-     "file": "a_placeholder_flowers_009.jpg"
-    }
-   ]
-  },
-  {
-   "id": "flowers-010",
-   "category": "flowers",
-   "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
-   },
-   "images": [
-    {
-     "file": "h_436525.jpg",
-     "isAI": false,
-     "title": "Bouquet of Flowers in a Vase",
-     "artist": "Vincent van Gogh",
-     "date": "1890",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436525"
-    },
-    {
-     "file": "h_435639.jpg",
-     "isAI": false,
-     "title": "Vase of Flowers in a Niche",
-     "artist": "Michel Bruno Bellengé",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435639"
-    },
-    {
-     "file": "h_436216.jpg",
-     "isAI": false,
-     "title": "Portrait of a Young Woman as a Vestal Virgin",
-     "artist": "François Hubert Drouais",
-     "date": "1767",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436216"
-    },
-    {
-     "isAI": true,
-     "placeholder": true,
-     "file": "a_placeholder_flowers_010.jpg"
     }
    ]
   },
@@ -2010,20 +1815,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/459109"
     },
     {
-     "file": "h_437987.jpg",
-     "isAI": false,
-     "title": "On the Beach, Dieppe",
-     "artist": "Eugène Boudin",
-     "date": "1864",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437987"
-    },
-    {
      "file": "h_437979.jpg",
      "isAI": false,
      "title": "Ship by Moonlight",
      "artist": "Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)",
      "date": "",
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437979"
+    },
+    {
+     "file": "h_437914.jpg",
+     "isAI": false,
+     "title": "Calm Sea",
+     "artist": "Simon de Vlieger",
+     "date": "after 1640",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437914"
     },
     {
      "isAI": true,
@@ -2049,20 +1854,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/441379"
     },
     {
-     "file": "h_438950.jpg",
+     "file": "h_438380.jpg",
      "isAI": false,
-     "title": "A Storm off the Normandy Coast",
-     "artist": "Eugène Isabey",
-     "date": "probably 1850s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438950"
+     "title": "Fishing Boats on a River",
+     "artist": "Salomon van Ruysdael",
+     "date": "early 1660s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438380"
     },
     {
-     "file": "h_437854.jpg",
+     "file": "h_437587.jpg",
      "isAI": false,
-     "title": "Whalers",
-     "artist": "Joseph Mallord William Turner",
-     "date": "ca. 1845",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437854"
+     "title": "Marine",
+     "artist": "Salomon van Ruysdael",
+     "date": "1650",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437587"
     },
     {
      "isAI": true,
@@ -2080,28 +1885,28 @@
    },
    "images": [
     {
-     "file": "h_436006.jpg",
+     "file": "h_435969.jpg",
      "isAI": false,
-     "title": "Marine: The Waterspout",
-     "artist": "Gustave Courbet",
-     "date": "1870",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436006"
+     "title": "The Ferryman",
+     "artist": "Camille Corot",
+     "date": "ca. 1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435969"
     },
     {
-     "file": "h_436005.jpg",
+     "file": "h_435966.jpg",
      "isAI": false,
-     "title": "The Calm Sea",
-     "artist": "Gustave Courbet",
-     "date": "1869",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436005"
+     "title": "Boatman among the Reeds",
+     "artist": "Camille Corot",
+     "date": "ca. 1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435966"
     },
     {
-     "file": "h_437876.jpg",
+     "file": "h_437854.jpg",
      "isAI": false,
-     "title": "Entrance to a Dutch Port",
-     "artist": "Willem van de Velde II",
-     "date": "ca. 1665",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437876"
+     "title": "Whalers",
+     "artist": "Joseph Mallord William Turner",
+     "date": "ca. 1845",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437854"
     },
     {
      "isAI": true,
@@ -2127,20 +1932,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/435908"
     },
     {
-     "file": "h_436445.jpg",
+     "file": "h_436223.jpg",
      "isAI": false,
-     "title": "The Translation of the Holy House of Loreto",
-     "artist": "Saturnino Gatti",
-     "date": "ca. 1490",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436445"
+     "title": "Landing the Shore End of the Atlantic Cable",
+     "artist": "Robert Charles Dudley",
+     "date": "1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436223"
     },
     {
-     "file": "h_438374.jpg",
+     "file": "h_438144.jpg",
      "isAI": false,
-     "title": "A Beach with Fishing Boats",
-     "artist": "Jan van Goyen",
-     "date": "probably 1653",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438374"
+     "title": "The \"Kearsarge\" at Boulogne",
+     "artist": "Edouard Manet",
+     "date": "1864",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438144"
     },
     {
      "isAI": true,
@@ -2158,20 +1963,20 @@
    },
    "images": [
     {
-     "file": "h_438144.jpg",
+     "file": "h_438015.jpg",
      "isAI": false,
-     "title": "The \"Kearsarge\" at Boulogne",
-     "artist": "Edouard Manet",
-     "date": "1864",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438144"
+     "title": "Gray Weather, Grande Jatte",
+     "artist": "Georges Seurat",
+     "date": "ca. 1886–88",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438015"
     },
     {
-     "file": "h_438952.jpg",
+     "file": "h_438950.jpg",
      "isAI": false,
-     "title": "View from the Citadel Ramparts in Copenhagen by Moonlight",
-     "artist": "Martinus Rørbye",
-     "date": "1839",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438952"
+     "title": "A Storm off the Normandy Coast",
+     "artist": "Eugène Isabey",
+     "date": "probably 1850s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438950"
     },
     {
      "file": "h_438954.jpg",
@@ -2197,20 +2002,20 @@
    },
    "images": [
     {
-     "file": "h_436012.jpg",
+     "file": "h_436005.jpg",
      "isAI": false,
-     "title": "The Fishing Boat",
+     "title": "The Calm Sea",
      "artist": "Gustave Courbet",
-     "date": "1865",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436012"
+     "date": "1869",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436005"
     },
     {
-     "file": "h_436176.jpg",
+     "file": "h_436021.jpg",
      "isAI": false,
-     "title": "Christ Asleep during the Tempest",
-     "artist": "Eugène Delacroix",
-     "date": "ca. 1853",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436176"
+     "title": "The Sea",
+     "artist": "Gustave Courbet",
+     "date": "1865 or later",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436021"
     },
     {
      "file": "h_435673.jpg",
@@ -2236,28 +2041,28 @@
    },
    "images": [
     {
-     "file": "h_436785.jpg",
+     "file": "h_436556.jpg",
      "isAI": false,
-     "title": "Honfleur",
-     "artist": "Johan Barthold Jongkind",
-     "date": "1865",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436785"
+     "title": "Country House near the Water",
+     "artist": "Jan van Goyen",
+     "date": "1646",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436556"
     },
     {
-     "file": "h_437587.jpg",
+     "file": "h_437585.jpg",
      "isAI": false,
-     "title": "Marine",
+     "title": "Market by the Seashore",
      "artist": "Salomon van Ruysdael",
-     "date": "1650",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437587"
+     "date": "1637",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437585"
     },
     {
-     "file": "h_436223.jpg",
+     "file": "h_436176.jpg",
      "isAI": false,
-     "title": "Landing the Shore End of the Atlantic Cable",
-     "artist": "Robert Charles Dudley",
-     "date": "1866",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436223"
+     "title": "Christ Asleep during the Tempest",
+     "artist": "Eugène Delacroix",
+     "date": "ca. 1853",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436176"
     },
     {
      "isAI": true,
@@ -2275,28 +2080,28 @@
    },
    "images": [
     {
-     "file": "h_438380.jpg",
+     "file": "h_438374.jpg",
      "isAI": false,
-     "title": "Fishing Boats on a River",
-     "artist": "Salomon van Ruysdael",
-     "date": "early 1660s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438380"
+     "title": "A Beach with Fishing Boats",
+     "artist": "Jan van Goyen",
+     "date": "probably 1653",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438374"
     },
     {
-     "file": "h_436949.jpg",
+     "file": "h_437103.jpg",
      "isAI": false,
-     "title": "Copy after Delacroix's \"Bark of Dante\"",
-     "artist": "Edouard Manet",
-     "date": "ca. 1859",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436949"
+     "title": "Harbor Scene: An English Ship with Sails Loosened Firing a Gun",
+     "artist": "Peter Monamy",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437103"
     },
     {
-     "file": "h_436947.jpg",
+     "file": "h_436785.jpg",
      "isAI": false,
-     "title": "Boating",
-     "artist": "Edouard Manet",
-     "date": "1874",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436947"
+     "title": "Honfleur",
+     "artist": "Johan Barthold Jongkind",
+     "date": "1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436785"
     },
     {
      "isAI": true,
@@ -2322,20 +2127,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/435842"
     },
     {
-     "file": "h_437585.jpg",
+     "file": "h_437309.jpg",
      "isAI": false,
-     "title": "Market by the Seashore",
-     "artist": "Salomon van Ruysdael",
-     "date": "1637",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437585"
+     "title": "Steamboats in the Port of Rouen",
+     "artist": "Camille Pissarro",
+     "date": "1896",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437309"
     },
     {
-     "file": "h_437103.jpg",
+     "file": "h_437302.jpg",
      "isAI": false,
-     "title": "Harbor Scene: An English Ship with Sails Loosened Firing a Gun",
-     "artist": "Peter Monamy",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437103"
+     "title": "Barges at Pontoise",
+     "artist": "Camille Pissarro",
+     "date": "1876",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437302"
     },
     {
      "isAI": true,
@@ -2353,28 +2158,28 @@
    },
    "images": [
     {
-     "file": "h_437914.jpg",
+     "file": "h_437876.jpg",
      "isAI": false,
-     "title": "Calm Sea",
-     "artist": "Simon de Vlieger",
-     "date": "after 1640",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437914"
+     "title": "Entrance to a Dutch Port",
+     "artist": "Willem van de Velde II",
+     "date": "ca. 1665",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437876"
     },
     {
-     "file": "h_437988.jpg",
+     "file": "h_437987.jpg",
      "isAI": false,
-     "title": "Princess Pauline Metternich (1836–1921) on the Beach",
+     "title": "On the Beach, Dieppe",
      "artist": "Eugène Boudin",
-     "date": "ca. 1865–67",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437988"
+     "date": "1864",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437987"
     },
     {
-     "file": "h_436021.jpg",
+     "file": "h_436006.jpg",
      "isAI": false,
-     "title": "The Sea",
+     "title": "Marine: The Waterspout",
      "artist": "Gustave Courbet",
-     "date": "1865 or later",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436021"
+     "date": "1870",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436006"
     },
     {
      "isAI": true,
@@ -2392,12 +2197,12 @@
    },
    "images": [
     {
-     "file": "h_437973.jpg",
+     "file": "h_438116.jpg",
      "isAI": false,
-     "title": "Ponte San Rocco and Waterfalls, Tivoli",
-     "artist": "François Marius Granet",
-     "date": "ca. 1810–20",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437973"
+     "title": "The Villa Loredan, Paese",
+     "artist": "Francesco Guardi",
+     "date": "early 1780s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438116"
     },
     {
      "file": "h_438644.jpg",
@@ -2408,12 +2213,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/438644"
     },
     {
-     "file": "h_437686.jpg",
+     "file": "h_437852.jpg",
      "isAI": false,
-     "title": "Rue Eugène Moussoir at Moret: Winter",
-     "artist": "Alfred Sisley",
-     "date": "1891",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437686"
+     "title": "Saltash with the Water Ferry, Cornwall",
+     "artist": "Joseph Mallord William Turner",
+     "date": "1811",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437852"
     },
     {
      "isAI": true,
@@ -2439,12 +2244,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/438848"
     },
     {
-     "file": "h_437460.jpg",
+     "file": "h_437590.jpg",
      "isAI": false,
-     "title": "A Canal in Venice",
-     "artist": "Martín Rico y Ortega",
-     "date": "1879",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437460"
+     "title": "View of the Town of Alkmaar",
+     "artist": "Salomon van Ruysdael",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437590"
     },
     {
      "file": "h_436787.jpg",
@@ -2470,20 +2275,20 @@
    },
    "images": [
     {
-     "file": "h_437246.jpg",
+     "file": "h_437310.jpg",
      "isAI": false,
-     "title": "Interior of Saint Peter's, Rome",
-     "artist": "Giovanni Paolo Panini",
-     "date": "after 1754",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437246"
+     "title": "The Boulevard Montmartre on a Winter Morning",
+     "artist": "Camille Pissarro",
+     "date": "1897",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437310"
     },
     {
-     "file": "h_437189.jpg",
+     "file": "h_437308.jpg",
      "isAI": false,
-     "title": "Interior of a Gothic Church at Night",
-     "artist": "Pieter Neeffs the Younger",
-     "date": "ca. 1660",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437189"
+     "title": "Morning, An Overcast Day, Rouen",
+     "artist": "Camille Pissarro",
+     "date": "1896",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437308"
     },
     {
      "file": "h_437935.jpg",
@@ -2587,20 +2392,20 @@
    },
    "images": [
     {
-     "file": "h_438490.jpg",
+     "file": "h_438634.jpg",
      "isAI": false,
-     "title": "Interior of the Oude Kerk, Delft",
-     "artist": "Emanuel de Witte",
-     "date": "probably 1650",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438490"
+     "title": "View of Beirut",
+     "artist": "Jules Coignet",
+     "date": "1844",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438634"
     },
     {
-     "file": "h_437548.jpg",
+     "file": "h_437680.jpg",
      "isAI": false,
-     "title": "Mountain Torrent",
-     "artist": "Jacob van Ruisdael",
-     "date": "1670s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437548"
+     "title": "The Bridge at Villeneuve-la-Garenne",
+     "artist": "Alfred Sisley",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437680"
     },
     {
      "file": "h_436597.jpg",
@@ -2626,20 +2431,20 @@
    },
    "images": [
     {
-     "file": "h_435746.jpg",
+     "file": "h_435871.jpg",
      "isAI": false,
-     "title": "Washerwomen",
-     "artist": "François Boucher",
-     "date": "1768",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435746"
+     "title": "Gardanne",
+     "artist": "Paul Cézanne",
+     "date": "1885–86",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435871"
     },
     {
-     "file": "h_437308.jpg",
+     "file": "h_437460.jpg",
      "isAI": false,
-     "title": "Morning, An Overcast Day, Rouen",
-     "artist": "Camille Pissarro",
-     "date": "1896",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437308"
+     "title": "A Canal in Venice",
+     "artist": "Martín Rico y Ortega",
+     "date": "1879",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437460"
     },
     {
      "file": "h_435694.jpg",
@@ -2673,20 +2478,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/782303"
     },
     {
-     "file": "h_459034.jpg",
+     "file": "h_459033.jpg",
      "isAI": false,
-     "title": "Capriccio with a Circular Tower, Two Houses, and a Bridge",
-     "artist": "Francesco Guardi",
-     "date": "18th century",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/459034"
+     "title": "View of the Brenta, near Dolo",
+     "artist": "Giambattista Cimaroli",
+     "date": "late 18th century",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/459033"
     },
     {
-     "file": "h_437915.jpg",
+     "file": "h_437853.jpg",
      "isAI": false,
-     "title": "Interior of the Oude Kerk, Delft",
-     "artist": "Hendrick van Vliet",
-     "date": "1660",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437915"
+     "title": "Venice, from the Porch of Madonna della Salute",
+     "artist": "Joseph Mallord William Turner",
+     "date": "ca. 1835",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437853"
     },
     {
      "isAI": true,
@@ -2704,28 +2509,28 @@
    },
    "images": [
     {
-     "file": "h_435877.jpg",
+     "file": "h_435987.jpg",
      "isAI": false,
-     "title": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
-     "artist": "Paul Cézanne",
-     "date": "1882–85",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435877"
+     "title": "A Village Street: Dardagny",
+     "artist": "Camille Corot",
+     "date": "1852, 1857, or 1863",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435987"
     },
     {
-     "file": "h_437310.jpg",
+     "file": "h_437462.jpg",
      "isAI": false,
-     "title": "The Boulevard Montmartre on a Winter Morning",
-     "artist": "Camille Pissarro",
-     "date": "1897",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437310"
+     "title": "A Spanish Garden",
+     "artist": "Martín Rico y Ortega",
+     "date": "1871",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437462"
     },
     {
-     "file": "h_437680.jpg",
+     "file": "h_437686.jpg",
      "isAI": false,
-     "title": "The Bridge at Villeneuve-la-Garenne",
+     "title": "Rue Eugène Moussoir at Moret: Winter",
      "artist": "Alfred Sisley",
-     "date": "1872",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437680"
+     "date": "1891",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437686"
     },
     {
      "isAI": true,
@@ -2751,12 +2556,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/438670"
     },
     {
-     "file": "h_435987.jpg",
+     "file": "h_436553.jpg",
      "isAI": false,
-     "title": "A Village Street: Dardagny",
-     "artist": "Camille Corot",
-     "date": "1852, 1857, or 1863",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435987"
+     "title": "A City on a Rock",
+     "artist": "Goya",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436553"
     },
     {
      "file": "h_436599.jpg",
@@ -2782,28 +2587,28 @@
    },
    "images": [
     {
-     "file": "h_438126.jpg",
+     "file": "h_438545.jpg",
      "isAI": false,
-     "title": "The Garter",
-     "artist": "Jean François de Troy",
-     "date": "1724",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438126"
+     "title": "Léon Pallière (1787–1820) in His Room at the Villa Medici, Rome",
+     "artist": "Jean Alaux",
+     "date": "1817",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438545"
     },
     {
-     "file": "h_436162.jpg",
+     "file": "h_436224.jpg",
      "isAI": false,
-     "title": "Sulking",
-     "artist": "Edgar Degas",
-     "date": "ca. 1870",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436162"
+     "title": "Awaiting the Reply",
+     "artist": "Robert Charles Dudley",
+     "date": "ca. 1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436224"
     },
     {
-     "file": "h_437755.jpg",
+     "file": "h_437775.jpg",
      "isAI": false,
-     "title": "In the Studio",
-     "artist": "Alfred Stevens",
-     "date": "1888",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437755"
+     "title": "The Billiard Room",
+     "artist": "Nicolas Antoine Taunay",
+     "date": "after 1810",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437775"
     },
     {
      "isAI": true,
@@ -2821,28 +2626,28 @@
    },
    "images": [
     {
-     "file": "h_436656.jpg",
+     "file": "h_436569.jpg",
      "isAI": false,
-     "title": "The Wedding of Stephen Beckingham and Mary Cox",
-     "artist": "William Hogarth",
-     "date": "1729",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436656"
+     "title": "The Choir of the Capuchin Church in Rome",
+     "artist": "François Marius Granet",
+     "date": "1814–15",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436569"
     },
     {
-     "file": "h_438545.jpg",
+     "file": "h_440726.jpg",
      "isAI": false,
-     "title": "Léon Pallière (1787–1820) in His Room at the Villa Medici, Rome",
-     "artist": "Jean Alaux",
-     "date": "1817",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438545"
+     "title": "The Artist's Sitting Room in Ritterstrasse",
+     "artist": "Adolph Menzel",
+     "date": "1851",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/440726"
     },
     {
-     "file": "h_436903.jpg",
+     "file": "h_436801.jpg",
      "isAI": false,
-     "title": "The Visit",
-     "artist": "Pietro Longhi (Pietro Falca)",
-     "date": "1746",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436903"
+     "title": "The Marriage Feast at Cana",
+     "artist": "Juan de Flandes",
+     "date": "ca. 1497",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436801"
     },
     {
      "isAI": true,
@@ -2860,12 +2665,12 @@
    },
    "images": [
     {
-     "file": "h_436677.jpg",
+     "file": "h_436656.jpg",
      "isAI": false,
-     "title": "Paying the Hostess",
-     "artist": "Pieter de Hooch",
-     "date": "ca. 1670",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436677"
+     "title": "The Wedding of Stephen Beckingham and Mary Cox",
+     "artist": "William Hogarth",
+     "date": "1729",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436656"
     },
     {
      "file": "h_436270.jpg",
@@ -2876,12 +2681,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436270"
     },
     {
-     "file": "h_436149.jpg",
+     "file": "h_436207.jpg",
      "isAI": false,
-     "title": "Madame Théodore Gobillard (Yves Morisot, 1838–1893)",
-     "artist": "Edgar Degas",
-     "date": "1869",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436149"
+     "title": "Don Quixote and Sancho Panza Entertained by Basil and Quiteria",
+     "artist": "Gustave Doré",
+     "date": "1863?",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436207"
     },
     {
      "isAI": true,
@@ -2899,14 +2704,6 @@
    },
    "images": [
     {
-     "file": "h_437489.jpg",
-     "isAI": false,
-     "title": "Christ Appearing to His Mother",
-     "artist": "Juan de Flandes",
-     "date": "ca. 1496",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437489"
-    },
-    {
      "file": "h_437591.jpg",
      "isAI": false,
      "title": "Rustic Interior",
@@ -2915,12 +2712,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437591"
     },
     {
-     "file": "h_436975.jpg",
+     "file": "h_437755.jpg",
      "isAI": false,
-     "title": "Reverie",
-     "artist": "Matthys Maris",
-     "date": "1875",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436975"
+     "title": "In the Studio",
+     "artist": "Alfred Stevens",
+     "date": "1888",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437755"
+    },
+    {
+     "file": "h_436932.jpg",
+     "isAI": false,
+     "title": "The Lacemaker",
+     "artist": "Nicolaes Maes",
+     "date": "ca. 1656",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436932"
     },
     {
      "isAI": true,
@@ -2938,20 +2743,20 @@
    },
    "images": [
     {
-     "file": "h_436932.jpg",
+     "file": "h_436903.jpg",
      "isAI": false,
-     "title": "The Lacemaker",
-     "artist": "Nicolaes Maes",
-     "date": "ca. 1656",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436932"
+     "title": "The Visit",
+     "artist": "Pietro Longhi (Pietro Falca)",
+     "date": "1746",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436903"
     },
     {
-     "file": "h_440726.jpg",
+     "file": "h_441933.jpg",
      "isAI": false,
-     "title": "The Artist's Sitting Room in Ritterstrasse",
-     "artist": "Adolph Menzel",
-     "date": "1851",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/440726"
+     "title": "Moonlight, Strandgade 30",
+     "artist": "Vilhelm Hammershøi",
+     "date": "1900–1906",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441933"
     },
     {
      "file": "h_839045.jpg",
@@ -2977,28 +2782,28 @@
    },
    "images": [
     {
-     "file": "h_436224.jpg",
+     "file": "h_436266.jpg",
      "isAI": false,
-     "title": "Awaiting the Reply",
-     "artist": "Robert Charles Dudley",
-     "date": "ca. 1866",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436224"
+     "title": "Isaac Blessing Jacob",
+     "artist": "Gerbrand van den Eeckhout",
+     "date": "1642",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436266"
     },
     {
-     "file": "h_437775.jpg",
+     "file": "h_437881.jpg",
      "isAI": false,
-     "title": "The Billiard Room",
-     "artist": "Nicolas Antoine Taunay",
-     "date": "after 1810",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437775"
+     "title": "Young Woman with a Water Pitcher",
+     "artist": "Johannes Vermeer",
+     "date": "ca. 1662",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437881"
     },
     {
-     "file": "h_436801.jpg",
+     "file": "h_436678.jpg",
      "isAI": false,
-     "title": "The Marriage Feast at Cana",
-     "artist": "Juan de Flandes",
-     "date": "ca. 1497",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436801"
+     "title": "The Visit",
+     "artist": "Pieter de Hooch",
+     "date": "ca. 1657",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436678"
     },
     {
      "isAI": true,
@@ -3055,20 +2860,20 @@
    },
    "images": [
     {
-     "file": "h_441933.jpg",
+     "file": "h_780292.jpg",
      "isAI": false,
-     "title": "Moonlight, Strandgade 30",
-     "artist": "Vilhelm Hammershøi",
-     "date": "1900–1906",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/441933"
+     "title": "The Hall of Antiquities at Charlottenborg Palace, Copenhagen",
+     "artist": "Adam August Müller",
+     "date": "1830",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/780292"
     },
     {
-     "file": "h_436678.jpg",
+     "file": "h_436677.jpg",
      "isAI": false,
-     "title": "The Visit",
+     "title": "Paying the Hostess",
      "artist": "Pieter de Hooch",
-     "date": "ca. 1657",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436678"
+     "date": "ca. 1670",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436677"
     },
     {
      "file": "h_436321.jpg",
@@ -3094,20 +2899,20 @@
    },
    "images": [
     {
-     "file": "h_437881.jpg",
+     "file": "h_438023.jpg",
      "isAI": false,
-     "title": "Young Woman with a Water Pitcher",
-     "artist": "Johannes Vermeer",
-     "date": "ca. 1662",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437881"
+     "title": "The Antechamber of the Sala del Maggior Consiglio",
+     "artist": "Francesco Guardi",
+     "date": "ca. 1765–68",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438023"
     },
     {
-     "file": "h_436069.jpg",
+     "file": "h_436162.jpg",
      "isAI": false,
-     "title": "Saint Reparata before the Emperor Decius",
-     "artist": "Bernardo Daddi",
-     "date": "ca. 1338–40",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436069"
+     "title": "Sulking",
+     "artist": "Edgar Degas",
+     "date": "ca. 1870",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436162"
     },
     {
      "file": "h_435648.jpg",
@@ -3149,12 +2954,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437227"
     },
     {
-     "file": "h_438023.jpg",
+     "file": "h_438126.jpg",
      "isAI": false,
-     "title": "The Antechamber of the Sala del Maggior Consiglio",
-     "artist": "Francesco Guardi",
-     "date": "ca. 1765–68",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438023"
+     "title": "The Garter",
+     "artist": "Jean François de Troy",
+     "date": "1724",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438126"
     },
     {
      "isAI": true,
@@ -3172,28 +2977,28 @@
    },
    "images": [
     {
-     "file": "h_437811.jpg",
+     "file": "h_437888.jpg",
      "isAI": false,
-     "title": "Allegorical Figure Representing Asia",
-     "artist": "Giovanni Domenico Tiepolo",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437811"
+     "title": "The Start of the Race of the Riderless Horses",
+     "artist": "Horace Vernet",
+     "date": "1820",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437888"
     },
     {
-     "file": "h_435707.jpg",
+     "file": "h_436116.jpg",
      "isAI": false,
-     "title": "Roadside Halt",
-     "artist": "Richard Parkes Bonington",
-     "date": "1826",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435707"
+     "title": "The Turkish Patrol",
+     "artist": "Alexandre-Gabriel Decamps",
+     "date": "ca. 1855–56",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436116"
     },
     {
-     "file": "h_437220.jpg",
+     "file": "h_437380.jpg",
      "isAI": false,
-     "title": "A Cavalryman",
-     "artist": "Alphonse-Marie-Adolphe de Neuville",
-     "date": "1884",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437220"
+     "title": "The Chariot of Apollo",
+     "artist": "Odilon Redon",
+     "date": "1905–16",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437380"
     },
     {
      "isAI": true,
@@ -3211,6 +3016,14 @@
    },
    "images": [
     {
+     "file": "h_436264.jpg",
+     "isAI": false,
+     "title": "A Man Riding a Horse",
+     "artist": "Anthony van Dyck",
+     "date": "ca. 1630",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436264"
+    },
+    {
      "file": "h_436183.jpg",
      "isAI": false,
      "title": "Departure of the Amazons",
@@ -3219,20 +3032,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436183"
     },
     {
-     "file": "h_435858.jpg",
+     "file": "h_436420.jpg",
      "isAI": false,
-     "title": "Cavalier and Shepherd",
-     "artist": "Francesco Casanova",
-     "date": "ca. 1770",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435858"
-    },
-    {
-     "file": "h_436263.jpg",
-     "isAI": false,
-     "title": "A Man Mounting a Horse",
-     "artist": "Anthony van Dyck",
-     "date": "ca. 1630",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436263"
+     "title": "Arabs Crossing a Ford",
+     "artist": "Eugène Fromentin",
+     "date": "1873",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436420"
     },
     {
      "isAI": true,
@@ -3250,28 +3055,28 @@
    },
    "images": [
     {
-     "file": "h_436115.jpg",
+     "file": "h_436263.jpg",
      "isAI": false,
-     "title": "The Good Samaritan",
-     "artist": "Alexandre-Gabriel Decamps",
-     "date": "by 1853",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436115"
+     "title": "A Man Mounting a Horse",
+     "artist": "Anthony van Dyck",
+     "date": "ca. 1630",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436263"
     },
     {
-     "file": "h_437251.jpg",
+     "file": "h_437588.jpg",
      "isAI": false,
-     "title": "A Mosque",
-     "artist": "Alberto Pasini",
-     "date": "1872",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437251"
+     "title": "Drawing the Eel",
+     "artist": "Salomon van Ruysdael",
+     "date": "early 1650s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437588"
     },
     {
-     "file": "h_437839.jpg",
+     "file": "h_437953.jpg",
      "isAI": false,
-     "title": "Émilie",
-     "artist": "Henri de Toulouse-Lautrec",
-     "date": "late 1890s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437839"
+     "title": "A Man and a Woman on Horseback",
+     "artist": "Philips Wouwerman",
+     "date": "ca. 1653–54",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437953"
     },
     {
      "isAI": true,
@@ -3289,28 +3094,28 @@
    },
    "images": [
     {
-     "file": "h_436815.jpg",
+     "file": "h_437041.jpg",
      "isAI": false,
-     "title": "Crusaders before Jerusalem",
-     "artist": "Wilhelm von Kaulbach",
+     "title": "Gathering Wood",
+     "artist": "Anton Mauve",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436815"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437041"
     },
     {
-     "file": "h_437868.jpg",
+     "file": "h_438113.jpg",
      "isAI": false,
-     "title": "Don Gaspar de Guzmán (1587–1645), Count-Duke of Olivares",
-     "artist": "Juan Bautista Martínez del Mazo",
-     "date": "ca. 1636 or later",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437868"
+     "title": "Horsewoman",
+     "artist": "Théodore Géricault",
+     "date": "1820 or later",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438113"
     },
     {
-     "file": "h_436264.jpg",
+     "file": "h_436590.jpg",
      "isAI": false,
-     "title": "A Man Riding a Horse",
-     "artist": "Anthony van Dyck",
-     "date": "ca. 1630",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436264"
+     "title": "The Empress Elizabeth of Russia (1709–1762) on Horseback, Attended by a Page",
+     "artist": "Georg Christoph Grooth",
+     "date": "after 1743–49",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436590"
     },
     {
      "isAI": true,
@@ -3328,28 +3133,28 @@
    },
    "images": [
     {
-     "file": "h_437660.jpg",
+     "file": "h_437868.jpg",
      "isAI": false,
-     "title": "Portrait of a Horseman",
-     "artist": "James Seymour",
+     "title": "Don Gaspar de Guzmán (1587–1645), Count-Duke of Olivares",
+     "artist": "Juan Bautista Martínez del Mazo",
+     "date": "ca. 1636 or later",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437868"
+    },
+    {
+     "file": "h_437697.jpg",
+     "isAI": false,
+     "title": "Soldiers Bivouacking",
+     "artist": "Pieter Snayers",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437660"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437697"
     },
     {
-     "file": "h_437611.jpg",
+     "file": "h_438118.jpg",
      "isAI": false,
-     "title": "The Journey of the Magi",
-     "artist": "Sassetta (Stefano di Giovanni)",
-     "date": "ca. 1433–35",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437611"
-    },
-    {
-     "file": "h_437888.jpg",
-     "isAI": false,
-     "title": "The Start of the Race of the Riderless Horses",
-     "artist": "Horace Vernet",
-     "date": "1820",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437888"
+     "title": "A Huntsman and a Peasant Woman by the Isar River with a View of Munich",
+     "artist": "Wilhelm von Kobell",
+     "date": "1823",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438118"
     },
     {
      "isAI": true,
@@ -3367,20 +3172,20 @@
    },
    "images": [
     {
-     "file": "h_436590.jpg",
+     "file": "h_436845.jpg",
      "isAI": false,
-     "title": "The Empress Elizabeth of Russia (1709–1762) on Horseback, Attended by a Page",
-     "artist": "Georg Christoph Grooth",
-     "date": "after 1743–49",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436590"
+     "title": "Copy after Rubens's \"Wolf and Fox Hunt\"",
+     "artist": "Sir Edwin Henry Landseer",
+     "date": "ca. 1824–26",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436845"
     },
     {
-     "file": "h_436843.jpg",
+     "file": "h_437051.jpg",
      "isAI": false,
-     "title": "Apollo and Aurora",
-     "artist": "Gerard de Lairesse",
-     "date": "1671",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436843"
+     "title": "A General and His Aide-de-camp",
+     "artist": "Ernest Meissonier",
+     "date": "1869",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437051"
     },
     {
      "file": "h_441359.jpg",
@@ -3406,28 +3211,28 @@
    },
    "images": [
     {
-     "file": "h_436945.jpg",
+     "file": "h_437074.jpg",
      "isAI": false,
-     "title": "Mademoiselle V. . . in the Costume of an Espada",
-     "artist": "Edouard Manet",
-     "date": "1862",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436945"
+     "title": "A Cavalry Engagement",
+     "artist": "Adam Frans van der Meulen",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437074"
     },
     {
-     "file": "h_436419.jpg",
+     "file": "h_436843.jpg",
      "isAI": false,
-     "title": "The Arab Falconer",
-     "artist": "Eugène Fromentin",
-     "date": "1864",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436419"
+     "title": "Apollo and Aurora",
+     "artist": "Gerard de Lairesse",
+     "date": "1671",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436843"
     },
     {
-     "file": "h_438113.jpg",
+     "file": "h_438465.jpg",
      "isAI": false,
-     "title": "Horsewoman",
-     "artist": "Théodore Géricault",
-     "date": "1820 or later",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438113"
+     "title": "Landscape with Travelers on a Woodland Path",
+     "artist": "Jan Brueghel the Elder",
+     "date": "ca. 1607",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438465"
     },
     {
      "isAI": true,
@@ -3445,28 +3250,28 @@
    },
    "images": [
     {
-     "file": "h_436974.jpg",
+     "file": "h_437219.jpg",
      "isAI": false,
-     "title": "Canal Side",
-     "artist": "Jacob Maris",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436974"
+     "title": "The Dispatch-Bearer",
+     "artist": "Alphonse-Marie-Adolphe de Neuville",
+     "date": "1880",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437219"
     },
     {
-     "file": "h_436189.jpg",
+     "file": "h_436419.jpg",
      "isAI": false,
-     "title": "Gendarmes d'Ordonnance",
-     "artist": "Edouard Detaille",
-     "date": "1894",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436189"
+     "title": "The Arab Falconer",
+     "artist": "Eugène Fromentin",
+     "date": "1864",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436419"
     },
     {
-     "file": "h_435616.jpg",
+     "file": "h_435858.jpg",
      "isAI": false,
-     "title": "Saint Dominic Resuscitating Napoleone Orsini",
-     "artist": "Bartolomeo degli Erri",
-     "date": "1467–74",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435616"
+     "title": "Cavalier and Shepherd",
+     "artist": "Francesco Casanova",
+     "date": "ca. 1770",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435858"
     },
     {
      "isAI": true,
@@ -3484,28 +3289,28 @@
    },
    "images": [
     {
-     "file": "h_435626.jpg",
+     "file": "h_435916.jpg",
      "isAI": false,
-     "title": "Porte de la Reine at Aigues-Mortes",
-     "artist": "Jean-Frédéric Bazille",
-     "date": "1867",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435626"
+     "title": "Henry II (1519–1559), King of France",
+     "artist": "François Clouet",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435916"
     },
     {
-     "file": "h_437051.jpg",
+     "file": "h_437220.jpg",
      "isAI": false,
-     "title": "A General and His Aide-de-camp",
-     "artist": "Ernest Meissonier",
-     "date": "1869",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437051"
+     "title": "A Cavalryman",
+     "artist": "Alphonse-Marie-Adolphe de Neuville",
+     "date": "1884",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437220"
     },
     {
-     "file": "h_437252.jpg",
+     "file": "h_437611.jpg",
      "isAI": false,
-     "title": "A Mosque",
-     "artist": "Alberto Pasini",
-     "date": "1886",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437252"
+     "title": "The Journey of the Magi",
+     "artist": "Sassetta (Stefano di Giovanni)",
+     "date": "ca. 1433–35",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437611"
     },
     {
      "isAI": true,
@@ -3523,14 +3328,6 @@
    },
    "images": [
     {
-     "file": "h_437074.jpg",
-     "isAI": false,
-     "title": "A Cavalry Engagement",
-     "artist": "Adam Frans van der Meulen",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437074"
-    },
-    {
      "file": "h_437260.jpg",
      "isAI": false,
      "title": "Troops on the March",
@@ -3539,12 +3336,20 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437260"
     },
     {
-     "file": "h_435916.jpg",
+     "file": "h_437660.jpg",
      "isAI": false,
-     "title": "Henry II (1519–1559), King of France",
-     "artist": "François Clouet",
+     "title": "Portrait of a Horseman",
+     "artist": "James Seymour",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435916"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437660"
+    },
+    {
+     "file": "h_436189.jpg",
+     "isAI": false,
+     "title": "Gendarmes d'Ordonnance",
+     "artist": "Edouard Detaille",
+     "date": "1894",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436189"
     },
     {
      "isAI": true,
@@ -3562,12 +3367,12 @@
    },
    "images": [
     {
-     "file": "h_437180.jpg",
+     "file": "h_437368.jpg",
      "isAI": false,
-     "title": "The Rebuke of Adam and Eve",
-     "artist": "Charles Joseph Natoire",
-     "date": "1740",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437180"
+     "title": "Holy Family with an Angel",
+     "artist": "Raffaellino del Garbo (also known as Raffaelle de' Capponi and Raffaelle de' Carli)",
+     "date": "ca. 1490",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437368"
     },
     {
      "file": "h_437815.jpg",
@@ -3578,12 +3383,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437815"
     },
     {
-     "file": "h_441965.jpg",
+     "file": "h_441229.jpg",
      "isAI": false,
-     "title": "Dead Christ Supported by Angels",
-     "artist": "Francesco Trevisani",
-     "date": "ca. 1710",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/441965"
+     "title": "Hagar and the Angel",
+     "artist": "Francesco Maffei",
+     "date": "ca. 1657",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441229"
     },
     {
      "isAI": true,
@@ -3601,12 +3406,12 @@
    },
    "images": [
     {
-     "file": "h_437509.jpg",
+     "file": "h_437527.jpg",
      "isAI": false,
-     "title": "Madonna and Child with Two Angels",
-     "artist": "Cosimo Rosselli",
-     "date": "early 1480s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437509"
+     "title": "The Glorification of the Eucharist",
+     "artist": "Peter Paul Rubens",
+     "date": "ca. 1630–32",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437527"
     },
     {
      "file": "h_437542.jpg",
@@ -3687,12 +3492,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/437101"
     },
     {
-     "file": "h_437371.jpg",
+     "file": "h_437423.jpg",
      "isAI": false,
-     "title": "The Agony in the Garden",
-     "artist": "Raphael (Raffaello Sanzio or Santi)",
-     "date": "ca. 1504",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437371"
+     "title": "The Immaculate Conception",
+     "artist": "Guido Reni",
+     "date": "1627",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437423"
     },
     {
      "file": "h_436511.jpg",
@@ -3757,20 +3562,20 @@
    },
    "images": [
     {
-     "file": "h_437423.jpg",
+     "file": "h_437509.jpg",
      "isAI": false,
-     "title": "The Immaculate Conception",
-     "artist": "Guido Reni",
-     "date": "1627",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437423"
+     "title": "Madonna and Child with Two Angels",
+     "artist": "Cosimo Rosselli",
+     "date": "early 1480s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437509"
     },
     {
-     "file": "h_436050.jpg",
+     "file": "h_436056.jpg",
      "isAI": false,
-     "title": "Saint Lucy and Her Mother at the Shrine of Saint Agatha; Saint Lucy Giving Alms; Saint Lucy before Paschasius; Saint Lucy Resisting Efforts to Move Her",
-     "artist": "Giovanni di Bartolommeo Cristiani",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436050"
+     "title": "Madonna and Child with Two Angels",
+     "artist": "Vittore Crivelli",
+     "date": "ca. 1481–82",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436056"
     },
     {
      "file": "h_437729.jpg",
@@ -3796,28 +3601,28 @@
    },
    "images": [
     {
-     "file": "h_436950.jpg",
+     "file": "h_436745.jpg",
      "isAI": false,
-     "title": "The Dead Christ with Angels",
-     "artist": "Edouard Manet",
-     "date": "1864",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436950"
+     "title": "Two Angels",
+     "artist": "North Italian Painter (Verona?)",
+     "date": "ca. 1330",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436745"
     },
     {
-     "file": "h_441229.jpg",
+     "file": "h_438821.jpg",
      "isAI": false,
-     "title": "Hagar and the Angel",
-     "artist": "Francesco Maffei",
-     "date": "ca. 1657",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/441229"
+     "title": "Ia Orana Maria (Hail Mary)",
+     "artist": "Paul Gauguin",
+     "date": "1891",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438821"
     },
     {
-     "file": "h_436056.jpg",
+     "file": "h_436198.jpg",
      "isAI": false,
-     "title": "Madonna and Child with Two Angels",
-     "artist": "Vittore Crivelli",
-     "date": "ca. 1481–82",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436056"
+     "title": "Saint Cecilia",
+     "artist": "Abraham van Diepenbeeck",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436198"
     },
     {
      "isAI": true,
@@ -3835,12 +3640,12 @@
    },
    "images": [
     {
-     "file": "h_436745.jpg",
+     "file": "h_436680.jpg",
      "isAI": false,
-     "title": "Two Angels",
-     "artist": "North Italian Painter (Verona?)",
-     "date": "ca. 1330",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436745"
+     "title": "The Annunciation of the Death of the Virgin",
+     "artist": "Samuel van Hoogstraten",
+     "date": "ca. 1670",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436680"
     },
     {
      "file": "h_436561.jpg",
@@ -3851,12 +3656,12 @@
      "sourceURL": "https://www.metmuseum.org/art/collection/search/436561"
     },
     {
-     "file": "h_436198.jpg",
+     "file": "h_436346.jpg",
      "isAI": false,
-     "title": "Saint Cecilia",
-     "artist": "Abraham van Diepenbeeck",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436198"
+     "title": "The Restoration of the Catholic Religion in Strasbourg",
+     "artist": "Claude Guy Hallé",
+     "date": "ca. 1681",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436346"
     },
     {
      "isAI": true,
@@ -3874,28 +3679,28 @@
    },
    "images": [
     {
-     "file": "h_437368.jpg",
+     "file": "h_437371.jpg",
      "isAI": false,
-     "title": "Holy Family with an Angel",
-     "artist": "Raffaellino del Garbo (also known as Raffaelle de' Capponi and Raffaelle de' Carli)",
-     "date": "ca. 1490",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437368"
+     "title": "The Agony in the Garden",
+     "artist": "Raphael (Raffaello Sanzio or Santi)",
+     "date": "ca. 1504",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437371"
     },
     {
-     "file": "h_436680.jpg",
+     "file": "h_436562.jpg",
      "isAI": false,
-     "title": "The Annunciation of the Death of the Virgin",
-     "artist": "Samuel van Hoogstraten",
-     "date": "ca. 1670",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436680"
+     "title": "The Conversion of Saint Paul",
+     "artist": "Benozzo Gozzoli (Benozzo di Lese di Sandro)",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436562"
     },
     {
-     "file": "h_436346.jpg",
+     "file": "h_436502.jpg",
      "isAI": false,
-     "title": "The Restoration of the Catholic Religion in Strasbourg",
-     "artist": "Claude Guy Hallé",
-     "date": "ca. 1681",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436346"
+     "title": "The Annunciation",
+     "artist": "Luca Giordano",
+     "date": "1672",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436502"
     },
     {
      "isAI": true,
@@ -3913,12 +3718,12 @@
    },
    "images": [
     {
-     "file": "h_435733.jpg",
+     "file": "h_436050.jpg",
      "isAI": false,
-     "title": "Madonna and Child Enthroned with Saints and Angels",
-     "artist": "Francesco Botticini (Francesco di Giovanni)",
-     "date": "1493–95",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435733"
+     "title": "Saint Lucy and Her Mother at the Shrine of Saint Agatha; Saint Lucy Giving Alms; Saint Lucy before Paschasius; Saint Lucy Resisting Efforts to Move Her",
+     "artist": "Giovanni di Bartolommeo Cristiani",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436050"
     },
     {
      "file": "h_437763.jpg",
