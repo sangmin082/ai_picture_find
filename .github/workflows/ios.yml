@@ -1,0 +1,54 @@
+name: iOS build
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths-ignore: ["**.md", "docs/**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Xcode project
+        run: |
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+
+      - name: Build and test (simulator)
+        run: |
+          set -o pipefail
+          device=$(xcrun simctl list devices available | grep -Eo 'iPhone [0-9]+ Pro Max' | sort -V | tail -1)
+          echo "Simulator: $device"
+          xcodebuild test \
+            -project SpotTheAI.xcodeproj -scheme SpotTheAI \
+            -destination "platform=iOS Simulator,name=$device" \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee xcodebuild.log | grep -E "error:|warning: unre|Test Case .* failed|BUILD|TEST|Executed" || true
+          grep -q "TEST SUCCEEDED" xcodebuild.log
+
+      - name: Report errors as annotations
+        if: failure()
+        run: |
+          # GitHub shows at most 10 annotations per step, so de-duplicate first.
+          grep -E "error:|XCTAssert|failed -" xcodebuild.log | sort -u | head -10 | while IFS= read -r line; do
+            echo "::error::${line//$'\n'/ }"
+          done
+          tail -40 xcodebuild.log
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: xcodebuild-log
+          path: xcodebuild.log

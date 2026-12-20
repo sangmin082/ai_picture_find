@@ -1,0 +1,2660 @@
+{
+ "version": 1,
+ "categories": {
+  "portrait": {
+   "ko": "초상화",
+   "en": "Portraits"
+  },
+  "landscape": {
+   "ko": "풍경",
+   "en": "Landscapes"
+  },
+  "still_life": {
+   "ko": "정물",
+   "en": "Still Life"
+  },
+  "animals": {
+   "ko": "동물",
+   "en": "Animals"
+  },
+  "flowers": {
+   "ko": "꽃",
+   "en": "Flowers"
+  },
+  "seascape": {
+   "ko": "바다",
+   "en": "Seascapes"
+  },
+  "cityscape": {
+   "ko": "도시와 건축",
+   "en": "Cities & Buildings"
+  },
+  "interior": {
+   "ko": "실내",
+   "en": "Interiors"
+  },
+  "horses": {
+   "ko": "말",
+   "en": "Horses"
+  },
+  "mythology": {
+   "ko": "신화와 성서",
+   "en": "Myth & Scripture"
+  }
+ },
+ "rounds": [
+  {
+   "id": "portrait-001",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_437146.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "Francesco Montemezzano",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437146"
+    },
+    {
+     "file": "h_437000.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "Master of the Castello Nativity",
+     "date": "probably 1450s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437000"
+    },
+    {
+     "file": "h_435615.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Fra Bartolomeo (Bartolomeo di Paolo del Fattorino)",
+     "date": "shortly after 1497",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435615"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-002",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_437917.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "Cornelis de Vos",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437917"
+    },
+    {
+     "file": "h_437610.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Andrea del Sarto (Andrea d'Agnolo)",
+     "date": "1528–29",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437610"
+    },
+    {
+     "file": "h_437390.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "Rembrandt (Rembrandt van Rijn)",
+     "date": "1633",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437390"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-003",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_435980.jpg",
+     "isAI": false,
+     "title": "Portrait of a Child",
+     "artist": "Camille Corot",
+     "date": "ca. 1835",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435980"
+    },
+    {
+     "file": "h_436480.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "German (Nuremberg) Painter",
+     "date": "1491",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436480"
+    },
+    {
+     "file": "h_437893.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Johannes Verspronck",
+     "date": "1645",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437893"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-004",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_435895.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "George Chinnery",
+     "date": "1825–28",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435895"
+    },
+    {
+     "file": "h_437859.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "Giovanni di Francesco del Cervelliera",
+     "date": "ca. 1445",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437859"
+    },
+    {
+     "file": "h_436521.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Hugo van der Goes",
+     "date": "ca. 1475",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436521"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-005",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_441115.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Anton Raphael Mengs",
+     "date": "1776",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441115"
+    },
+    {
+     "file": "h_437504.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "George Romney",
+     "date": "1795",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437504"
+    },
+    {
+     "file": "h_437759.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "Bernhard Strigel",
+     "date": "ca. 1510–15",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437759"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-006",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_436210.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Gerrit Dou",
+     "date": "ca. 1665",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436210"
+    },
+    {
+     "file": "h_435856.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Eugène Carrière",
+     "date": "ca. 1893",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435856"
+    },
+    {
+     "file": "h_436490.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Domenico Ghirlandaio (Domenico Bigordi)",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436490"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-007",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_436258.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Anthony van Dyck",
+     "date": "ca. 1620–21",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436258"
+    },
+    {
+     "file": "h_435951.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Corneille de Lyon",
+     "date": "ca. 1540–50",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435951"
+    },
+    {
+     "file": "h_437397.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Rembrandt (Rembrandt van Rijn)",
+     "date": "1660",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437397"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-008",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_435779.jpg",
+     "isAI": false,
+     "title": "Portrait of a Woman",
+     "artist": "British Painter",
+     "date": "ca. 1600",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435779"
+    },
+    {
+     "file": "h_436631.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "George Henry Harlow",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436631"
+    },
+    {
+     "file": "h_437843.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Italian Painter",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437843"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-009",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_437400.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Rembrandt (Rembrandt van Rijn)",
+     "date": "ca. 1655–60",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437400"
+    },
+    {
+     "file": "h_436211.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man (Self-Portrait?)",
+     "artist": "Willem Drost",
+     "date": "1653 or 1655",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436211"
+    },
+    {
+     "file": "h_437874.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man, Possibly a Self-Portrait",
+     "artist": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+     "date": "ca. 1635",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437874"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "portrait-010",
+   "category": "portrait",
+   "hint": {
+    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
+    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+   },
+   "images": [
+    {
+     "file": "h_436254.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Anthony van Dyck",
+     "date": "ca. 1618",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436254"
+    },
+    {
+     "file": "h_436297.jpg",
+     "isAI": false,
+     "title": "Self-Portrait",
+     "artist": "Henri Fantin-Latour",
+     "date": "ca. 1858",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436297"
+    },
+    {
+     "file": "h_437728.jpg",
+     "isAI": false,
+     "title": "Portrait of a Man",
+     "artist": "Spanish (Andalusian) Painter",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437728"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_portrait_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-001",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_441755.jpg",
+     "isAI": false,
+     "title": "Landscape Study with Clouds",
+     "artist": "Emile Loubon",
+     "date": "ca. 1829–31",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441755"
+    },
+    {
+     "file": "h_438640.jpg",
+     "isAI": false,
+     "title": "Mountainous Landscape at Vicovaro",
+     "artist": "Simon Denis",
+     "date": "ca. 1786–97",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438640"
+    },
+    {
+     "file": "h_435964.jpg",
+     "isAI": false,
+     "title": "Landscape with Figures (Les Bohémiens)",
+     "artist": "Camille Corot",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435964"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-002",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_435857.jpg",
+     "isAI": false,
+     "title": "Landscape with a Cave",
+     "artist": "Théodore Caruelle d'Aligny",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435857"
+    },
+    {
+     "file": "h_437983.jpg",
+     "isAI": false,
+     "title": "A Roman Landscape with Figures",
+     "artist": "Goffredo Wals",
+     "date": "probably 1630s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437983"
+    },
+    {
+     "file": "h_436826.jpg",
+     "isAI": false,
+     "title": "Winter Landscape, Holland",
+     "artist": "Barend Cornelis Koekkoek",
+     "date": "1833",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436826"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-003",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_437545.jpg",
+     "isAI": false,
+     "title": "Landscape with a Village in the Distance",
+     "artist": "Jacob van Ruisdael",
+     "date": "1646",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437545"
+    },
+    {
+     "file": "h_436248.jpg",
+     "isAI": false,
+     "title": "A Young Woman in a Landscape",
+     "artist": "Dutch Painter",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436248"
+    },
+    {
+     "file": "h_437039.jpg",
+     "isAI": false,
+     "title": "Classical Landscape with Figures",
+     "artist": "Henri Mauperché",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437039"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-004",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_437760.jpg",
+     "isAI": false,
+     "title": "Landscape with Cattle",
+     "artist": "Jacob van Strij",
+     "date": "probably ca. 1800",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437760"
+    },
+    {
+     "file": "h_435906.jpg",
+     "isAI": false,
+     "title": "Pastoral Landscape: The Roman Campagna",
+     "artist": "Claude Lorrain (Claude Gellée)",
+     "date": "ca. 1639",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435906"
+    },
+    {
+     "file": "h_438849.jpg",
+     "isAI": false,
+     "title": "Landscape",
+     "artist": "Carl Rottmann",
+     "date": "ca. 1835–45",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438849"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-005",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_436594.jpg",
+     "isAI": false,
+     "title": "Fantastic Landscape",
+     "artist": "Francesco Guardi",
+     "date": "ca. 1765",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436594"
+    },
+    {
+     "file": "h_436229.jpg",
+     "isAI": false,
+     "title": "Imaginary Landscape",
+     "artist": "Gaspard Dughet",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436229"
+    },
+    {
+     "file": "h_436595.jpg",
+     "isAI": false,
+     "title": "Fantastic Landscape",
+     "artist": "Francesco Guardi",
+     "date": "ca. 1765",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436595"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-006",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_437519.jpg",
+     "isAI": false,
+     "title": "A River Landscape",
+     "artist": "Théodore Rousseau",
+     "date": "ca. 1845–50",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437519"
+    },
+    {
+     "file": "h_436441.jpg",
+     "isAI": false,
+     "title": "Wooded Upland Landscape",
+     "artist": "Thomas Gainsborough",
+     "date": "probably 1783",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436441"
+    },
+    {
+     "file": "h_436090.jpg",
+     "isAI": false,
+     "title": "Landscape with a Sunlit Stream",
+     "artist": "Charles-François Daubigny",
+     "date": "ca. 1877",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436090"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-007",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_436831.jpg",
+     "isAI": false,
+     "title": "An Extensive Wooded Landscape",
+     "artist": "Philips Koninck",
+     "date": "1670s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436831"
+    },
+    {
+     "file": "h_435590.jpg",
+     "isAI": false,
+     "title": "Family Group in a Landscape",
+     "artist": "Jacques d'Arthois",
+     "date": "ca. 1645",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435590"
+    },
+    {
+     "file": "h_439844.jpg",
+     "isAI": false,
+     "title": "Heroic Landscape with Rainbow",
+     "artist": "Joseph Anton Koch",
+     "date": "1824",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/439844"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-008",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_437191.jpg",
+     "isAI": false,
+     "title": "Landscape at Sunset",
+     "artist": "Aert van der Neer",
+     "date": "1650s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437191"
+    },
+    {
+     "file": "h_435684.jpg",
+     "isAI": false,
+     "title": "Roman Landscape",
+     "artist": "Arnold Böcklin",
+     "date": "ca. 1850–52",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435684"
+    },
+    {
+     "file": "h_436455.jpg",
+     "isAI": false,
+     "title": "Evening: Landscape with an Aqueduct",
+     "artist": "Théodore Géricault",
+     "date": "1818",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436455"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-009",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_436832.jpg",
+     "isAI": false,
+     "title": "Wide River Landscape",
+     "artist": "Philips Koninck",
+     "date": "ca. 1648–49",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436832"
+    },
+    {
+     "file": "h_435756.jpg",
+     "isAI": false,
+     "title": "A Classical Landscape",
+     "artist": "Sébastien Bourdon",
+     "date": "probably 1660s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435756"
+    },
+    {
+     "file": "h_437323.jpg",
+     "isAI": false,
+     "title": "A Brazilian Landscape",
+     "artist": "Frans Post",
+     "date": "1650",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437323"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "landscape-010",
+   "category": "landscape",
+   "hint": {
+    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
+    "en": "Look for branches and horizons that melt into each other."
+   },
+   "images": [
+    {
+     "file": "h_436451.jpg",
+     "isAI": false,
+     "title": "Tahitian Landscape",
+     "artist": "Paul Gauguin",
+     "date": "1892",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436451"
+    },
+    {
+     "file": "h_437657.jpg",
+     "isAI": false,
+     "title": "Landscape at Saint-Ouen",
+     "artist": "Georges Seurat",
+     "date": "1878 or 1879",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437657"
+    },
+    {
+     "file": "h_437102.jpg",
+     "isAI": false,
+     "title": "Landscape with a Cottage",
+     "artist": "Pieter de Molijn",
+     "date": "1629",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437102"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_landscape_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-001",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_436293.jpg",
+     "isAI": false,
+     "title": "Still Life with Flowers and Fruit",
+     "artist": "Henri Fantin-Latour",
+     "date": "1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436293"
+    },
+    {
+     "file": "h_436450.jpg",
+     "isAI": false,
+     "title": "Still Life",
+     "artist": "Paul Gauguin",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436450"
+    },
+    {
+     "file": "h_436292.jpg",
+     "isAI": false,
+     "title": "Still Life with Roses and Fruit",
+     "artist": "Henri Fantin-Latour",
+     "date": "1863",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436292"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-002",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_435663.jpg",
+     "isAI": false,
+     "title": "Still Life with Lobster and Fruit",
+     "artist": "Abraham van Beyeren",
+     "date": "probably early 1650s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435663"
+    },
+    {
+     "file": "h_888924.jpg",
+     "isAI": false,
+     "title": "Still Life with a Vase of Flowers, Melon, Peaches, and Grapes",
+     "artist": "Charlotte Eustache Sophie de Fuligny Damas, marquise de Grollier",
+     "date": "1780",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/888924"
+    },
+    {
+     "file": "h_816519.jpg",
+     "isAI": false,
+     "title": "Still Life of Grapes and Peaches",
+     "artist": "Panfilo Nuvolone",
+     "date": "ca. 1617",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816519"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-003",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_436305.jpg",
+     "isAI": false,
+     "title": "Still Life",
+     "artist": "Georg Flegel",
+     "date": "probably ca. 1625–30",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436305"
+    },
+    {
+     "file": "h_436636.jpg",
+     "isAI": false,
+     "title": "Still Life with a Glass and Oysters",
+     "artist": "Jan Davidsz de Heem",
+     "date": "ca. 1640",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436636"
+    },
+    {
+     "file": "h_436345.jpg",
+     "isAI": false,
+     "title": "Still Life with Strawberries",
+     "artist": "Italian Painter",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436345"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-004",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_436637.jpg",
+     "isAI": false,
+     "title": "Still Life: A Banqueting Scene",
+     "artist": "Jan Davidsz de Heem",
+     "date": "ca. 1640–41",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436637"
+    },
+    {
+     "file": "h_437428.jpg",
+     "isAI": false,
+     "title": "Still Life with Peaches and Grapes",
+     "artist": "Auguste Renoir",
+     "date": "1881",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437428"
+    },
+    {
+     "file": "h_435882.jpg",
+     "isAI": false,
+     "title": "Still Life with Apples and a Pot of Primroses",
+     "artist": "Paul Cézanne",
+     "date": "ca. 1890",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435882"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-005",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_437999.jpg",
+     "isAI": false,
+     "title": "Still Life with Teapot and Fruit",
+     "artist": "Paul Gauguin",
+     "date": "1896",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437999"
+    },
+    {
+     "file": "h_437916.jpg",
+     "isAI": false,
+     "title": "Still Life with Cheese",
+     "artist": "Antoine Vollon",
+     "date": "probably late 1870s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437916"
+    },
+    {
+     "file": "h_436976.jpg",
+     "isAI": false,
+     "title": "Still Life with Poppy, Insects, and Reptiles",
+     "artist": "Otto Marseus van Schrieck",
+     "date": "ca. 1670",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436976"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-006",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_436805.jpg",
+     "isAI": false,
+     "title": "Still Life with Fruit, Glassware, and a Wanli Bowl",
+     "artist": "Willem Kalf",
+     "date": "1659",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436805"
+    },
+    {
+     "file": "h_437513.jpg",
+     "isAI": false,
+     "title": "Still Life with Ham",
+     "artist": "Philippe Rousseau",
+     "date": "1870s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437513"
+    },
+    {
+     "file": "h_437429.jpg",
+     "isAI": false,
+     "title": "Still Life with Peaches",
+     "artist": "Auguste Renoir",
+     "date": "1881",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437429"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-007",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_436186.jpg",
+     "isAI": false,
+     "title": "Still Life with Silver",
+     "artist": "Alexandre François Desportes",
+     "date": "1720s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436186"
+    },
+    {
+     "file": "h_438543.jpg",
+     "isAI": false,
+     "title": "Still Life with Shells and a Chip-Wood Box",
+     "artist": "Sebastian Stoskopff",
+     "date": "late 1620s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438543"
+    },
+    {
+     "file": "h_436698.jpg",
+     "isAI": false,
+     "title": "Still Life: A Basket of Grapes and Other Fruit",
+     "artist": "Jacob van Hulsdonck",
+     "date": "probably ca. 1635–45",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436698"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-008",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_441104.jpg",
+     "isAI": false,
+     "title": "Still Life with Flowers and Prickly Pears",
+     "artist": "Auguste Renoir",
+     "date": "ca. 1885",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441104"
+    },
+    {
+     "file": "h_435884.jpg",
+     "isAI": false,
+     "title": "Still Life with Jar, Cup, and Apples",
+     "artist": "Paul Cézanne",
+     "date": "ca. 1877",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435884"
+    },
+    {
+     "file": "h_435883.jpg",
+     "isAI": false,
+     "title": "Still Life with Apples and Pears",
+     "artist": "Paul Cézanne",
+     "date": "ca. 1891–92",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435883"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-009",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_816624.jpg",
+     "isAI": false,
+     "title": "Basket of Fruit",
+     "artist": "Bartolomeo Cavarozzi",
+     "date": "ca. 1620",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816624"
+    },
+    {
+     "file": "h_442356.jpg",
+     "isAI": false,
+     "title": "Still Life with Silver and Gold Plate, Shells, and a Sword",
+     "artist": "Meiffren Conte",
+     "date": "fourth quarter 17th century",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/442356"
+    },
+    {
+     "file": "h_437238.jpg",
+     "isAI": false,
+     "title": "Still Life of Fruit and Game",
+     "artist": "Pieter van Overschee",
+     "date": "1645",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437238"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "still_life-010",
+   "category": "still_life",
+   "hint": {
+    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
+    "en": "Check whether shadows and object edges stay consistent."
+   },
+   "images": [
+    {
+     "file": "h_435881.jpg",
+     "isAI": false,
+     "title": "Still Life with a Ginger Jar and Eggplants",
+     "artist": "Paul Cézanne",
+     "date": "1893–94",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435881"
+    },
+    {
+     "file": "h_436294.jpg",
+     "isAI": false,
+     "title": "Still Life with Pansies",
+     "artist": "Henri Fantin-Latour",
+     "date": "1874",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436294"
+    },
+    {
+     "file": "h_437317.jpg",
+     "isAI": false,
+     "title": "Still Life with Apples and Pitcher",
+     "artist": "Camille Pissarro",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437317"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_still_life_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-001",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_436516.jpg",
+     "isAI": false,
+     "title": "The Triumph of Fame; (reverse) Impresa of the Medici Family and Arms of the Medici and Tornabuoni Families",
+     "artist": "Giovanni di ser Giovanni Guidi (called Scheggia)",
+     "date": "ca. 1449",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436516"
+    },
+    {
+     "file": "h_436836.jpg",
+     "isAI": false,
+     "title": "Allegory of Music",
+     "artist": "Laurent de La Hyre",
+     "date": "1649",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436836"
+    },
+    {
+     "file": "h_816621.jpg",
+     "isAI": false,
+     "title": "Roman Landscape with a Shepherd and Sheep",
+     "artist": "Giovanni Benedetto Castiglione (Il Grechetto)",
+     "date": "late 1640s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816621"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-002",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_438822.jpg",
+     "isAI": false,
+     "title": "The Repast of the Lion",
+     "artist": "Henri Rousseau (le Douanier)",
+     "date": "ca. 1907",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438822"
+    },
+    {
+     "file": "h_436504.jpg",
+     "isAI": false,
+     "title": "The Adoration of the Magi",
+     "artist": "Giotto di Bondone",
+     "date": "possibly ca. 1320",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436504"
+    },
+    {
+     "file": "h_436007.jpg",
+     "isAI": false,
+     "title": "After the Hunt",
+     "artist": "Gustave Courbet",
+     "date": "ca. 1859",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436007"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-003",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_437780.jpg",
+     "isAI": false,
+     "title": "Shepherds and Sheep",
+     "artist": "David Teniers the Younger",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437780"
+    },
+    {
+     "file": "h_436570.jpg",
+     "isAI": false,
+     "title": "The Adoration of the Shepherds",
+     "artist": "El Greco (Domenikos Theotokopoulos)",
+     "date": "ca. 1605–10",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436570"
+    },
+    {
+     "file": "h_436870.jpg",
+     "isAI": false,
+     "title": "Choosing the Dinner",
+     "artist": "Alexandre-Louis Leloir",
+     "date": "1872",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436870"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-004",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_436100.jpg",
+     "isAI": false,
+     "title": "The Nativity",
+     "artist": "Gerard David",
+     "date": "early 1480s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436100"
+    },
+    {
+     "file": "h_437157.jpg",
+     "isAI": false,
+     "title": "Christ in the Wilderness",
+     "artist": "Moretto da Brescia (Alessandro Bonvicino)",
+     "date": "ca. 1515–20",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437157"
+    },
+    {
+     "file": "h_436545.jpg",
+     "isAI": false,
+     "title": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+     "artist": "Goya (Francisco de Goya y Lucientes)",
+     "date": "1787–88",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436545"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-005",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_782307.jpg",
+     "isAI": false,
+     "title": "Dying Stag",
+     "artist": "Sir Edwin Henry Landseer",
+     "date": "ca. 1830",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/782307"
+    },
+    {
+     "file": "h_435907.jpg",
+     "isAI": false,
+     "title": "Sunrise",
+     "artist": "Claude Lorrain (Claude Gellée)",
+     "date": "possibly 1646–47",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435907"
+    },
+    {
+     "file": "h_435887.jpg",
+     "isAI": false,
+     "title": "The Silver Tureen",
+     "artist": "Jean Siméon Chardin",
+     "date": "ca. 1728–30",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435887"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-006",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_782306.jpg",
+     "isAI": false,
+     "title": "A Deerhound",
+     "artist": "Sir Edwin Henry Landseer",
+     "date": "1826",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/782306"
+    },
+    {
+     "file": "h_437936.jpg",
+     "isAI": false,
+     "title": "Ariadne",
+     "artist": "George Frederic Watts",
+     "date": "1894",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437936"
+    },
+    {
+     "file": "h_438128.jpg",
+     "isAI": false,
+     "title": "The Flight into Egypt",
+     "artist": "Giovanni Battista Tiepolo",
+     "date": "ca. 1767–70",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438128"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-007",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_436062.jpg",
+     "isAI": false,
+     "title": "Piping Shepherds",
+     "artist": "Aelbert Cuyp",
+     "date": "ca. 1643–44",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436062"
+    },
+    {
+     "file": "h_437376.jpg",
+     "isAI": false,
+     "title": "A Cat Stealing Fish",
+     "artist": "Giuseppe Recco",
+     "date": "late 1660s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437376"
+    },
+    {
+     "file": "h_437528.jpg",
+     "isAI": false,
+     "title": "The Holy Family with Saints Francis and Anne and the Infant Saint John the Baptist",
+     "artist": "Peter Paul Rubens",
+     "date": "early or mid-1630s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437528"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-008",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_435701.jpg",
+     "isAI": false,
+     "title": "Environs of Fontainebleau: Woodland and Cattle",
+     "artist": "Auguste-François Bonheur",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435701"
+    },
+    {
+     "file": "h_437764.jpg",
+     "isAI": false,
+     "title": "The Third Duke of Dorset's Hunter with a Groom and a Dog",
+     "artist": "George Stubbs",
+     "date": "1768",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437764"
+    },
+    {
+     "file": "h_436014.jpg",
+     "isAI": false,
+     "title": "Hunting Dogs with Dead Hare",
+     "artist": "Gustave Courbet",
+     "date": "1857",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436014"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-009",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_438636.jpg",
+     "isAI": false,
+     "title": "Cow in a Barn",
+     "artist": "Camille Corot",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438636"
+    },
+    {
+     "file": "h_437518.jpg",
+     "isAI": false,
+     "title": "A River in a Meadow",
+     "artist": "Théodore Rousseau",
+     "date": "ca. 1840",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437518"
+    },
+    {
+     "file": "h_437234.jpg",
+     "isAI": false,
+     "title": "Dog Guarding Dead Game",
+     "artist": "Jean-Baptiste Oudry",
+     "date": "1753",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437234"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "animals-010",
+   "category": "animals",
+   "hint": {
+    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
+    "en": "Count the legs and check the shape of paws and eyes."
+   },
+   "images": [
+    {
+     "file": "h_435852.jpg",
+     "isAI": false,
+     "title": "Two Children Teasing a Cat",
+     "artist": "Annibale Carracci",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435852"
+    },
+    {
+     "file": "h_437846.jpg",
+     "isAI": false,
+     "title": "Going to Market",
+     "artist": "Constant Troyon",
+     "date": "1860",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437846"
+    },
+    {
+     "file": "h_435704.jpg",
+     "isAI": false,
+     "title": "A Limier Briquet Hound",
+     "artist": "Rosa Bonheur",
+     "date": "ca. 1856",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435704"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_animals_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-001",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_437867.jpg",
+     "isAI": false,
+     "title": "A Bouquet of Flowers in a Crystal Vase",
+     "artist": "Nicolaes van Veerendael",
+     "date": "1662",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437867"
+    },
+    {
+     "file": "h_437402.jpg",
+     "isAI": false,
+     "title": "Woman with a Pink",
+     "artist": "Rembrandt (Rembrandt van Rijn)",
+     "date": "early 1660s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437402"
+    },
+    {
+     "file": "h_436946.jpg",
+     "isAI": false,
+     "title": "The Brioche",
+     "artist": "Edouard Manet",
+     "date": "1870",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436946"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-002",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_437148.jpg",
+     "isAI": false,
+     "title": "Flowers in a Blue Vase",
+     "artist": "Adolphe Monticelli",
+     "date": "1879–1883",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437148"
+    },
+    {
+     "file": "h_436175.jpg",
+     "isAI": false,
+     "title": "Basket of Flowers",
+     "artist": "Eugène Delacroix",
+     "date": "1848–49",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436175"
+    },
+    {
+     "file": "h_827660.jpg",
+     "isAI": false,
+     "title": "A Bouquet of Flowers",
+     "artist": "Clara Peeters",
+     "date": "ca. 1612",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/827660"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-003",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_437381.jpg",
+     "isAI": false,
+     "title": "Etruscan Vase with Flowers",
+     "artist": "Odilon Redon",
+     "date": "1900–1910",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437381"
+    },
+    {
+     "file": "h_437398.jpg",
+     "isAI": false,
+     "title": "Flora",
+     "artist": "Rembrandt (Rembrandt van Rijn)",
+     "date": "ca. 1654",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437398"
+    },
+    {
+     "file": "h_437984.jpg",
+     "isAI": false,
+     "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+     "artist": "Vincent van Gogh",
+     "date": "1889",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437984"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-004",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_437864.jpg",
+     "isAI": false,
+     "title": "Vase of Flowers and Conch Shell",
+     "artist": "Anne Vallayer-Coster",
+     "date": "1780",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437864"
+    },
+    {
+     "file": "h_437920.jpg",
+     "isAI": false,
+     "title": "A Vase with Flowers",
+     "artist": "Jacob Vosmaer",
+     "date": "probably 1613",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437920"
+    },
+    {
+     "file": "h_679686.jpg",
+     "isAI": false,
+     "title": "Hortensia",
+     "artist": "Fernand Khnopff",
+     "date": "1884",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/679686"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-005",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_816522.jpg",
+     "isAI": false,
+     "title": "Flowers in a Grotesque Vase",
+     "artist": "Orsola Maddalena Caccia",
+     "date": "ca. 1635",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/816522"
+    },
+    {
+     "file": "h_436528.jpg",
+     "isAI": false,
+     "title": "Irises",
+     "artist": "Vincent van Gogh",
+     "date": "1890",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436528"
+    },
+    {
+     "file": "h_436634.jpg",
+     "isAI": false,
+     "title": "A Vase of Flowers",
+     "artist": "Margareta Haverman",
+     "date": "1716",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436634"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-006",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_437378.jpg",
+     "isAI": false,
+     "title": "Bouquet in a Chinese Vase",
+     "artist": "Odilon Redon",
+     "date": "ca. 1912–14",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437378"
+    },
+    {
+     "file": "h_437382.jpg",
+     "isAI": false,
+     "title": "Vase of Flowers (Pink Background)",
+     "artist": "Odilon Redon",
+     "date": "ca. 1906",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437382"
+    },
+    {
+     "file": "h_438031.jpg",
+     "isAI": false,
+     "title": "Summer Flowers",
+     "artist": "Henri Fantin-Latour",
+     "date": "1880",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438031"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-007",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_436026.jpg",
+     "isAI": false,
+     "title": "Spring Flowers",
+     "artist": "Gustave Courbet",
+     "date": "ca. 1855–60",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436026"
+    },
+    {
+     "file": "h_435573.jpg",
+     "isAI": false,
+     "title": "Flora and Zephyr",
+     "artist": "Jacopo Amigoni",
+     "date": "1730s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435573"
+    },
+    {
+     "file": "h_436525.jpg",
+     "isAI": false,
+     "title": "Bouquet of Flowers in a Vase",
+     "artist": "Vincent van Gogh",
+     "date": "1890",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436525"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-008",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_436290.jpg",
+     "isAI": false,
+     "title": "Flowers by a Stone Vase",
+     "artist": "Peter Faes",
+     "date": "1786",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436290"
+    },
+    {
+     "file": "h_437985.jpg",
+     "isAI": false,
+     "title": "Pansies",
+     "artist": "Henri Fantin-Latour",
+     "date": "1903",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437985"
+    },
+    {
+     "file": "h_436121.jpg",
+     "isAI": false,
+     "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+     "artist": "Edgar Degas",
+     "date": "1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436121"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-009",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_437995.jpg",
+     "isAI": false,
+     "title": "Roses in a Bowl",
+     "artist": "Henri Fantin-Latour",
+     "date": "1883",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437995"
+    },
+    {
+     "file": "h_438012.jpg",
+     "isAI": false,
+     "title": "Bouquet of Chrysanthemums",
+     "artist": "Auguste Renoir",
+     "date": "1881",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438012"
+    },
+    {
+     "file": "h_436530.jpg",
+     "isAI": false,
+     "title": "Oleanders",
+     "artist": "Vincent van Gogh",
+     "date": "1888",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436530"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "flowers-010",
+   "category": "flowers",
+   "hint": {
+    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
+    "en": "See whether petals and stems actually connect."
+   },
+   "images": [
+    {
+     "file": "h_436291.jpg",
+     "isAI": false,
+     "title": "Flowers in a Stone Vase",
+     "artist": "Peter Faes",
+     "date": "1786",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436291"
+    },
+    {
+     "file": "h_435639.jpg",
+     "isAI": false,
+     "title": "Vase of Flowers in a Niche",
+     "artist": "Michel Bruno Bellengé",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435639"
+    },
+    {
+     "file": "h_436216.jpg",
+     "isAI": false,
+     "title": "Portrait of a Young Woman as a Vestal Virgin",
+     "artist": "François Hubert Drouais",
+     "date": "1767",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436216"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_flowers_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-001",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_459109.jpg",
+     "isAI": false,
+     "title": "Figures on the Beach",
+     "artist": "Auguste Renoir",
+     "date": "1890",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/459109"
+    },
+    {
+     "file": "h_437876.jpg",
+     "isAI": false,
+     "title": "Entrance to a Dutch Port",
+     "artist": "Willem van de Velde II",
+     "date": "ca. 1665",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437876"
+    },
+    {
+     "file": "h_437854.jpg",
+     "isAI": false,
+     "title": "Whalers",
+     "artist": "Joseph Mallord William Turner",
+     "date": "ca. 1845",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437854"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-002",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_441379.jpg",
+     "isAI": false,
+     "title": "The North Cape by Moonlight",
+     "artist": "Peder Balke",
+     "date": "1848",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441379"
+    },
+    {
+     "file": "h_438380.jpg",
+     "isAI": false,
+     "title": "Fishing Boats on a River",
+     "artist": "Salomon van Ruysdael",
+     "date": "early 1660s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438380"
+    },
+    {
+     "file": "h_437103.jpg",
+     "isAI": false,
+     "title": "Harbor Scene: An English Ship with Sails Loosened Firing a Gun",
+     "artist": "Peter Monamy",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437103"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-003",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_436006.jpg",
+     "isAI": false,
+     "title": "Marine: The Waterspout",
+     "artist": "Gustave Courbet",
+     "date": "1870",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436006"
+    },
+    {
+     "file": "h_436005.jpg",
+     "isAI": false,
+     "title": "The Calm Sea",
+     "artist": "Gustave Courbet",
+     "date": "1869",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436005"
+    },
+    {
+     "file": "h_437585.jpg",
+     "isAI": false,
+     "title": "Market by the Seashore",
+     "artist": "Salomon van Ruysdael",
+     "date": "1637",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437585"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-004",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_435908.jpg",
+     "isAI": false,
+     "title": "The Trojan Women Setting Fire to Their Fleet",
+     "artist": "Claude Lorrain (Claude Gellée)",
+     "date": "ca. 1643",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435908"
+    },
+    {
+     "file": "h_436225.jpg",
+     "isAI": false,
+     "title": "Grappling for the Lost Cable",
+     "artist": "Robert Charles Dudley",
+     "date": "ca. 1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436225"
+    },
+    {
+     "file": "h_438144.jpg",
+     "isAI": false,
+     "title": "The \"Kearsarge\" at Boulogne",
+     "artist": "Edouard Manet",
+     "date": "1864",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438144"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-005",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_437979.jpg",
+     "isAI": false,
+     "title": "Ship by Moonlight",
+     "artist": "Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian)",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437979"
+    },
+    {
+     "file": "h_438950.jpg",
+     "isAI": false,
+     "title": "A Storm off the Normandy Coast",
+     "artist": "Eugène Isabey",
+     "date": "probably 1850s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438950"
+    },
+    {
+     "file": "h_438952.jpg",
+     "isAI": false,
+     "title": "View from the Citadel Ramparts in Copenhagen by Moonlight",
+     "artist": "Martinus Rørbye",
+     "date": "1839",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438952"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-006",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_436012.jpg",
+     "isAI": false,
+     "title": "The Fishing Boat",
+     "artist": "Gustave Courbet",
+     "date": "1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436012"
+    },
+    {
+     "file": "h_436176.jpg",
+     "isAI": false,
+     "title": "Christ Asleep during the Tempest",
+     "artist": "Eugène Delacroix",
+     "date": "ca. 1853",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436176"
+    },
+    {
+     "file": "h_435673.jpg",
+     "isAI": false,
+     "title": "The Outer Harbor of Brest",
+     "artist": "Henri Joseph van Blarenberghe",
+     "date": "1773",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435673"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-007",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_436226.jpg",
+     "isAI": false,
+     "title": "Homeward Bound: \"The Great Eastern\"",
+     "artist": "Robert Charles Dudley",
+     "date": "ca. 1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436226"
+    },
+    {
+     "file": "h_436947.jpg",
+     "isAI": false,
+     "title": "Boating",
+     "artist": "Edouard Manet",
+     "date": "1874",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436947"
+    },
+    {
+     "file": "h_436223.jpg",
+     "isAI": false,
+     "title": "Landing the Shore End of the Atlantic Cable",
+     "artist": "Robert Charles Dudley",
+     "date": "1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436223"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-008",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_438374.jpg",
+     "isAI": false,
+     "title": "A Beach with Fishing Boats",
+     "artist": "Jan van Goyen",
+     "date": "probably 1653",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438374"
+    },
+    {
+     "file": "h_436228.jpg",
+     "isAI": false,
+     "title": "Making the Splice between the Shore End and the Ocean Cable",
+     "artist": "Robert Charles Dudley",
+     "date": "ca. 1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436228"
+    },
+    {
+     "file": "h_436227.jpg",
+     "isAI": false,
+     "title": "Landing at Newfoundland",
+     "artist": "Robert Charles Dudley",
+     "date": "ca. 1866",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436227"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-009",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_435842.jpg",
+     "isAI": false,
+     "title": "A State Yacht and Other Craft in Calm Water",
+     "artist": "Jan van de Cappelle",
+     "date": "ca. 1660",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435842"
+    },
+    {
+     "file": "h_436785.jpg",
+     "isAI": false,
+     "title": "Honfleur",
+     "artist": "Johan Barthold Jongkind",
+     "date": "1865",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436785"
+    },
+    {
+     "file": "h_436445.jpg",
+     "isAI": false,
+     "title": "The Translation of the Holy House of Loreto",
+     "artist": "Saturnino Gatti",
+     "date": "ca. 1490",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436445"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seascape-010",
+   "category": "seascape",
+   "hint": {
+    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
+    "en": "Inspect masts, rigging and repeating wave patterns."
+   },
+   "images": [
+    {
+     "file": "h_437587.jpg",
+     "isAI": false,
+     "title": "Marine",
+     "artist": "Salomon van Ruysdael",
+     "date": "1650",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437587"
+    },
+    {
+     "file": "h_437914.jpg",
+     "isAI": false,
+     "title": "Calm Sea",
+     "artist": "Simon de Vlieger",
+     "date": "after 1640",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437914"
+    },
+    {
+     "file": "h_436021.jpg",
+     "isAI": false,
+     "title": "The Sea",
+     "artist": "Gustave Courbet",
+     "date": "1865 or later",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436021"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_seascape_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-001",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_436598.jpg",
+     "isAI": false,
+     "title": "Santa Maria della Salute",
+     "artist": "Francesco Guardi",
+     "date": "mid- to late 1760s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436598"
+    },
+    {
+     "file": "h_437686.jpg",
+     "isAI": false,
+     "title": "Rue Eugène Moussoir at Moret: Winter",
+     "artist": "Alfred Sisley",
+     "date": "1891",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437686"
+    },
+    {
+     "file": "h_437460.jpg",
+     "isAI": false,
+     "title": "A Canal in Venice",
+     "artist": "Martín Rico y Ortega",
+     "date": "1879",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437460"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-002",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_438848.jpg",
+     "isAI": false,
+     "title": "Parochialstrasse in Berlin",
+     "artist": "Eduard Gaertner",
+     "date": "1831",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438848"
+    },
+    {
+     "file": "h_437310.jpg",
+     "isAI": false,
+     "title": "The Boulevard Montmartre on a Winter Morning",
+     "artist": "Camille Pissarro",
+     "date": "1897",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437310"
+    },
+    {
+     "file": "h_437189.jpg",
+     "isAI": false,
+     "title": "Interior of a Gothic Church at Night",
+     "artist": "Pieter Neeffs the Younger",
+     "date": "ca. 1660",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437189"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-003",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_782303.jpg",
+     "isAI": false,
+     "title": "Imaginary View with a Tomb by the Lagoon",
+     "artist": "Canaletto (Giovanni Antonio Canal)",
+     "date": "early 1740s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/782303"
+    },
+    {
+     "file": "h_437915.jpg",
+     "isAI": false,
+     "title": "Interior of the Oude Kerk, Delft",
+     "artist": "Hendrick van Vliet",
+     "date": "1660",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437915"
+    },
+    {
+     "file": "h_435987.jpg",
+     "isAI": false,
+     "title": "A Village Street: Dardagny",
+     "artist": "Camille Corot",
+     "date": "1852, 1857, or 1863",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435987"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-004",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_437187.jpg",
+     "isAI": false,
+     "title": "Interior of a Gothic Church by Day",
+     "artist": "Pieter Neeffs the Elder",
+     "date": "probably ca. 1635–40",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437187"
+    },
+    {
+     "file": "h_438117.jpg",
+     "isAI": false,
+     "title": "The Island of San Michele, Venice",
+     "artist": "Francesco Guardi",
+     "date": "1770s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438117"
+    },
+    {
+     "file": "h_438670.jpg",
+     "isAI": false,
+     "title": "View of the Colosseum and the Arch of Constantine from the Palatine",
+     "artist": "Charles Rémond",
+     "date": "ca. 1822–24",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438670"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-005",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_436787.jpg",
+     "isAI": false,
+     "title": "The Pont Neuf",
+     "artist": "Johan Barthold Jongkind",
+     "date": "1849–50",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436787"
+    },
+    {
+     "file": "h_435694.jpg",
+     "isAI": false,
+     "title": "The Dispatch-Bearer",
+     "artist": "Giovanni Boldini",
+     "date": "?1879",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435694"
+    },
+    {
+     "file": "h_436597.jpg",
+     "isAI": false,
+     "title": "Piazza San Marco",
+     "artist": "Francesco Guardi",
+     "date": "late 1760s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436597"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-006",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_441768.jpg",
+     "isAI": false,
+     "title": "A Section of the Via Sacra, Rome (The Church of Saints Cosmas and Damian)",
+     "artist": "Christoffer Wilhelm Eckersberg",
+     "date": "ca. 1814–15",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/441768"
+    },
+    {
+     "file": "h_436575.jpg",
+     "isAI": false,
+     "title": "View of Toledo",
+     "artist": "El Greco (Domenikos Theotokopoulos)",
+     "date": "ca. 1599–1600",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436575"
+    },
+    {
+     "file": "h_437750.jpg",
+     "isAI": false,
+     "title": "A Renaissance Portico with Elegant Figures",
+     "artist": "Hendrick van Steenwijck II",
+     "date": "ca. 1615",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437750"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cityscape-007",
+   "category": "cityscape",
+   "hint": {
+    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
+    "en": "Look for window spacing and perspective lines that drift."
+   },
+   "images": [
+    {
+     "file": "h_438490.jpg",
+     "isAI": false,
+     "title": "Interior of the Oude Kerk, Delft",
+     "artist": "Emanuel de Witte",
+     "date": "probably 1650",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438490"
+    },
+    {
+     "file": "h_436596.jpg",
+     "isAI": false,
+     "title": "Venice from the Bacino di San Marco",
+     "artist": "Francesco Guardi",
+     "date": "ca. 1765–75",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436596"
+    },
+    {
+     "file": "h_437188.jpg",
+     "isAI": false,
+     "title": "Interior of a Gothic Church at Night",
+     "artist": "Pieter Neeffs the Elder",
+     "date": "probably ca. 1635–40",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437188"
+    },
+    {
+     "isAI": true,
+     "placeholder": true,
+     "file": "a_placeholder_cityscape_007.jpg"
+    }
+   ]
+  }
+ ]
+}
