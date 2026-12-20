@@ -82,6 +82,9 @@ struct CreditsView: View {
                     Link("The Met Open Access", destination: url)
                         .font(.footnote)
                 }
+                Text("글꼴: Noto Serif KR (SIL Open Font License 1.1)")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
             }
             Section("작품 \(credits.count)점") {
                 ForEach(credits) { item in
@@ -103,10 +106,10 @@ struct CreditsView: View {
         VStack(alignment: .leading, spacing: 2) {
             Text(verbatim: item.title ?? "")
                 .font(.subheadline)
-                .foregroundStyle(.primary)
+                .foregroundStyle(Theme.ink)
             Text(verbatim: [item.artist, item.date].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: ", "))
                 .font(.caption)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
         }
     }
 }

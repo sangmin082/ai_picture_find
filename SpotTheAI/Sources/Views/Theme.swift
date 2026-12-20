@@ -12,9 +12,10 @@ enum Theme {
 
     static let isKorean = (Bundle.main.preferredLocalizations.first ?? "ko").hasPrefix("ko")
 
-    /// Headline face: Myungjo for Korean, New York for everything else.
+    /// Headline face: bundled Noto Serif KR for Korean (iOS ships no Korean serif),
+    /// New York for everything else.
     static func display(_ size: CGFloat) -> Font {
-        isKorean ? .custom("AppleMyungjo", size: size) : .system(size: size, weight: .semibold, design: .serif)
+        isKorean ? .custom("NotoSerifKR-SemiBold", fixedSize: size) : .system(size: size, weight: .semibold, design: .serif)
     }
 
     static func numeral(_ size: CGFloat) -> Font {
