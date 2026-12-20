@@ -33,6 +33,7 @@ OBJECT = f"{API}/v1/objects"
 DEPARTMENTS = [11, 1, 15]
 MAX_SIDE = 1024
 MIN_SIDE = 700          # reject originals too small to look good on screen
+MIN_SATURATION = 14   # 0-255; below this the scan is a black-and-white photo
 MAX_ASPECT = 1.6        # the game shows square tiles; skip very long/tall works
 PAGE = 100
 DELAY = 0.35         # seconds between requests; the Met throttles bursts with HTTP 403
@@ -69,14 +70,20 @@ def get(url: str, **kw) -> requests.Response:
     raise RuntimeError("unreachable")
 
 
-def search_ids(query: str, department: int):
-    """Yield object IDs for a query, following offset/limit pagination."""
+def search_ids(query: str, department: int, tags_only: bool):
+    """Yield object IDs for a query, following offset/limit pagination.
+
+    tags_only limits the match to subject tags, which gives far fewer misses.
+    """
     offset = 0
     while True:
-        r = get(SEARCH, params={
+        params = {
             "q": query, "hasImages": "true", "isPublicDomain": "true",
             "departmentId": department, "limit": PAGE, "offset": offset,
-        })
+        }
+        if tags_only:
+            params["tags"] = "true"
+        r = get(SEARCH, params=params)
         if r.status_code != 200:
             print(f"    search failed: HTTP {r.status_code} {r.text[:120]}", file=sys.stderr)
             return
@@ -104,6 +111,13 @@ def accept(obj: dict, tags: set[str]) -> str | None:
     return None
 
 
+def is_grayscale(img: Image.Image) -> bool:
+    """True for black-and-white reproductions (mean saturation near zero)."""
+    small = img.convert("RGB").resize((64, 64)).convert("HSV")
+    saturation = small.getchannel("S")
+    return sum(saturation.getdata()) / (64 * 64) < MIN_SATURATION
+
+
 def download_image(url: str) -> Image.Image | None:
     r = get(url)
     if r.status_code != 200:
@@ -115,6 +129,8 @@ def download_image(url: str) -> Image.Image | None:
         return None
     w, h = img.size
     if min(w, h) < MIN_SIDE or max(w, h) / min(w, h) > MAX_ASPECT:
+        return None
+    if is_grayscale(img):
         return None
     img = img.convert("RGB")
     img.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
@@ -138,6 +154,10 @@ def main() -> int:
     catalog: list[dict] = json.loads(catalog_path.read_text()) if catalog_path.exists() else []
     # Drop entries whose file went missing so they are fetched again.
     catalog = [e for e in catalog if (args.out / e["file"]).exists()]
+    for e in [e for e in catalog if is_grayscale(Image.open(args.out / e["file"]))]:
+        print(f"  - dropping black-and-white image {e['file']}")
+        (args.out / e["file"]).unlink()
+        catalog.remove(e)
     seen = {e["id"] for e in catalog}
     rejected: set[int] = set()
 
@@ -164,13 +184,15 @@ def collect(wanted, args, catalog, seen, rejected, save) -> None:
         print(f"[{cat}] have {have}/{args.per_category}")
         (args.out / cat).mkdir(exist_ok=True)
         done = have >= args.per_category
-        for query in spec["queries"]:
+        # Tag searches first (precise), then free-text queries to fill up.
+        searches = [(t, True) for t in sorted(spec["tags"])] + [(q, False) for q in spec["queries"]]
+        for query, tags_only in searches:
             if done:
                 break
             for dept in DEPARTMENTS:
                 if done:
                     break
-                for oid in search_ids(query, dept):
+                for oid in search_ids(query, dept, tags_only):
                     if oid in seen or oid in rejected:
                         continue
                     r = get(f"{OBJECT}/{oid}")
