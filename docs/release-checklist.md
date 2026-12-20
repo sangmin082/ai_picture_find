@@ -3,7 +3,7 @@
 코드에는 테스트용 값이 들어 있다. 출시 전에 아래를 실제 값으로 바꾼다.
 
 ## 콘텐츠
-- [ ] `ai/<카테고리>/` 에 AI 이미지 95장 추가 (`docs/ai-image-guide.md`)
+- [x] AI 이미지 95장 (DiffusionDB, CC0). 더 어려운 이미지로 바꾸려면 `docs/ai-image-guide.md`
 - [ ] `ai/hints.json` 에 이미지별 "왜 AI인지" 힌트 작성 (없으면 카테고리 기본 힌트)
 - [ ] `python3 scripts/build_rounds.py` (플레이스홀더 옵션 없이) → 경고 없이 95라운드
 

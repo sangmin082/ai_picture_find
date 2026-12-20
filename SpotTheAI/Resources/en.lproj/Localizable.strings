@@ -56,7 +56,7 @@
 "버전" = "Version";
 "완료" = "Done";
 "이미지 출처" = "Image Sources";
-"사람이 그린 그림은 모두 메트로폴리탄 미술관 오픈 액세스 프로그램의 퍼블릭 도메인(CC0) 작품입니다. AI 그림은 이 게임을 위해 생성형 AI로 만들었습니다." = "All human-made paintings are public domain (CC0) works from The Metropolitan Museum of Art Open Access program. The AI images were made with generative AI for this game.";
+"사람이 그린 그림은 모두 메트로폴리탄 미술관 오픈 액세스 프로그램의 퍼블릭 도메인(CC0) 작품입니다. AI 그림은 공개 데이터셋 DiffusionDB(CC0)에 실린 Stable Diffusion 생성 이미지입니다." = "All human-made paintings are public domain (CC0) works from The Metropolitan Museum of Art Open Access program. The AI images are Stable Diffusion outputs from the public DiffusionDB dataset (CC0).";
 "작품 %lld점" = "%lld artworks";
 
 /* Revive, ads and purchases */

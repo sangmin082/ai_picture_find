@@ -1,0 +1,857 @@
+[
+ {
+  "file": "portrait/058d0a0d-5b1b-4037-b638-d3e8a5fb319c.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1817,
+  "image_name": "058d0a0d-5b1b-4037-b638-d3e8a5fb319c.png",
+  "prompt": "Studio portrait of an old man in the style of The Night Watch by Rembrandt; oil painting by Rembrandt van Rijn"
+ },
+ {
+  "file": "portrait/2d1adc88-e015-4079-8b66-b6a36d796d8f.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1642,
+  "image_name": "2d1adc88-e015-4079-8b66-b6a36d796d8f.png",
+  "prompt": "head and shoulders portrait painting of a white crocodile wearing a colonial outfit looking off camera, a character portrait, american romanticism, oil on canvas, diffused lighting "
+ },
+ {
+  "file": "portrait/3617d05c-1434-44eb-b5c9-4299ddc3d09e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 326,
+  "image_name": "3617d05c-1434-44eb-b5c9-4299ddc3d09e.png",
+  "prompt": "Portrait of a young, bland detective. Painting by Rembrandt, August Sander"
+ },
+ {
+  "file": "portrait/4477a077-1cbf-442a-8f4d-caf6a8b8a91c.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1890,
+  "image_name": "4477a077-1cbf-442a-8f4d-caf6a8b8a91c.png",
+  "prompt": "a beautiful girl sees her reflection in a mirror : : highly detailed, beautifully lit, oil painting portrait by vermeer and bouguereau and waterhouse "
+ },
+ {
+  "file": "portrait/8e109c63-7b12-486c-a0e7-93838d776934.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1546,
+  "image_name": "8e109c63-7b12-486c-a0e7-93838d776934.png",
+  "prompt": "portrait of stable diffusion sitting on a royalty throne, oil painting by rembrandt "
+ },
+ {
+  "file": "portrait/9a41756f-511e-4d91-8437-43371c92079d.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1014,
+  "image_name": "9a41756f-511e-4d91-8437-43371c92079d.png",
+  "prompt": "detailed portrait of billy connolly as an 1890s milkmaid painted by vermeer"
+ },
+ {
+  "file": "portrait/a1812b9b-ba51-417d-ac8e-5ed8cd6f21ca.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1312,
+  "image_name": "a1812b9b-ba51-417d-ac8e-5ed8cd6f21ca.png",
+  "prompt": "portrait of a young king with a crown, medieval painting by Jan van Eyck, Johannes Vermeer, Florence"
+ },
+ {
+  "file": "portrait/ad0b4197-d6ce-4809-9768-48d6241d1a4a.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1314,
+  "image_name": "ad0b4197-d6ce-4809-9768-48d6241d1a4a.png",
+  "prompt": "portrait of a Meth addict. Painting by Rembrandt, August Sander."
+ },
+ {
+  "file": "portrait/b1d35203-5fe4-48a7-85c3-a805fd94c53b.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1289,
+  "image_name": "b1d35203-5fe4-48a7-85c3-a805fd94c53b.png",
+  "prompt": "a highly detailed, beautifully lit portrait of a pretty, young alicia jessica vikander alba sitting at a table by an open window, oil painting portrait by vermeer "
+ },
+ {
+  "file": "portrait/1fc2fe30-3b0b-43e4-83b8-b5ff33df4422.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 535,
+  "image_name": "1fc2fe30-3b0b-43e4-83b8-b5ff33df4422.png",
+  "prompt": "Ben Askren, wearing an ornate suit, portrait, painting by Rembrandt, highly detailed"
+ },
+ {
+  "file": "landscape/2ce2c88b-5190-4841-aa5c-d10f426f7e94.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1080,
+  "image_name": "2ce2c88b-5190-4841-aa5c-d10f426f7e94.png",
+  "prompt": "beautiful stunning landscape of a homeless encampment, mission district of san francisco, painted by albert bierstadt, joan miro "
+ },
+ {
+  "file": "landscape/3374ab9d-0476-4a52-94f8-bb23456ee0ff.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 650,
+  "image_name": "3374ab9d-0476-4a52-94f8-bb23456ee0ff.png",
+  "prompt": "world of dishonored, beautiful extremely detailed landscape oil on canvas in the style of 1 9 th century hudson river school of art "
+ },
+ {
+  "file": "landscape/4fdba9b2-bfd7-402a-a522-883baddf4755.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 405,
+  "image_name": "4fdba9b2-bfd7-402a-a522-883baddf4755.png",
+  "prompt": "a dramatic mountainous landscape matte painting by Ivan Aivazovsky"
+ },
+ {
+  "file": "landscape/56586966-0ea3-4ca0-a210-b405bdea8176.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 668,
+  "image_name": "56586966-0ea3-4ca0-a210-b405bdea8176.png",
+  "prompt": "landscape painting by Vsevolod Ivanov and Albert Bierstadt"
+ },
+ {
+  "file": "landscape/62bea29e-ef99-41d2-a1db-4b3dba131e67.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1914,
+  "image_name": "62bea29e-ef99-41d2-a1db-4b3dba131e67.png",
+  "prompt": "painting of mysterious landscape with white big stronghold  by George Stubbs, zdzisław beksiński, renaissance painting, oil painting, old master"
+ },
+ {
+  "file": "landscape/8df9c409-7827-4e19-bf6a-ca32c0d6d9ca.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 48,
+  "image_name": "8df9c409-7827-4e19-bf6a-ca32c0d6d9ca.png",
+  "prompt": "Detailing Landscape of The great white castle on deep forest by CASPAR DAVID FRIEDRICH and CLAUDE LORRAIN,perfect lighting, golden hour, taken with Canon 5D Mk4, oil painting"
+ },
+ {
+  "file": "landscape/bf9e6930-233d-4db6-a73f-602c67628d94.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 540,
+  "image_name": "bf9e6930-233d-4db6-a73f-602c67628d94.png",
+  "prompt": "a misty mountainous landscape, realistic oil on canvas, by caspar david friedrich, john constable, beautiful lighting, acclaimed award - winning "
+ },
+ {
+  "file": "landscape/c17a1e77-5a13-41ca-a8c6-0afc71c3e1a7.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1271,
+  "image_name": "c17a1e77-5a13-41ca-a8c6-0afc71c3e1a7.png",
+  "prompt": "beautiful landscape painting by john constable"
+ },
+ {
+  "file": "landscape/e2bd292e-a95a-46c3-bc92-13c158a23feb.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 353,
+  "image_name": "e2bd292e-a95a-46c3-bc92-13c158a23feb.png",
+  "prompt": "an landscape oil painting of a mushroom forager in an ancient woodland by johnannes vermeer "
+ },
+ {
+  "file": "landscape/ed86c6ef-8433-426a-b94b-3a3d3752e41d.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1863,
+  "image_name": "ed86c6ef-8433-426a-b94b-3a3d3752e41d.png",
+  "prompt": "the african velt, highly detailed landscape painting by claude lorrain, misty ominous atmosphere "
+ },
+ {
+  "file": "still_life/124bae20-b83f-48db-810f-0593d2d8ca8e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 484,
+  "image_name": "124bae20-b83f-48db-810f-0593d2d8ca8e.png",
+  "prompt": "Still life painting by Monet, Louvre Collection"
+ },
+ {
+  "file": "still_life/333d5621-24f9-48bc-a7fe-c09548979a62.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 566,
+  "image_name": "333d5621-24f9-48bc-a7fe-c09548979a62.png",
+  "prompt": "a macbook on the table, a cup of coffee next to it and a croissant. still life painting by rembrandt "
+ },
+ {
+  "file": "still_life/452b2597-1971-476a-ada9-3c9b4f999e88.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1521,
+  "image_name": "452b2597-1971-476a-ada9-3c9b4f999e88.png",
+  "prompt": "a painting of a basket of fruit on a table, a still life by jan davidsz. de heem, deviantart, rococo, dutch golden age, rococo, oil on canvas "
+ },
+ {
+  "file": "still_life/497bfc9c-bf0c-430e-89b6-eaa37d9db4e9.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 856,
+  "image_name": "497bfc9c-bf0c-430e-89b6-eaa37d9db4e9.png",
+  "prompt": "still life of a coffee next to a cash register on the counter,  Paul Cezanne, 1895, award-winning, realistic, oil painting, muted lighting, pastel colors"
+ },
+ {
+  "file": "still_life/51eff127-3848-4891-a476-ccd7ad9afa4b.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1495,
+  "image_name": "51eff127-3848-4891-a476-ccd7ad9afa4b.png",
+  "prompt": "Still life oil painting of an apple and a mug of coffee on a school desk, Paul Cezanne, 1895, award-winning, realistic, oil painting, dynamic lighting"
+ },
+ {
+  "file": "still_life/5a5af728-b642-493e-8b1b-156e74f0e7b8.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 614,
+  "image_name": "5a5af728-b642-493e-8b1b-156e74f0e7b8.png",
+  "prompt": "still life with a laptop on a table, a cup of coffee next to it and a croissant. painting by rembrandt "
+ },
+ {
+  "file": "still_life/6ea20257-9d1b-4330-8382-7ba8a8915293.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1521,
+  "image_name": "6ea20257-9d1b-4330-8382-7ba8a8915293.png",
+  "prompt": "a painting of a basket of fruit on a table, a still life, by jan davidsz. de heem, dark tones, pixabay contest winner, baroque, chiaroscuro, oil on canvas, flemish baroque "
+ },
+ {
+  "file": "still_life/73dff1d8-72a2-4cf7-8754-fe29440c348a.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1166,
+  "image_name": "73dff1d8-72a2-4cf7-8754-fe29440c348a.png",
+  "prompt": "a medium-shot neat still life with messy wild clover and thyme bouquet, in a short round glass vase, studio lightning, oil painting by Holbein, 16th century"
+ },
+ {
+  "file": "still_life/b465cb47-0730-4aea-a883-8575cdb2408e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1521,
+  "image_name": "b465cb47-0730-4aea-a883-8575cdb2408e.png",
+  "prompt": "a painting of a basket of fruit on a table, a still life, by jan davidsz. de heem, pixabay contest winner, baroque, chiaroscuro, oil on canvas, flemish baroque "
+ },
+ {
+  "file": "still_life/bb60a004-5c9e-47ff-8c44-a1a9805f2394.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 947,
+  "image_name": "bb60a004-5c9e-47ff-8c44-a1a9805f2394.png",
+  "prompt": "Still life Renaissance oil painting with modern gadgets"
+ },
+ {
+  "file": "animals/59250b74-a072-4afe-a811-bcd0ca46e904.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1493,
+  "image_name": "59250b74-a072-4afe-a811-bcd0ca46e904.png",
+  "prompt": "cute brown burmese cat eating carrot, in style of Ivan Shishkin, oil painting, renaissance drawing, hd, detailed"
+ },
+ {
+  "file": "animals/9c90c987-5a1e-4a7d-b1c7-364f0952b042.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1952,
+  "image_name": "9c90c987-5a1e-4a7d-b1c7-364f0952b042.png",
+  "prompt": "the royal king's cat by greg hildebrant fancy rococo baroque regal feline oil painting high quality award winning clothed in fancy garb "
+ },
+ {
+  "file": "animals/ed30f621-30ff-42bc-a9d1-b70b1c09297e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1305,
+  "image_name": "ed30f621-30ff-42bc-a9d1-b70b1c09297e.png",
+  "prompt": "a sheep on roller blades as painted by vermeer "
+ },
+ {
+  "file": "animals/faf7a404-322f-4348-b8f2-0261b73f3cd7.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1740,
+  "image_name": "faf7a404-322f-4348-b8f2-0261b73f3cd7.png",
+  "prompt": "a cat with black and white fur, missing it's right eye, oil painting, rembrandt"
+ },
+ {
+  "file": "animals/fb7ca49a-c6d6-48d9-95af-0f547fbce597.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1263,
+  "image_name": "fb7ca49a-c6d6-48d9-95af-0f547fbce597.png",
+  "prompt": "a vibrant oil painting of a completely brown brown brown brown cat by Rembrandt, detailed, realistic, cute"
+ },
+ {
+  "file": "animals/a60cd28c-6f8f-4408-877e-da0ab2a2810c.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 165,
+  "image_name": "a60cd28c-6f8f-4408-877e-da0ab2a2810c.png",
+  "prompt": "bright red oil painting of a rooster, Vincent van Gogh"
+ },
+ {
+  "file": "animals/6ffdba61-2cbe-4e5d-b652-b9e35f519e80.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1730,
+  "image_name": "6ffdba61-2cbe-4e5d-b652-b9e35f519e80.png",
+  "prompt": "renaissance painting of a serval cat as a monarch sitting upon a grand throne, surrounded by their subjects, depiction of society, serval cat, painting by leonardo davinci "
+ },
+ {
+  "file": "flowers/0e03ebb7-1bc2-4762-8687-7f0e9cbb0697.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 247,
+  "image_name": "0e03ebb7-1bc2-4762-8687-7f0e9cbb0697.png",
+  "prompt": "bouquet of exotic flowers made, oil painting, by cornwell dean, corinth lovis, impressionism, fine arts journal cover "
+ },
+ {
+  "file": "flowers/13ee09e8-58f7-4265-a1af-adcdb582b03e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 908,
+  "image_name": "13ee09e8-58f7-4265-a1af-adcdb582b03e.png",
+  "prompt": "a field full of blue and pink flowers, a painting by james jean, tumblr, aestheticism, made of flowers, rich color palette, impressionism "
+ },
+ {
+  "file": "flowers/509b122f-46f1-4368-b3ac-016537c3b765.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1262,
+  "image_name": "509b122f-46f1-4368-b3ac-016537c3b765.png",
+  "prompt": "Flowery field with extravagant nature flowers, trees, animals, bunnies, rats, sunny day beautiful artwork detailed painting by Anton Pieck by Ivan Aivazovsky"
+ },
+ {
+  "file": "flowers/63573d46-f0ea-4137-a7e7-d864ab8702f5.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 222,
+  "image_name": "63573d46-f0ea-4137-a7e7-d864ab8702f5.png",
+  "prompt": "Bumblebees on Flowers, Claude Monet (French, Paris 1840-1926 Giverny), Oil on canvas, detailed brushstrokes"
+ },
+ {
+  "file": "flowers/983864f5-0ab4-40c4-8eaf-deefbfbeae04.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 376,
+  "image_name": "983864f5-0ab4-40c4-8eaf-deefbfbeae04.png",
+  "prompt": "highly detailed oil painting of a field of flowers painted by claude monet "
+ },
+ {
+  "file": "flowers/c946e897-7eba-4014-bd55-4cedb99ab9d0.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1707,
+  "image_name": "c946e897-7eba-4014-bd55-4cedb99ab9d0.png",
+  "prompt": "an impressionism oil painting of water lilies pond by claude monet "
+ },
+ {
+  "file": "flowers/944adf3a-c3e2-43eb-8535-7f6d3b6493de.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1351,
+  "image_name": "944adf3a-c3e2-43eb-8535-7f6d3b6493de.png",
+  "prompt": "🌸💐🌷🌼 by henri fantin - latour, oil on canvas, still life "
+ },
+ {
+  "file": "flowers/c9999a16-c0cd-48ee-98be-8b3d40be6e85.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 463,
+  "image_name": "c9999a16-c0cd-48ee-98be-8b3d40be6e85.png",
+  "prompt": "a floral still life painting by fantin latour "
+ },
+ {
+  "file": "seascape/06eb7da2-2e71-4903-ad7c-4b4fdf7958ca.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 999,
+  "image_name": "06eb7da2-2e71-4903-ad7c-4b4fdf7958ca.png",
+  "prompt": "oil painting of medieval harbour, storm clouds, sunrays, very very very very very beautiful bright art, american romanticism by goya"
+ },
+ {
+  "file": "seascape/126ca70d-8c37-4b5d-845d-a8576d98b2b1.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1249,
+  "image_name": "126ca70d-8c37-4b5d-845d-a8576d98b2b1.png",
+  "prompt": "a sailor boat burning in a distance fog during a storm, by william turner, by beksinski, by caspar david friedrich, oil painting, romantism, realism, limited palette "
+ },
+ {
+  "file": "seascape/24e34e97-fb4a-4a62-947a-5b78533c79ec.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 466,
+  "image_name": "24e34e97-fb4a-4a62-947a-5b78533c79ec.png",
+  "prompt": "a painting of a two large modern boats catching fish, a detailed painting by ivan aivazovsky, pixabay contest winner, hudson river school, dutch golden age, detailed painting, matte painting "
+ },
+ {
+  "file": "seascape/2f7c1ad8-7306-4001-9fd3-c58c146658b8.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1701,
+  "image_name": "2f7c1ad8-7306-4001-9fd3-c58c146658b8.png",
+  "prompt": "atlantas sinking beneath the waves by ivan aivazovsky, oil on canvas, 1 8 8 6 "
+ },
+ {
+  "file": "seascape/457f9b5c-5ea3-4d9d-af10-36dbb4c815a0.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 811,
+  "image_name": "457f9b5c-5ea3-4d9d-af10-36dbb4c815a0.png",
+  "prompt": "ship in the sea, boat, sails, history, wood, oil painting, waves, romanticism, clouds, sunset, colorful"
+ },
+ {
+  "file": "seascape/53840652-81c7-4eb6-92f5-74f0dc541aae.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1701,
+  "image_name": "53840652-81c7-4eb6-92f5-74f0dc541aae.png",
+  "prompt": "a mountain made of waves by ivan aivazovsky, oil on canvas, 1 8 8 9 "
+ },
+ {
+  "file": "seascape/79cc1130-eddd-4bb6-a9a6-38a460e01ca2.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1168,
+  "image_name": "79cc1130-eddd-4bb6-a9a6-38a460e01ca2.png",
+  "prompt": "Painting by Ivan Aivazovsky, Sailing ship on a moonlit night"
+ },
+ {
+  "file": "seascape/8fdc6f87-d19f-446d-901d-e01d5fe48bd2.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1541,
+  "image_name": "8fdc6f87-d19f-446d-901d-e01d5fe48bd2.png",
+  "prompt": "scenic view of a Mediterranean small harbor, overcast dawn, painting by albert bierstadt thomas cole craig mullins"
+ },
+ {
+  "file": "seascape/c31b7f79-ff8c-4b44-b975-a6f89b77324d.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1929,
+  "image_name": "c31b7f79-ff8c-4b44-b975-a6f89b77324d.png",
+  "prompt": "painting of a ship in the middle of the ocean, a detailed matte painting by vilhelm lundstrøm, cgsociety, neo - romanticism, chillwave, matte drawing, official art "
+ },
+ {
+  "file": "seascape/f7621182-f632-4a98-b8aa-ee154ad3b091.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 811,
+  "image_name": "f7621182-f632-4a98-b8aa-ee154ad3b091.png",
+  "prompt": "ship in the sea, sails, history, wood, oil painting, waves, romanticism, clouds, sunset"
+ },
+ {
+  "file": "cityscape/12553f39-5b44-46d0-9043-2b5b409e54b4.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 487,
+  "image_name": "12553f39-5b44-46d0-9043-2b5b409e54b4.png",
+  "prompt": "London skyline including Tower Bridge, painting by Canaletto"
+ },
+ {
+  "file": "cityscape/1bea389e-4f8b-4fdf-b886-1f1f2a0a083b.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1080,
+  "image_name": "1bea389e-4f8b-4fdf-b886-1f1f2a0a083b.png",
+  "prompt": "a dirty alleyway in paris france, beautiful stunning landscape, afternoon sunlight, painted by albert bierstadt, grant wood, andrew wyeth "
+ },
+ {
+  "file": "cityscape/4c5d5d74-9d90-4278-86d8-3643100687a0.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1834,
+  "image_name": "4c5d5d74-9d90-4278-86d8-3643100687a0.png",
+  "prompt": "Kid freezing on the city street oil painting by Albert Bierstadt"
+ },
+ {
+  "file": "cityscape/50a7959d-7582-4c2d-96a2-8b72350cf806.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 228,
+  "image_name": "50a7959d-7582-4c2d-96a2-8b72350cf806.png",
+  "prompt": "a painting of a man and two children on a cobblestone street, a matte painting by carl spitzweg, cgsociety, american barbizon school, matte drawing, matte painting, dutch golden age "
+ },
+ {
+  "file": "cityscape/6f3a6ddc-02f3-49a0-a558-3642053e21e1.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 702,
+  "image_name": "6f3a6ddc-02f3-49a0-a558-3642053e21e1.png",
+  "prompt": "a toyko street painting by j. m. w. turner. "
+ },
+ {
+  "file": "cityscape/917fa7c2-7a63-4899-b4dd-08dfeffae48a.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 487,
+  "image_name": "917fa7c2-7a63-4899-b4dd-08dfeffae48a.png",
+  "prompt": "London skyline including Tower Bridge, painting by John Constable"
+ },
+ {
+  "file": "cityscape/afc69f89-9702-44ea-bb87-1a89861e3eae.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1316,
+  "image_name": "afc69f89-9702-44ea-bb87-1a89861e3eae.png",
+  "prompt": "an achingly beautiful oil painting of the Titanic docked in Venice by Raphael and Hopper."
+ },
+ {
+  "file": "cityscape/d8864b01-00a9-41b1-9934-1a9c5831e5e0.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 459,
+  "image_name": "d8864b01-00a9-41b1-9934-1a9c5831e5e0.png",
+  "prompt": "oil painting of american old west town, dusty street, sunrays, dramatic, very very very beautiful art, romanticism by goya "
+ },
+ {
+  "file": "cityscape/d9cef26f-5603-4a9d-8e7a-3fb7c44d2962.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 479,
+  "image_name": "d9cef26f-5603-4a9d-8e7a-3fb7c44d2962.png",
+  "prompt": "Venice underwater painted by Canaletto"
+ },
+ {
+  "file": "cityscape/544a5b83-afbb-46a6-91f1-88719dcf2ac4.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 797,
+  "image_name": "544a5b83-afbb-46a6-91f1-88719dcf2ac4.png",
+  "prompt": "a small village in the german black forest painted by albert bierstadt "
+ },
+ {
+  "file": "interior/1ff13e7d-2244-41e2-974b-5f7710f74ee9.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1314,
+  "image_name": "1ff13e7d-2244-41e2-974b-5f7710f74ee9.png",
+  "prompt": "cozy children room with toys, there was a crib with very high barred sides against the wall. The boy was holding a toy in his hands, apparently fiddling with it, medieval painting by Jan van Eyck, Johannes Vermeer"
+ },
+ {
+  "file": "interior/29e3874b-93fc-407b-b285-34f875273f6f.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 534,
+  "image_name": "29e3874b-93fc-407b-b285-34f875273f6f.png",
+  "prompt": "giant mansion room 4 stories tall with balconies and windows, walls filled with modern art paintings, doors that are cosmic portals, painting by Botticelli "
+ },
+ {
+  "file": "interior/9199d360-2a5c-4269-9c22-3e8513daa335.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1494,
+  "image_name": "9199d360-2a5c-4269-9c22-3e8513daa335.png",
+  "prompt": "Woman washing her hair in a water basin in an interior lit by the window. Painting by Vermeer"
+ },
+ {
+  "file": "interior/94da12f4-9751-4d0d-845f-f32b8b58f8e3.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 90,
+  "image_name": "94da12f4-9751-4d0d-845f-f32b8b58f8e3.png",
+  "prompt": "victorian era clinic interior with beds and screens, clean, matte painting, 19th century, oil painting"
+ },
+ {
+  "file": "interior/96829a25-b226-4f83-8cfc-32e1dbad2596.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1248,
+  "image_name": "96829a25-b226-4f83-8cfc-32e1dbad2596.png",
+  "prompt": "fine art, oil on canvas baroque style by diego velasquez. the interior of the palace of versailles in france. fine art in the walls and "
+ },
+ {
+  "file": "interior/98758c3f-262a-4811-832f-2c7db26d754f.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 924,
+  "image_name": "98758c3f-262a-4811-832f-2c7db26d754f.png",
+  "prompt": "i could hear the human noise we sat there making, not one of us moving, not even when the room went dark. oil painting, impressionism "
+ },
+ {
+  "file": "interior/9a1659cc-a547-43ad-b300-d50e009e5c34.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 194,
+  "image_name": "9a1659cc-a547-43ad-b300-d50e009e5c34.png",
+  "prompt": "interior of a flooded old house full of furniture. aurora borealis. iridescent, psychedelic colors. painting by hammershoi, balthus, mark rothko, yves tanguy, utamaro, monet "
+ },
+ {
+  "file": "interior/acd0d91c-566f-4a0c-99ae-b2c11c0a0ed2.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1820,
+  "image_name": "acd0d91c-566f-4a0c-99ae-b2c11c0a0ed2.png",
+  "prompt": "mathematician working on a formula on the table in front of a messy white board oil painting by rembrandt, dark room, romantique, realistic"
+ },
+ {
+  "file": "interior/d3322d78-7697-4843-9db2-1c1c4ee6fc75.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1299,
+  "image_name": "d3322d78-7697-4843-9db2-1c1c4ee6fc75.png",
+  "prompt": "young man at the table with young pretty blonde girl at the crowded tavern in the evening. medieval painting by jan van eyck, johannes vermeer "
+ },
+ {
+  "file": "interior/ddb7f0dd-fda3-410f-92e3-58e0f48dfcfb.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1248,
+  "image_name": "ddb7f0dd-fda3-410f-92e3-58e0f48dfcfb.png",
+  "prompt": "fine art, oil on canvas baroque style by diego velasquez. the interior of the royal palace. fine art in the walls and "
+ },
+ {
+  "file": "horses/11f76c04-fd2c-46d4-9a71-887b076afffc.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 346,
+  "image_name": "11f76c04-fd2c-46d4-9a71-887b076afffc.png",
+  "prompt": "a man with short dark hair, riding a horse in the fog, entering a crowded convention center with a tall ceiling and hundreds of people, epic, oil painting, hyper realistic, "
+ },
+ {
+  "file": "horses/16d0a69f-0389-4139-b440-b13dca9ff9d2.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 221,
+  "image_name": "16d0a69f-0389-4139-b440-b13dca9ff9d2.png",
+  "prompt": "painting of a man on a horse in a Dublin alleyway, painted by George Bellows, 1905"
+ },
+ {
+  "file": "horses/1825ed4f-e533-44f0-ab0f-a75929ddfc4e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1463,
+  "image_name": "1825ed4f-e533-44f0-ab0f-a75929ddfc4e.png",
+  "prompt": "1 9 0 0 prague with a classic carriage with horses in the winter : : snowing : : impressive architecture in the background : : oil painting "
+ },
+ {
+  "file": "horses/23f5b403-305e-4324-b420-9c97587f2e0e.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1470,
+  "image_name": "23f5b403-305e-4324-b420-9c97587f2e0e.png",
+  "prompt": "a painting of a knight on horseback by n. c. wyeth, highly detailed, oil on canvas "
+ },
+ {
+  "file": "horses/68294e83-a337-4cc9-8498-e8b952969e5a.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1905,
+  "image_name": "68294e83-a337-4cc9-8498-e8b952969e5a.png",
+  "prompt": "an expressive oil painting of a young soremi riding a horse "
+ },
+ {
+  "file": "horses/a3fe8d15-15ae-4ac1-b681-0cbb67fa0b14.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1542,
+  "image_name": "a3fe8d15-15ae-4ac1-b681-0cbb67fa0b14.png",
+  "prompt": "Baroque portrait of a gothic horse by Simon Stålenhag and Claude Monet, Highly detailed, anatomically correct, dramatic lighting, fashion, oil on canvas"
+ },
+ {
+  "file": "horses/aeee0529-9a8d-45b0-998c-46bcf1d0c76d.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 88,
+  "image_name": "aeee0529-9a8d-45b0-998c-46bcf1d0c76d.png",
+  "prompt": "a beautiful portrait oil painting of a dark haired cowboy riding a horse in a Montana valley at sunrise by Mark Maggiori"
+ },
+ {
+  "file": "horses/dd39ce92-b75e-42a4-bf4e-c28c243d1dbf.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1271,
+  "image_name": "dd39ce92-b75e-42a4-bf4e-c28c243d1dbf.png",
+  "prompt": "horse racing, oil painting"
+ },
+ {
+  "file": "horses/e9f478f1-0368-4dd3-97cc-ef372280dc2c.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1576,
+  "image_name": "e9f478f1-0368-4dd3-97cc-ef372280dc2c.png",
+  "prompt": "an expressive oil painting of skurofa soremi riding a horse "
+ },
+ {
+  "file": "horses/9a6d5b5e-062b-4c1c-a216-70dbe33c7df7.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 323,
+  "image_name": "9a6d5b5e-062b-4c1c-a216-70dbe33c7df7.png",
+  "prompt": "horse battle landscape painted by zdzislaw beksinski"
+ },
+ {
+  "file": "mythology/89ba4f2b-40d3-42e0-b8d8-1a4c65b10265.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 994,
+  "image_name": "89ba4f2b-40d3-42e0-b8d8-1a4c65b10265.png",
+  "prompt": "saint mary, close up of face, beautiful and detailed eyes, oil painting in the style of gustave courbet"
+ },
+ {
+  "file": "mythology/972d9ae9-54b8-4c42-acaf-72a6a9bfa195.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1281,
+  "image_name": "972d9ae9-54b8-4c42-acaf-72a6a9bfa195.png",
+  "prompt": "gorgeous renaissance candlelit room with big windows, angel dressed in red sitting at the table, writing a novel, a lot of candles, florence, medieval painting by jan van eyck, johannes vermeer "
+ },
+ {
+  "file": "mythology/a8b26930-73d7-436e-a0ac-b6d91a379ffd.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1305,
+  "image_name": "a8b26930-73d7-436e-a0ac-b6d91a379ffd.png",
+  "prompt": "angel wings, medieval painting by jan van eyck, johannes vermeer "
+ },
+ {
+  "file": "mythology/d9f6531e-7909-47e8-a910-50f494c4c451.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1281,
+  "image_name": "d9f6531e-7909-47e8-a910-50f494c4c451.png",
+  "prompt": "gorgeous renaissance candlelit room, angel dressed in red sitting and looking at the window, writing a novel, florence, medieval painting by jan van eyck, johannes vermeer "
+ },
+ {
+  "file": "mythology/e28d91df-1fba-4fa0-8d65-1f74be0dd9bd.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1281,
+  "image_name": "e28d91df-1fba-4fa0-8d65-1f74be0dd9bd.png",
+  "prompt": "gorgeous renaissance candlelit room, angel dressed in red sitting and looking at the window, writing a novel, florence, blue details, medieval painting by jan van eyck, johannes vermeer "
+ },
+ {
+  "file": "mythology/11194a5f-2636-4a64-ac92-59073975cb21.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1040,
+  "image_name": "11194a5f-2636-4a64-ac92-59073975cb21.png",
+  "prompt": "the beautiful androgynous young blond male sun god apollo, very very long fluffy curly blond hair, pale white skin, 1 5 0 4, albrecht durer and leonardo da vinci and peter paul rubens. oil painting "
+ },
+ {
+  "file": "mythology/00494348-aa59-475e-b194-7ae120ff3bc6.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1008,
+  "image_name": "00494348-aa59-475e-b194-7ae120ff3bc6.png",
+  "prompt": "[tempera on panel] a Byzantine altarpiece featuring UFOs above the London skyline"
+ },
+ {
+  "file": "mythology/bf2cc540-bc06-45dd-8152-67be56a3ac4d.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 143,
+  "image_name": "bf2cc540-bc06-45dd-8152-67be56a3ac4d.png",
+  "prompt": "the annunciation of the blessed virgin mary, by odilon redon, by max ernst, pastel and oil on canvas "
+ },
+ {
+  "file": "mythology/cc89501b-f426-4d1b-982b-c908981d6b83.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 1483,
+  "image_name": "cc89501b-f426-4d1b-982b-c908981d6b83.png",
+  "prompt": "a Pre-Raphaelite painting of Kim Kardashian as the Virgin Mary, Catholic icon, halo"
+ },
+ {
+  "file": "mythology/e15b2f85-ed44-476c-a8b2-5b2e7bdb3e0b.jpg",
+  "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
+  "license": "CC0 1.0",
+  "generator": "Stable Diffusion",
+  "part_id": 4,
+  "image_name": "e15b2f85-ed44-476c-a8b2-5b2e7bdb3e0b.png",
+  "prompt": "the adoration of the magi ; bartolome esteban murillo ; baroque ; "
+ }
+]

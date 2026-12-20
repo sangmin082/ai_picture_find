@@ -76,7 +76,7 @@ struct CreditsView: View {
     var body: some View {
         List {
             Section {
-                Text("사람이 그린 그림은 모두 메트로폴리탄 미술관 오픈 액세스 프로그램의 퍼블릭 도메인(CC0) 작품입니다. AI 그림은 이 게임을 위해 생성형 AI로 만들었습니다.")
+                Text("사람이 그린 그림은 모두 메트로폴리탄 미술관 오픈 액세스 프로그램의 퍼블릭 도메인(CC0) 작품입니다. AI 그림은 공개 데이터셋 DiffusionDB(CC0)에 실린 Stable Diffusion 생성 이미지입니다.")
                     .font(.footnote)
                 if let url = URL(string: "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access") {
                     Link("The Met Open Access", destination: url)

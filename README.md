@@ -12,7 +12,7 @@ SwiftUI · iOS 17+ · 세로 고정 · 백엔드 없음.
 | `scripts/categories.py` | 10개 카테고리 정의, 기본 힌트 |
 | `scripts/exclude_ids.txt` | 검수에서 제외한 작품 ID (카테고리 불일치, 액자·여백 노출 등) |
 | `content/human/catalog.json` | 수집한 작품의 제목·작가·연도·출처 URL (이미지 원본은 git 제외) |
-| `ai/<카테고리>/` | AI 이미지를 직접 넣는 곳 |
+| `ai/<카테고리>/` | AI 이미지 (현재 95장, 출처는 `ai/SOURCES.json`) |
 | `SpotTheAI/` | 앱 소스, 리소스, 단위 테스트, UI 테스트 |
 | `fastlane/` | 스토어 문구(ko, en-US), TestFlight 업로드 레인 |
 | `docs/` | AI 이미지 제작 가이드, 출시 체크리스트, 개인정보 처리방침 |
@@ -61,3 +61,6 @@ open SpotTheAI.xcodeproj
 사람 그림은 모두 The Metropolitan Museum of Art Open Access (CC0 1.0) 작품이며
 `isPublicDomain=true` 인 것만 수집한다. 작품별 출처는 `content/human/catalog.json`
 과 앱의 설정 > 이미지 출처 화면에 있다.
+
+AI 그림은 공개 데이터셋 [DiffusionDB](https://huggingface.co/datasets/poloclub/diffusiondb)(CC0 1.0)의
+Stable Diffusion 생성 이미지에서 골랐다. 이미지별 원본 위치와 프롬프트는 `ai/SOURCES.json` 에 있다.
