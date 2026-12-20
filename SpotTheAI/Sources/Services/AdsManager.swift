@@ -1,0 +1,94 @@
+import AppTrackingTransparency
+import GoogleMobileAds
+import Observation
+import UIKit
+
+/// AdMob rewarded (revive) and interstitial (every third game) ads.
+@MainActor
+@Observable
+final class AdsManager: NSObject, FullScreenContentDelegate {
+    static let shared = AdsManager()
+
+    /// Google's public test unit IDs. Replace with the real IDs from the AdMob
+    /// console before release, together with GADApplicationIdentifier in project.yml.
+    enum UnitID {
+        static let rewarded = "ca-app-pub-3940256099942544/1712485313"
+        static let interstitial = "ca-app-pub-3940256099942544/4411468910"
+    }
+
+    static let interstitialEvery = 3
+
+    private(set) var rewardedReady = false
+    @ObservationIgnored private var rewarded: RewardedAd?
+    @ObservationIgnored private var interstitial: InterstitialAd?
+    @ObservationIgnored private var started = false
+    @ObservationIgnored private var earnedReward = false
+    @ObservationIgnored private var onDismiss: (() -> Void)?
+
+    /// Asks for tracking permission, then starts the SDK. Call once the app is active.
+    func start() async {
+        guard !started else { return }
+        started = true
+        _ = await ATTrackingManager.requestTrackingAuthorization()
+        MobileAds.shared.start(completionHandler: { _ in })
+        loadRewarded()
+        if !PurchaseManager.shared.adsRemoved { loadInterstitial() }
+    }
+
+    private func loadRewarded() {
+        Task {
+            rewarded = try? await RewardedAd.load(with: UnitID.rewarded, request: Request())
+            rewarded?.fullScreenContentDelegate = self
+            rewardedReady = rewarded != nil
+        }
+    }
+
+    private func loadInterstitial() {
+        Task {
+            interstitial = try? await InterstitialAd.load(with: UnitID.interstitial, request: Request())
+            interstitial?.fullScreenContentDelegate = self
+        }
+    }
+
+    /// Shows the rewarded ad; `completion(true)` when the player earned the reward.
+    func showRewarded(completion: @escaping (Bool) -> Void) {
+        guard let rewarded, let top = UIApplication.shared.topViewController else {
+            completion(false)
+            return
+        }
+        self.rewarded = nil
+        rewardedReady = false
+        earnedReward = false
+        onDismiss = { [weak self] in
+            completion(self?.earnedReward ?? false)
+            self?.loadRewarded()
+        }
+        rewarded.present(from: top) { [weak self] in
+            self?.earnedReward = true
+        }
+    }
+
+    /// Shows an interstitial after every third finished classic game.
+    func showInterstitialIfDue(gamesPlayed: Int) {
+        guard !PurchaseManager.shared.adsRemoved,
+              gamesPlayed > 0, gamesPlayed % Self.interstitialEvery == 0,
+              let interstitial, let top = UIApplication.shared.topViewController else { return }
+        self.interstitial = nil
+        onDismiss = { [weak self] in self?.loadInterstitial() }
+        interstitial.present(from: top)
+    }
+
+    private func finishPresentation() {
+        let handler = onDismiss
+        onDismiss = nil
+        handler?()
+    }
+
+    nonisolated func adDidDismissFullScreenContent(_ ad: FullScreenPresentingAd) {
+        Task { @MainActor in self.finishPresentation() }
+    }
+
+    nonisolated func ad(_ ad: FullScreenPresentingAd, didFailToPresentFullScreenContentWithError error: Error) {
+        Task { @MainActor in self.finishPresentation() }
+    }
+}

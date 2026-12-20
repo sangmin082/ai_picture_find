@@ -32,7 +32,11 @@ struct RootView: View {
         .onAppear(perform: applyDebugScreen)
         .task {
             // No sign-in sheet over screenshots.
-            if DebugOptions.screen == nil { GameCenter.shared.authenticate() }
+            guard DebugOptions.screen == nil else { return }
+            GameCenter.shared.authenticate()
+            // The tracking prompt needs an active app; give the first screen a moment.
+            try? await Task.sleep(for: .seconds(1))
+            await AdsManager.shared.start()
         }
     }
 
@@ -49,6 +53,9 @@ struct RootView: View {
         let newBest = settings.record(summary)
         GameCenter.shared.submit(summary)
         screen = .result(summary, newBest: newBest)
+        if !summary.mode.isDaily {
+            AdsManager.shared.showInterstitialIfDue(gamesPlayed: settings.gamesPlayed)
+        }
     }
 
     private func applyDebugScreen() {

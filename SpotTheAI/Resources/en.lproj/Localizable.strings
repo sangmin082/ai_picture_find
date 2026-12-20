@@ -58,3 +58,17 @@
 "이미지 출처" = "Image Sources";
 "사람이 그린 그림은 모두 메트로폴리탄 미술관 오픈 액세스 프로그램의 퍼블릭 도메인(CC0) 작품입니다. AI 그림은 이 게임을 위해 생성형 AI로 만들었습니다." = "All human-made paintings are public domain (CC0) works from The Metropolitan Museum of Art Open Access program. The AI images were made with generative AI for this game.";
 "작품 %lld점" = "%lld artworks";
+
+/* Revive, ads and purchases */
+"한 번 더 기회!" = "One more chance!";
+"목숨 1개로 이어서 할 수 있어요" = "Continue with one life";
+"광고를 보면 목숨 1개로 이어서 할 수 있어요" = "Watch an ad to continue with one life";
+"이어하기" = "Continue";
+"광고 보고 이어하기" = "Watch ad to continue";
+"광고 제거됨" = "Ads removed";
+"광고 제거" = "Remove Ads";
+"구매 복원" = "Restore Purchases";
+"광고 제거를 구매하면 전면 광고가 사라지고, 광고 없이 한 번 이어할 수 있어요." = "Remove Ads turns off full-screen ads and lets you continue once per game without watching one.";
+"개인정보 처리방침" = "Privacy Policy";
+"구매를 완료하지 못했어요" = "Purchase could not be completed";
+"확인" = "OK";
