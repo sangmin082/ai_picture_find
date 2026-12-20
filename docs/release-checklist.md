@@ -4,8 +4,8 @@
 
 ## 콘텐츠
 - [x] AI 이미지 95장 (DiffusionDB, CC0). 더 어려운 이미지로 바꾸려면 `docs/ai-image-guide.md`
-- [ ] `ai/hints.json` 에 이미지별 "왜 AI인지" 힌트 작성 (없으면 카테고리 기본 힌트)
-- [ ] `python3 scripts/build_rounds.py` (플레이스홀더 옵션 없이) → 경고 없이 95라운드
+- [x] `ai/hints.json` 에 이미지별 "왜 AI인지" 힌트 95개 (ko/en)
+- [x] `python3 scripts/build_rounds.py` (플레이스홀더 옵션 없이) → 경고 없이 95라운드
 
 ## 식별자
 | 항목 | 현재 값 | 위치 |
