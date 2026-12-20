@@ -46,6 +46,10 @@ struct ResultView: View {
                     }
                     .buttonStyle(SecondaryButtonStyle())
                 }
+                Button { GameCenter.shared.showLeaderboards() } label: {
+                    Label("리더보드", systemImage: "trophy.fill")
+                }
+                .buttonStyle(SecondaryButtonStyle())
                 if !summary.mode.isDaily {
                     Button(action: playAgain) {
                         Label("다시 하기", systemImage: "arrow.clockwise")

@@ -206,11 +206,9 @@ struct GameView: View {
     }
 
     private func applyDebugState() {
-        #if DEBUG
-        if UserDefaults.standard.string(forKey: "screen") == "reveal" {
+        if DebugOptions.screen == "reveal" {
             engine.select(engine.question.aiIndex)
         }
-        #endif
     }
 }
 

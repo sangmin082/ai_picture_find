@@ -11,6 +11,13 @@ struct HomeView: View {
         VStack(spacing: 20) {
             HStack {
                 Spacer()
+                Button { GameCenter.shared.showLeaderboards() } label: {
+                    Image(systemName: "trophy.fill")
+                        .font(.title2)
+                        .foregroundStyle(.white.opacity(0.8))
+                        .padding(10)
+                }
+                .accessibilityLabel(Text("리더보드"))
                 Button { showSettings = true } label: {
                     Image(systemName: "gearshape.fill")
                         .font(.title2)
@@ -70,6 +77,9 @@ struct HomeView: View {
         }
         .padding(24)
         .sheet(isPresented: $showSettings) { SettingsView() }
+        .onAppear {
+            if ["settings", "credits"].contains(DebugOptions.screen ?? "") { showSettings = true }
+        }
     }
 
     @ViewBuilder private var dailyButton: some View {

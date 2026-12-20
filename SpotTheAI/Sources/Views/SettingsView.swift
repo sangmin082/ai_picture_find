@@ -8,18 +8,24 @@ struct SettingsView: View {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
     }
 
+    @State private var path = NavigationPath()
+
     var body: some View {
         @Bindable var settings = settings
-        NavigationStack {
+        NavigationStack(path: $path) {
             Form {
                 Section {
                     Toggle("효과음", isOn: $settings.soundEnabled)
                     Toggle("진동", isOn: $settings.hapticsEnabled)
                 }
                 Section("정보") {
-                    NavigationLink("이미지 출처 및 라이선스") { CreditsView() }
+                    NavigationLink("이미지 출처 및 라이선스", value: "credits")
                     LabeledContent("버전", value: version)
                 }
+            }
+            .navigationDestination(for: String.self) { _ in CreditsView() }
+            .onAppear {
+                if DebugOptions.screen == "credits", path.isEmpty { path.append("credits") }
             }
             .navigationTitle("설정")
             .navigationBarTitleDisplayMode(.inline)

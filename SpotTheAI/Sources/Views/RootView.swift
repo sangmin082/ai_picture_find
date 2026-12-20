@@ -30,6 +30,10 @@ struct RootView: View {
         }
         .animation(.easeInOut(duration: 0.25), value: screen)
         .onAppear(perform: applyDebugScreen)
+        .task {
+            // No sign-in sheet over screenshots.
+            if DebugOptions.screen == nil { GameCenter.shared.authenticate() }
+        }
     }
 
     private func start(_ mode: GameMode) {
@@ -43,13 +47,12 @@ struct RootView: View {
 
     private func finish(_ summary: GameSummary) {
         let newBest = settings.record(summary)
+        GameCenter.shared.submit(summary)
         screen = .result(summary, newBest: newBest)
     }
 
-    /// `-screen game|result` launch argument, used for App Store screenshots.
     private func applyDebugScreen() {
-        #if DEBUG
-        switch UserDefaults.standard.string(forKey: "screen") {
+        switch DebugOptions.screen {
         case "game", "reveal":
             screen = .game(.classic, id: UUID())
         case "result":
@@ -58,6 +61,5 @@ struct RootView: View {
         default:
             break
         }
-        #endif
     }
 }
