@@ -47,8 +47,8 @@
    "id": "portrait-001",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "한쪽 어깨가 금빛 원반처럼 부풀었고, 손에 쥔 물건이 모호해요.",
+    "en": "One shoulder balloons into a golden disc, and whatever the hand holds is unclear."
    },
    "images": [
     {
@@ -85,8 +85,8 @@
    "id": "portrait-002",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "눈동자가 온통 검고, 두건의 끈이 얼굴 옆을 뜬금없이 가로질러요.",
+    "en": "The eyes are solid black, and a strap from the headcloth cuts across for no reason."
    },
    "images": [
     {
@@ -123,8 +123,8 @@
    "id": "portrait-003",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "목이 비정상적으로 길고, 왕관 장식이 좌우가 달라요.",
+    "en": "The neck is impossibly long, and the crown's ornaments differ on each side."
    },
    "images": [
     {
@@ -161,8 +161,8 @@
    "id": "portrait-004",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "두 얼굴이 수염으로 이어져 한 덩어리처럼 붙어 있어요.",
+    "en": "The two faces are joined by their beards into a single mass."
    },
    "images": [
     {
@@ -199,8 +199,8 @@
    "id": "portrait-005",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "두 사람 얼굴이 복사한 듯 똑같고, 피부가 사진처럼 매끈해요.",
+    "en": "The two faces are copies of each other, with photo-smooth skin."
    },
    "images": [
     {
@@ -237,8 +237,8 @@
    "id": "portrait-006",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "귀가 지나치게 붉고 크며, 단추가 제각각 다른 모양이에요.",
+    "en": "The ear is too red and too big, and no two buttons match."
    },
    "images": [
     {
@@ -275,8 +275,8 @@
    "id": "portrait-007",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "모자가 머리보다 훨씬 크게 부풀었고, 콧수염 좌우가 달라요.",
+    "en": "The cap swells far beyond the head, and the moustache is lopsided."
    },
    "images": [
     {
@@ -313,8 +313,8 @@
    "id": "portrait-008",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "얼굴 주름이 과하게 뭉쳐 있고, 손이 옷 속으로 녹아 사라져요.",
+    "en": "The wrinkles clump unnaturally, and the hand melts into the coat."
    },
    "images": [
     {
@@ -351,8 +351,8 @@
    "id": "portrait-009",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "두 사람의 코와 입이 뭉개졌고, 모자가 머리 위에 떠 있어요.",
+    "en": "Both noses and mouths are smeared, and the hats hover above the heads."
    },
    "images": [
     {
@@ -389,8 +389,8 @@
    "id": "portrait-010",
    "category": "portrait",
    "hint": {
-    "ko": "눈동자의 반사, 귀와 머리카락 경계, 손가락을 살펴보세요.",
-    "en": "Check the eye reflections, the edge of ears and hair, and the fingers."
+    "ko": "얼굴이 일그러져 있고, 다리 뒤 검은 옷자락이 연기처럼 퍼져요.",
+    "en": "The face is warped, and the black cloak behind the legs spreads like smoke."
    },
    "images": [
     {
@@ -427,8 +427,8 @@
    "id": "landscape-001",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "물가의 흰 삼각형이 배인지 천막인지 알 수 없어요.",
+    "en": "The white triangle by the water could be a boat or a tent; it is neither."
    },
    "images": [
     {
@@ -465,8 +465,8 @@
    "id": "landscape-002",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "해가 하늘이 아니라 숲 앞쪽 한가운데에서 빛나고 있어요.",
+    "en": "The sun shines from in front of the trees rather than from the sky."
    },
    "images": [
     {
@@ -503,8 +503,8 @@
    "id": "landscape-003",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "하늘을 나는 생물의 날개가 엉켜 있고, 마을 지붕이 서로 파고들어요.",
+    "en": "The flying creature's wings are tangled, and the village roofs cut into each other."
    },
    "images": [
     {
@@ -541,8 +541,8 @@
    "id": "landscape-004",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "성벽의 창이 불규칙하게 뚫렸고, 나뭇가지가 줄기와 이어지지 않아요.",
+    "en": "The castle's windows are scattered at random, and the branches don't join the trunk."
    },
    "images": [
     {
@@ -579,8 +579,8 @@
    "id": "landscape-005",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "능선이 안개로만 뭉개지고, 바위 질감이 스펀지처럼 반복돼요.",
+    "en": "The ridges dissolve into haze, and the rock texture repeats like sponge."
    },
    "images": [
     {
@@ -617,8 +617,8 @@
    "id": "landscape-006",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "19세기풍 풍경 속에 현대식 돔 텐트가 쳐져 있어요.",
+    "en": "Modern dome tents are pitched in a nineteenth-century landscape."
    },
    "images": [
     {
@@ -655,8 +655,8 @@
    "id": "landscape-007",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "나무 줄기에 정체 모를 형체가 붙어 있고, 아래 사람과 가축이 뭉개졌어요.",
+    "en": "An odd shape clings to the trunk, and the people and animals below are smudged."
    },
    "images": [
     {
@@ -693,8 +693,8 @@
    "id": "landscape-008",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "언덕이 칼로 자른 듯 매끈하고, 풀이나 바위 같은 세부가 전혀 없어요.",
+    "en": "The hill is sliced clean, with no grass, rocks or any detail at all."
    },
    "images": [
     {
@@ -731,8 +731,8 @@
    "id": "landscape-009",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "여인의 팔이 지나치게 길고, 바닥의 물건들이 형체가 모호해요.",
+    "en": "The woman's arm is far too long, and the objects on the ground are vague."
    },
    "images": [
     {
@@ -769,8 +769,8 @@
    "id": "landscape-010",
    "category": "landscape",
    "hint": {
-    "ko": "나뭇가지와 지평선이 어색하게 녹아드는 곳을 찾아보세요.",
-    "en": "Look for branches and horizons that melt into each other."
+    "ko": "나무마다 빛 방향이 다르고, 호숫가 흰 형체가 무엇인지 알 수 없어요.",
+    "en": "Each tree is lit from a different side, and the white shape on the shore is unidentifiable."
    },
    "images": [
     {
@@ -807,8 +807,8 @@
    "id": "still_life-001",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "컵 안쪽과 손잡이 구조가 맞지 않고, 천이 과일과 섞여 있어요.",
+    "en": "The cup's opening and handle don't fit together, and the cloth blends into the fruit."
    },
    "images": [
     {
@@ -845,8 +845,8 @@
    "id": "still_life-002",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "탁자 서랍과 다리의 원근이 맞지 않고, 병이 과일과 겹쳐 있어요.",
+    "en": "The table's drawers and legs break perspective, and the bottle overlaps the fruit."
    },
    "images": [
     {
@@ -883,8 +883,8 @@
    "id": "still_life-003",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "포도알이 유리구슬처럼 반복되고, 바구니 위로 정체 모를 줄기가 솟아요.",
+    "en": "The grapes repeat like glass beads, and odd stalks sprout above the basket."
    },
    "images": [
     {
@@ -921,8 +921,8 @@
    "id": "still_life-004",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "포도송이가 줄기 없이 쌓여 있고, 자른 과일의 속이 어색해요.",
+    "en": "The grapes pile up with no stems, and the cut fruit's inside looks wrong."
    },
    "images": [
     {
@@ -959,8 +959,8 @@
    "id": "still_life-005",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "꽃이 모두 같은 점으로 뭉쳤고, 오른쪽 파란 병의 형태가 무너졌어요.",
+    "en": "The flowers are identical dabs, and the blue jar on the right has collapsed."
    },
    "images": [
     {
@@ -997,8 +997,8 @@
    "id": "still_life-006",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "금속 도구들이 무엇인지 알 수 없게 뒤엉켜 있고, 뒤의 큰 덩어리도 정체불명이에요.",
+    "en": "The metal tools are an unidentifiable tangle, and so is the large mass behind."
    },
    "images": [
     {
@@ -1035,8 +1035,8 @@
    "id": "still_life-007",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "꽃병 속 줄기가 병 밖 줄기와 이어지지 않아요.",
+    "en": "The stems inside the vase don't line up with the stems above it."
    },
    "images": [
     {
@@ -1073,8 +1073,8 @@
    "id": "still_life-008",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "주전자 손잡이가 여러 개로 꼬여 있고, 나이프가 판자처럼 뭉툭해요.",
+    "en": "The jug's handle splits into several loops, and the knife is a blunt slab."
    },
    "images": [
     {
@@ -1111,8 +1111,8 @@
    "id": "still_life-009",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "숟가락이 접시 위에서 녹아 있고, 찻잔이 접시에 비해 너무 커요.",
+    "en": "The spoon melts on the plate, and the cup is far too large for it."
    },
    "images": [
     {
@@ -1149,8 +1149,8 @@
    "id": "still_life-010",
    "category": "still_life",
    "hint": {
-    "ko": "그림자 방향과 물체가 맞닿는 경계가 일관적인지 보세요.",
-    "en": "Check whether shadows and object edges stay consistent."
+    "ko": "포도알이 잎사귀와 섞이고, 바구니 짜임이 중간에 어긋나요.",
+    "en": "Grapes blend into leaves, and the basket's weave breaks halfway."
    },
    "images": [
     {
@@ -1187,8 +1187,8 @@
    "id": "animals-001",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "부리가 두 겹으로 겹쳐 있고, 눈이 사람 눈처럼 그려졌어요.",
+    "en": "The beak is doubled, and the eye looks human."
    },
    "images": [
     {
@@ -1225,8 +1225,8 @@
    "id": "animals-002",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "눈이 지나치게 크고, 한쪽 귀 가장자리가 뭉개져 있어요.",
+    "en": "The eyes are far too large, and one ear's edge is smudged away."
    },
    "images": [
     {
@@ -1263,8 +1263,8 @@
    "id": "animals-003",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "혀 내민 입이 어색하고, 고양이 옆에 뜬금없이 당근이 놓여 있어요.",
+    "en": "The tongue sits oddly in the mouth, and a cat posed beside carrots makes no sense."
    },
    "images": [
     {
@@ -1301,8 +1301,8 @@
    "id": "animals-004",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "꼬리가 두 갈래로 나 있고, 앞발이 바닥에 녹아들어요.",
+    "en": "There are two tails, and the front paws melt into the floor."
    },
    "images": [
     {
@@ -1339,8 +1339,8 @@
    "id": "animals-005",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "두 눈의 높이와 크기가 다르고, 가슴 털이 형태 없이 번져요.",
+    "en": "The eyes differ in height and size, and the chest fur smears into nothing."
    },
    "images": [
     {
@@ -1377,8 +1377,8 @@
    "id": "animals-006",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "양의 다리 끝에 발굽 대신 바퀴 같은 것이 달려 있어요.",
+    "en": "The sheep's legs end in something like wheels instead of hooves."
    },
    "images": [
     {
@@ -1415,8 +1415,8 @@
    "id": "animals-007",
    "category": "animals",
    "hint": {
-    "ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
-    "en": "Count the legs and check the shape of paws and eyes."
+    "ko": "몸통 줄무늬가 쿠션 무늬로 이어지고, 앞다리가 나오는 자리가 어색해요.",
+    "en": "The stripes flow into the cushion, and the front legs attach in the wrong place."
    },
    "images": [
     {
@@ -1453,8 +1453,8 @@
    "id": "flowers-001",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "하늘 속 나무들이 줄기 없이 초록 얼룩으로 떠 있어요.",
+    "en": "The trees hang in the sky as green smudges with no trunks."
    },
    "images": [
     {
@@ -1491,8 +1491,8 @@
    "id": "flowers-002",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "풀밭에 정체 모를 검은 형체가 있고, 나무가 솜뭉치처럼 뭉쳐 있어요.",
+    "en": "An unidentifiable dark shape sits on the grass, and the trees clump like cotton wool."
    },
    "images": [
     {
@@ -1529,8 +1529,8 @@
    "id": "flowers-003",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "꽃이 똑같은 점으로 반복되고, 색이 지나치게 형광빛이에요.",
+    "en": "The flowers repeat as identical dots in near-fluorescent colour."
    },
    "images": [
     {
@@ -1567,8 +1567,8 @@
    "id": "flowers-004",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "꽃병 손잡이가 파란 리본처럼 흘러내리고, 꽃송이 경계가 녹아 있어요.",
+    "en": "The vase handle droops like a blue ribbon, and the blooms bleed into each other."
    },
    "images": [
     {
@@ -1605,8 +1605,8 @@
    "id": "flowers-005",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "다리 난간 기둥 간격이 제각각이고, 다리 끝이 수풀 속으로 사라져요.",
+    "en": "The railing posts are unevenly spaced, and the bridge dissolves into foliage."
    },
    "images": [
     {
@@ -1643,8 +1643,8 @@
    "id": "flowers-006",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "탁자 위 벌레 같은 형체가 뭉개졌고, 서명은 글자가 아닌 획이에요.",
+    "en": "The insect-like thing on the table is a smudge, and the signature is just strokes."
    },
    "images": [
     {
@@ -1681,8 +1681,8 @@
    "id": "flowers-007",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "꽃이 모두 같은 점으로 반복되고, 서명 자리엔 읽을 수 없는 글씨가 있어요.",
+    "en": "Every flower is the same dab, and the signature is unreadable scribble."
    },
    "images": [
     {
@@ -1719,8 +1719,8 @@
    "id": "flowers-008",
    "category": "flowers",
    "hint": {
-    "ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
-    "en": "See whether petals and stems actually connect."
+    "ko": "꽃송이가 줄기 없이 공처럼 떠 있고, 꽃잎이 한 장씩 구분되지 않아요.",
+    "en": "The blooms float like balls without stems, and no single petal can be picked out."
    },
    "images": [
     {
@@ -1757,8 +1757,8 @@
    "id": "seascape-001",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "하늘과 바다에 달이 세 개나 떠 있어요.",
+    "en": "There are three moons across the sky and sea."
    },
    "images": [
     {
@@ -1795,8 +1795,8 @@
    "id": "seascape-002",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "두 배가 복사한 듯 닮았고, 돛과 밧줄이 거미줄처럼 엉켜 있어요.",
+    "en": "The two ships are near copies, and their sails and rigging tangle like cobwebs."
    },
    "images": [
     {
@@ -1833,8 +1833,8 @@
    "id": "seascape-003",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "파도가 산처럼 솟아 구름과 섞이고, 작은 배 위 사람이 뭉개졌어요.",
+    "en": "The wave rises like a mountain into the clouds, and the figure in the boat is a blur."
    },
    "images": [
     {
@@ -1871,8 +1871,8 @@
    "id": "seascape-004",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "큰 배가 물 위에 떠서 날고 있는 듯하고, 선체가 안개에 녹았어요.",
+    "en": "The ship seems to fly above the water, its hull dissolved in mist."
    },
    "images": [
     {
@@ -1909,8 +1909,8 @@
    "id": "seascape-005",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "배의 돛대가 뒤엉켜 있고, 바닷가 사람들이 얼굴 없는 덩어리예요.",
+    "en": "The masts are tangled, and the figures on the shore are faceless lumps."
    },
    "images": [
     {
@@ -1947,8 +1947,8 @@
    "id": "seascape-006",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "부두의 돛대들이 배 없이 서 있고, 붉은 옷 인물은 형체가 모호해요.",
+    "en": "Masts stand at the quay with no ships beneath, and the figure in red is vague."
    },
    "images": [
     {
@@ -1985,8 +1985,8 @@
    "id": "seascape-007",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "배가 돛대도 선체도 구분되지 않는 얼룩으로만 그려졌어요.",
+    "en": "The boat is a smudge with no distinct mast or hull."
    },
    "images": [
     {
@@ -2023,8 +2023,8 @@
    "id": "seascape-008",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "수평선에 해가 두 개처럼 보이고, 돛이 넝마처럼 찢겨 형체가 없어요.",
+    "en": "There seem to be two suns on the horizon, and the sails are shapeless rags."
    },
    "images": [
     {
@@ -2061,8 +2061,8 @@
    "id": "seascape-009",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "돛이 나무 판자처럼 그려졌고, 선체가 돛에 가려 거의 없어요.",
+    "en": "The sails look like wooden planks, and there is barely any hull beneath them."
    },
    "images": [
     {
@@ -2099,8 +2099,8 @@
    "id": "seascape-010",
    "category": "seascape",
    "hint": {
-    "ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
-    "en": "Inspect masts, rigging and repeating wave patterns."
+    "ko": "뱃머리가 바구니처럼 벌어져 있고, 돛대가 선체와 맞지 않게 기울었어요.",
+    "en": "The bow opens up like a basket, and the masts lean out of line with the hull."
    },
    "images": [
     {
@@ -2137,8 +2137,8 @@
    "id": "cityscape-001",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "발코니와 기둥이 서로 뒤엉켜 있고, 간판에는 글자가 없어요.",
+    "en": "Balconies and posts tangle together, and the shop signs carry no letters."
    },
    "images": [
     {
@@ -2175,8 +2175,8 @@
    "id": "cityscape-002",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "곤돌라 위 사람들이 붉은 덩어리로 뭉쳤고, 배끼리 서로 붙어 있어요.",
+    "en": "The gondola passengers clump into red blobs, and the boats fuse into each other."
    },
    "images": [
     {
@@ -2213,8 +2213,8 @@
    "id": "cityscape-003",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "창문과 문의 크기가 제각각이고, 길 끝 지붕들이 한 덩어리로 뭉쳤어요.",
+    "en": "Doors and windows vary wildly in size, and the far rooftops merge into one mass."
    },
    "images": [
     {
@@ -2251,8 +2251,8 @@
    "id": "cityscape-004",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "타워 브리지와 빅벤이 한자리에 붙어 있고, 강에는 곤돌라가 떠 있어요.",
+    "en": "Tower Bridge and Big Ben are fused together, with gondolas on the river."
    },
    "images": [
     {
@@ -2289,8 +2289,8 @@
    "id": "cityscape-005",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "현대식 여객선의 뱃머리가 곤돌라 모양으로 솟아 있어요.",
+    "en": "A modern ocean liner has the upswept prow of a gondola."
    },
    "images": [
     {
@@ -2327,8 +2327,8 @@
    "id": "cityscape-006",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "아이들의 손이 서로 녹아 붙었고, 건물 창문이 제멋대로 기울었어요.",
+    "en": "The children's hands melt together, and the windows tilt at random."
    },
    "images": [
     {
@@ -2365,8 +2365,8 @@
    "id": "cityscape-007",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "지붕이 여러 겹으로 겹쳐 구조가 맞지 않아요. 지붕선을 따라가 보세요.",
+    "en": "The roofs overlap in impossible layers. Try following the roofline."
    },
    "images": [
     {
@@ -2403,8 +2403,8 @@
    "id": "cityscape-008",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "다리 상판이 탑 사이에서 꺾여 있고, 멀리 현대식 고층 빌딩이 보여요.",
+    "en": "The bridge deck bends between the towers, and a modern skyscraper stands in the distance."
    },
    "images": [
     {
@@ -2441,8 +2441,8 @@
    "id": "cityscape-009",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "창문 줄이 위로 갈수록 흐트러지고, 사람들은 얼룩으로만 남았어요.",
+    "en": "The rows of windows drift apart higher up, and the people are only smears."
    },
    "images": [
     {
@@ -2479,8 +2479,8 @@
    "id": "cityscape-010",
    "category": "cityscape",
    "hint": {
-    "ko": "창문 간격과 원근선이 흐트러지는 곳을 찾아보세요.",
-    "en": "Look for window spacing and perspective lines that drift."
+    "ko": "행인들이 얼굴도 팔다리도 없는 검은 덩어리로 그려졌어요.",
+    "en": "The passers-by are dark lumps with no faces or limbs."
    },
    "images": [
     {
@@ -2517,8 +2517,8 @@
    "id": "interior-001",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "식탁 위 물건이 형체가 없고, 빨간 의자가 인물의 다리와 섞여요.",
+    "en": "The objects on the table are shapeless, and the red chair blends into the sitter's legs."
    },
    "images": [
     {
@@ -2555,8 +2555,8 @@
    "id": "interior-002",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "금빛 장식이 반복 무늬로 뭉쳤고, 아래 사람들은 얼굴 없는 얼룩이에요.",
+    "en": "The gilding clumps into repeating texture, and the people below are faceless blots."
    },
    "images": [
     {
@@ -2593,8 +2593,8 @@
    "id": "interior-003",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "벽의 액자 속이 빛 얼룩뿐이고, 의자와 서랍장의 선이 녹아내려요.",
+    "en": "The framed pictures hold only glowing smears, and the furniture's edges melt."
    },
    "images": [
     {
@@ -2631,8 +2631,8 @@
    "id": "interior-004",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "허리 숙인 인물들이 얼굴 없이 옷 덩어리뿐이고, 창이 벽 중간에 떠 있어요.",
+    "en": "The bending figures are faceless heaps of cloth, and windows float mid-wall."
    },
    "images": [
     {
@@ -2669,8 +2669,8 @@
    "id": "interior-005",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "침대 기둥과 다리 개수가 맞지 않고, 창문마다 모양이 달라요.",
+    "en": "The bedposts and legs don't add up, and every window has a different shape."
    },
    "images": [
     {
@@ -2707,8 +2707,8 @@
    "id": "interior-006",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "벽을 덮은 그림 속이 모두 얼룩이고, 사람들의 팔다리가 엉켜 있어요.",
+    "en": "The paintings on the wall are all blots, and the figures' limbs are tangled."
    },
    "images": [
     {
@@ -2745,8 +2745,8 @@
    "id": "interior-007",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "천장 들보와 벽이 이어지지 않고, 아이의 손이 뭉개져 있어요.",
+    "en": "The ceiling beams don't meet the walls, and the child's hand is a smudge."
    },
    "images": [
     {
@@ -2783,8 +2783,8 @@
    "id": "interior-008",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "탁자 다리가 바닥에 닿기 전에 사라지고, 조명 팔이 이상하게 휘었어요.",
+    "en": "The table legs vanish before the floor, and the lamp arm bends strangely."
    },
    "images": [
     {
@@ -2821,8 +2821,8 @@
    "id": "interior-009",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "종이 위 글씨가 글자가 아닌 물결이고, 손가락이 한 덩어리로 붙었어요.",
+    "en": "The writing is wavy lines rather than letters, and the fingers fuse into one lump."
    },
    "images": [
     {
@@ -2859,8 +2859,8 @@
    "id": "interior-010",
    "category": "interior",
    "hint": {
-    "ko": "가구 다리, 창틀, 바닥 무늬의 원근을 확인하세요.",
-    "en": "Check furniture legs, window frames and floor perspective."
+    "ko": "창 양쪽 장식이 좌우로 복제됐고, 가구는 형체를 알 수 없어요.",
+    "en": "The ornaments mirror each other left and right, and the furniture is unrecognisable."
    },
    "images": [
     {
@@ -2897,8 +2897,8 @@
    "id": "horses-001",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "목은 검은데 몸통만 희고, 들어 올린 앞다리가 막대처럼 길어요.",
+    "en": "A black neck on a white body, and the raised foreleg is as long as a pole."
    },
    "images": [
     {
@@ -2935,8 +2935,8 @@
    "id": "horses-002",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "말의 다리가 풀밭에 녹아 사라지고, 멀리 있는 말은 형체가 뭉개졌어요.",
+    "en": "The legs dissolve into the grass, and the distant horses are shapeless."
    },
    "images": [
     {
@@ -2973,8 +2973,8 @@
    "id": "horses-003",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "창이 여러 방향으로 몸을 가로지르고, 말 머리가 두 개처럼 겹쳐요.",
+    "en": "Lances cross the body from every direction, and the horse seems to have two heads."
    },
    "images": [
     {
@@ -3011,8 +3011,8 @@
    "id": "horses-004",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "갑옷 무늬가 안장 무늬와 구분 없이 이어져요. 경계를 찾아보세요.",
+    "en": "The armour's pattern runs straight into the saddle's. Try to find where one ends."
    },
    "images": [
     {
@@ -3049,8 +3049,8 @@
    "id": "horses-005",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "기수의 다리가 보이지 않고, 말 다리가 서로 엉켜 있어요.",
+    "en": "The rider has no visible legs, and the horse's legs are tangled."
    },
    "images": [
     {
@@ -3087,8 +3087,8 @@
    "id": "horses-006",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "손가락이 지나치게 길고, 말의 다리가 몸통과 맞게 이어지지 않아요.",
+    "en": "The fingers are far too long, and the horse's legs don't join the body properly."
    },
    "images": [
     {
@@ -3125,8 +3125,8 @@
    "id": "horses-007",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "언덕 위 마차가 허공에 떠 있는 듯하고, 탑들이 복사한 듯 똑같아요.",
+    "en": "The carriage on the hill seems to hover, and the towers are copies of one another."
    },
    "images": [
     {
@@ -3163,8 +3163,8 @@
    "id": "horses-008",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "기수 얼굴이 고글과 뭉쳐 있고, 누구 다리인지 모를 말 다리가 엉켜요.",
+    "en": "The jockeys' faces merge with their goggles, and the horses' legs can't be told apart."
    },
    "images": [
     {
@@ -3201,8 +3201,8 @@
    "id": "horses-009",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "군중이 얼굴 없는 덩어리로 뭉쳤고, 건물 간판엔 줄무늬뿐이에요.",
+    "en": "The crowd is a faceless mass, and the shop signs are only stripes."
    },
    "images": [
     {
@@ -3239,8 +3239,8 @@
    "id": "horses-010",
    "category": "horses",
    "hint": {
-    "ko": "다리 관절과 고삐, 안장이 제대로 이어지는지 보세요.",
-    "en": "Check the leg joints and whether reins and saddle connect."
+    "ko": "기수의 얼굴이 가면처럼 지워졌고, 서명은 글자가 아닌 획이에요.",
+    "en": "The rider's face is blanked like a mask, and the signature is just strokes."
    },
    "images": [
     {
@@ -3277,8 +3277,8 @@
    "id": "mythology-001",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "인물들의 손가락이 뭉개졌고, 뒤쪽 얼굴들이 일그러져 있어요.",
+    "en": "The fingers are smudged, and the faces at the back are distorted."
    },
    "images": [
     {
@@ -3315,8 +3315,8 @@
    "id": "mythology-002",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "창밖 하늘에 정체 모를 물체가 떠 있고, 책상 위 손이 뭉개졌어요.",
+    "en": "A strange object hangs in the sky outside, and the hand on the desk is a blur."
    },
    "images": [
     {
@@ -3353,8 +3353,8 @@
    "id": "mythology-003",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "성인들의 얼굴이 뭉개졌고, 벽의 글자가 읽을 수 없는 가짜 문자예요.",
+    "en": "The saints' faces are smeared, and the inscription is unreadable fake lettering."
    },
    "images": [
     {
@@ -3391,8 +3391,8 @@
    "id": "mythology-004",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "기도하는 손가락이 엉켜 있고, 기둥 위 천사상이 덩어리로 뭉개졌어요.",
+    "en": "The praying fingers are knotted, and the angel on the pillar is a lump."
    },
    "images": [
     {
@@ -3429,8 +3429,8 @@
    "id": "mythology-005",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "피부는 사진처럼 매끈한데, 금박 테두리는 좌우 모양이 달라요.",
+    "en": "The skin is photo-smooth, yet the gilded arch differs left and right."
    },
    "images": [
     {
@@ -3467,8 +3467,8 @@
    "id": "mythology-006",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "오른쪽에 주인 없는 손이 하나 더 있어요. 손가락도 세어 보세요.",
+    "en": "There is an extra hand on the right with no owner. Count the fingers, too."
    },
    "images": [
     {
@@ -3505,8 +3505,8 @@
    "id": "mythology-007",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "얼굴에 이목구비가 거의 없고, 벽 장식이 의미 없는 무늬로 채워졌어요.",
+    "en": "The face has almost no features, and the wall is filled with meaningless pattern."
    },
    "images": [
     {
@@ -3543,8 +3543,8 @@
    "id": "mythology-008",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "책상 앞 인물은 얼굴이 없고, 책상과 의자의 원근이 서로 맞지 않아요.",
+    "en": "The seated figure has no face, and the desk and chair follow different perspectives."
    },
    "images": [
     {
@@ -3581,8 +3581,8 @@
    "id": "mythology-009",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "눈이 눈동자 없이 감긴 듯하고, 턱과 목의 굴곡이 어색해요.",
+    "en": "The eyes are lidded with no pupils, and the chin and neck fold unnaturally."
    },
    "images": [
     {
@@ -3619,8 +3619,8 @@
    "id": "mythology-010",
    "category": "mythology",
    "hint": {
-    "ko": "손가락, 옷 주름, 후광의 형태가 뭉개지지 않았는지 보세요.",
-    "en": "Check fingers, drapery folds and halos for smearing."
+    "ko": "두 눈의 색이 서로 다르고, 머릿수건이 머리카락과 섞여요.",
+    "en": "The two eyes are different colours, and the veil blends into the hair."
    },
    "images": [
     {
