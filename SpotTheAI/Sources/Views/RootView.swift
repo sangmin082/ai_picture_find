@@ -32,7 +32,7 @@ struct RootView: View {
         .onAppear(perform: applyDebugScreen)
         .task {
             // No sign-in sheet over screenshots.
-            guard DebugOptions.screen == nil else { return }
+            guard DebugOptions.screen == nil, !DebugOptions.uiTest else { return }
             GameCenter.shared.authenticate()
             // The tracking prompt needs an active app; give the first screen a moment.
             try? await Task.sleep(for: .seconds(1))

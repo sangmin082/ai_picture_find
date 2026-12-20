@@ -82,6 +82,7 @@ struct HomeView: View {
             VStack(spacing: 10) {
                 Button { start(.classic) } label: { Text("시작") }
                     .buttonStyle(PrimaryButtonStyle())
+                    .accessibilityIdentifier("start")
                 dailyButton
             }
             .padding(.top, 20)

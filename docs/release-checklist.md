@@ -32,7 +32,12 @@
 - [ ] 유럽 배포 시 UMP 동의 양식 추가 (현재는 ATT 팝업만 구현)
 
 ## 스크린샷·미리보기
-- [ ] CI의 `screenshots` 아티팩트(ko/en × 6화면)에서 5장 선택
-      (실제 AI 이미지로 라운드를 다시 만든 뒤의 것)
-- [ ] 앱 미리보기 영상: 시뮬레이터에서 `xcrun simctl io booted recordVideo preview.mov`
-      로 한 판 녹화 (직접 플레이해야 함)
+CI(`iOS build`)가 푸시마다 아티팩트로 만든다. 실제 AI 이미지로 라운드를 다시 만든 뒤의 것을 쓴다.
+- [ ] `screenshots`: 6.9인치 크기(1320×2868) ko/en × 6화면 중 5장 선택
+- [ ] `preview/app-preview.mp4`: UI 테스트가 한 판을 플레이한 녹화를 886×1920, 30초로 변환한 것
+
+## 배포
+- [ ] ios-certificates 저장소의 "Provision app secrets" 를 `ai_picture_find` 로 실행
+- [ ] Actions > "Release (TestFlight)" 수동 실행 (`fastlane beta`)
+      아직 한 번도 돌려 보지 못한 워크플로이므로 첫 실행은 로그를 확인할 것
+- [ ] 스토어 문구는 `fastlane/metadata/{ko,en-US}` 에 있다

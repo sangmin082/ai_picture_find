@@ -30,6 +30,8 @@ targets:
       path: SpotTheAI/Info.plist
       properties:
         CFBundleDisplayName: "AI 그림 찾기"
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleDevelopmentRegion: ko
         CFBundleLocalizations: [ko, en]
         UILaunchScreen:
@@ -68,6 +70,17 @@ targets:
       base:
         GENERATE_INFOPLIST_FILE: true
         PRODUCT_BUNDLE_IDENTIFIER: com.aipicturefind.game.tests
+  SpotTheAIUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: SpotTheAI/UITests
+    dependencies:
+      - target: SpotTheAI
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: com.aipicturefind.game.uitests
 schemes:
   SpotTheAI:
     build:
@@ -76,3 +89,4 @@ schemes:
     test:
       targets:
         - SpotTheAITests
+        - SpotTheAIUITests

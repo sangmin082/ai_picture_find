@@ -115,6 +115,7 @@ struct GameView: View {
             }
 
             Text(verbatim: "\(engine.score)")
+                .accessibilityIdentifier("score")
                 .font(Theme.numeral(26))
                 .foregroundStyle(Theme.ink)
                 .contentTransition(.numericText())
@@ -130,8 +131,10 @@ struct GameView: View {
                 TileView(image: image, number: index + 1, state: tileState(index))
                     .onTapGesture { tapped(index) }
                     .onLongPressGesture(minimumDuration: 0.3) { showInfo(index) }
+                    .accessibilityElement(children: .ignore)
                     .accessibilityAddTraits(.isButton)
                     .accessibilityLabel(Text("그림 \(index + 1)"))
+                    .accessibilityIdentifier(tileIdentifier(index, image))
             }
         }
         .id(engine.questionsStarted)
@@ -168,6 +171,7 @@ struct GameView: View {
                     Text(engine.isLastReveal ? LocalizedStringKey("결과 보기") : LocalizedStringKey("다음"))
                 }
                 .buttonStyle(PrimaryButtonStyle())
+                .accessibilityIdentifier("next")
             }
             .transition(.opacity)
         } else {
@@ -187,6 +191,11 @@ struct GameView: View {
         if index == engine.question.aiIndex { return .ai }
         if case .wrong(let selected) = outcome, selected == index { return .wrongPick }
         return .human
+    }
+
+    private func tileIdentifier(_ index: Int, _ image: RoundImage) -> String {
+        guard DebugOptions.uiTest else { return "tile-\(index)" }
+        return image.isAI ? "tile-ai" : "tile-human-\(index)"
     }
 
     private func tapped(_ index: Int) {
@@ -439,5 +448,6 @@ struct ArtworkInfoSheet: View {
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .background(Theme.wall)
+        .accessibilityIdentifier("artwork-info")
     }
 }

@@ -18,6 +18,7 @@ struct ResultView: View {
 
             HStack(alignment: .top) {
                 Text(verbatim: "\(summary.score)")
+                    .accessibilityIdentifier("result-score")
                     .font(Theme.numeral(92))
                     .foregroundStyle(Theme.ink)
                     .minimumScaleFactor(0.5)
@@ -51,6 +52,7 @@ struct ResultView: View {
                 } else {
                     Button(action: playAgain) { Text("다시 하기") }
                         .buttonStyle(PrimaryButtonStyle())
+                        .accessibilityIdentifier("play-again")
                 }
                 HStack(spacing: 10) {
                     if let shareImage {
@@ -71,6 +73,7 @@ struct ResultView: View {
                             .foregroundStyle(Theme.muted)
                             .padding(.vertical, 8)
                     }
+                    .accessibilityIdentifier("home")
                 }
             }
         }
