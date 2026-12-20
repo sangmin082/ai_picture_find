@@ -12,7 +12,7 @@ struct RootView: View {
 
     var body: some View {
         ZStack {
-            Theme.background.ignoresSafeArea()
+            Theme.wall.ignoresSafeArea()
             switch screen {
             case .home:
                 HomeView(start: start)

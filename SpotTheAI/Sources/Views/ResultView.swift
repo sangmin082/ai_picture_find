@@ -9,91 +9,92 @@ struct ResultView: View {
     @State private var shareImage: Image?
 
     var body: some View {
-        VStack(spacing: 18) {
-            Spacer()
-
+        VStack(alignment: .leading, spacing: 0) {
             Text(summary.mode.isDaily ? LocalizedStringKey("오늘의 도전 결과") : LocalizedStringKey("게임 종료"))
-                .font(.title2.weight(.bold))
-                .foregroundStyle(.white.opacity(0.8))
+                .font(Theme.label)
+                .tracking(2)
+                .foregroundStyle(Theme.muted)
+                .padding(.top, 28)
 
-            if newBest {
-                Label("최고 기록 달성!", systemImage: "crown.fill")
-                    .font(.headline)
-                    .foregroundStyle(Theme.gold)
+            HStack(alignment: .top) {
+                Text(verbatim: "\(summary.score)")
+                    .font(Theme.numeral(92))
+                    .foregroundStyle(Theme.ink)
+                    .minimumScaleFactor(0.5)
+                    .lineLimit(1)
+                Spacer()
+                if newBest {
+                    Stamp(text: Text("최고 기록"), size: 17)
+                        .padding(.top, 22)
+                }
             }
-
-            Text(verbatim: "\(summary.score)")
-                .font(.system(size: 76, weight: .heavy, design: .rounded))
-                .foregroundStyle(.white)
 
             Text("AI 그림 \(summary.correct)개를 찾아냈어요")
-                .font(.title3.weight(.semibold))
-                .foregroundStyle(Color.accentColor)
+                .font(Theme.display(22))
+                .foregroundStyle(Theme.vermilion)
+                .padding(.bottom, 28)
 
-            HStack(spacing: 12) {
-                StatCell(title: Text("정답률"), value: "\(Int((summary.accuracy * 100).rounded()))%")
-                StatCell(title: Text("문제 수"), value: "\(summary.answered)")
-                StatCell(title: Text("최고 콤보"), value: "\(summary.bestCombo)")
-            }
+            Rule()
+            StatRow(title: Text("정답률"), value: "\(Int((summary.accuracy * 100).rounded()))%")
+            Rule()
+            StatRow(title: Text("문제 수"), value: "\(summary.answered)")
+            Rule()
+            StatRow(title: Text("최고 콤보"), value: "\(summary.bestCombo)")
+            Rule()
 
-            Spacer()
+            Spacer(minLength: 16)
 
-            VStack(spacing: 12) {
-                if let shareImage {
-                    ShareLink(item: shareImage,
-                              preview: SharePreview("AI 그림 찾기", image: shareImage)) {
-                        Label("결과 공유", systemImage: "square.and.arrow.up")
+            VStack(spacing: 10) {
+                if summary.mode.isDaily {
+                    Button(action: goHome) { Text("홈으로") }
+                        .buttonStyle(PrimaryButtonStyle())
+                } else {
+                    Button(action: playAgain) { Text("다시 하기") }
+                        .buttonStyle(PrimaryButtonStyle())
+                }
+                HStack(spacing: 10) {
+                    if let shareImage {
+                        ShareLink(item: shareImage,
+                                  preview: SharePreview("AI 그림 찾기", image: shareImage)) {
+                            Text("결과 공유")
+                        }
+                        .buttonStyle(SecondaryButtonStyle())
                     }
-                    .buttonStyle(SecondaryButtonStyle())
+                    Button { GameCenter.shared.showLeaderboards() } label: { Text("리더보드") }
+                        .buttonStyle(SecondaryButtonStyle())
                 }
-                Button { GameCenter.shared.showLeaderboards() } label: {
-                    Label("리더보드", systemImage: "trophy.fill")
-                }
-                .buttonStyle(SecondaryButtonStyle())
                 if !summary.mode.isDaily {
-                    Button(action: playAgain) {
-                        Label("다시 하기", systemImage: "arrow.clockwise")
+                    Button(action: goHome) {
+                        Text("홈으로")
+                            .font(.system(size: 15))
+                            .underline()
+                            .foregroundStyle(Theme.muted)
+                            .padding(.vertical, 8)
                     }
-                    .buttonStyle(PrimaryButtonStyle())
                 }
-                Button(action: goHome) {
-                    Label("홈으로", systemImage: "house.fill")
-                }
-                .buttonStyle(summary.mode.isDaily ? AnyButtonStyle(PrimaryButtonStyle()) : AnyButtonStyle(SecondaryButtonStyle()))
             }
         }
-        .padding(24)
+        .padding(.horizontal, 24)
+        .padding(.bottom, 12)
         .task { shareImage = ShareCard.render(summary) }
     }
 }
 
-/// Lets a view pick between two button styles at run time.
-struct AnyButtonStyle: ButtonStyle {
-    private let make: (Configuration) -> AnyView
-
-    init<S: ButtonStyle>(_ style: S) {
-        make = { AnyView(style.makeBody(configuration: $0)) }
-    }
-
-    func makeBody(configuration: Configuration) -> some View { make(configuration) }
-}
-
-struct StatCell: View {
+struct StatRow: View {
     let title: Text
     let value: String
 
     var body: some View {
-        VStack(spacing: 4) {
-            Text(verbatim: value)
-                .font(.title2.weight(.bold).monospacedDigit())
-                .foregroundStyle(.white)
+        HStack(alignment: .firstTextBaseline) {
             title
-                .font(.caption)
-                .foregroundStyle(.white.opacity(0.6))
+                .font(.system(size: 15))
+                .foregroundStyle(Theme.muted)
+            Spacer()
+            Text(verbatim: value)
+                .font(Theme.numeral(24))
+                .foregroundStyle(Theme.ink)
         }
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 14)
-        .background(Theme.card, in: RoundedRectangle(cornerRadius: 14))
+        .padding(.vertical, 13)
     }
 }
 
@@ -102,44 +103,55 @@ struct ShareCard: View {
     let summary: GameSummary
 
     var body: some View {
-        VStack(spacing: 16) {
-            Text("AI 그림 찾기")
-                .font(.system(size: 22, weight: .heavy, design: .rounded))
-                .foregroundStyle(.white.opacity(0.8))
+        VStack(alignment: .leading, spacing: 0) {
+            Text(verbatim: "SPOT THE AI")
+                .font(Theme.label)
+                .tracking(2.5)
+                .foregroundStyle(Theme.muted)
             Spacer()
             Text("나는 AI 그림")
-                .font(.system(size: 26, weight: .bold))
-                .foregroundStyle(.white)
-            Text("\(summary.correct)개")
-                .font(.system(size: 92, weight: .heavy, design: .rounded))
-                .foregroundStyle(Theme.gold)
-            Text("를 찾아냈다")
-                .font(.system(size: 26, weight: .bold))
-                .foregroundStyle(.white)
-            Spacer()
-            HStack(spacing: 24) {
-                VStack(spacing: 2) {
-                    Text(verbatim: "\(summary.score)").font(.system(size: 24, weight: .bold, design: .rounded))
-                    Text("점수").font(.system(size: 12))
-                }
-                VStack(spacing: 2) {
-                    Text(verbatim: "\(Int((summary.accuracy * 100).rounded()))%").font(.system(size: 24, weight: .bold, design: .rounded))
-                    Text("정답률").font(.system(size: 12))
-                }
+                .font(Theme.display(26))
+            HStack(alignment: .firstTextBaseline, spacing: 12) {
+                Text("\(summary.correct)개")
+                    .font(Theme.numeral(96))
+                    .foregroundStyle(Theme.vermilion)
+                Spacer()
+                Stamp(text: Text(verbatim: "AI"), size: 26)
             }
-            .foregroundStyle(.white.opacity(0.85))
+            Text("를 찾아냈다")
+                .font(Theme.display(26))
+            Spacer()
+            Rule()
+            HStack {
+                Text("점수")
+                Spacer()
+                Text(verbatim: "\(summary.score)").font(Theme.numeral(18)).foregroundStyle(Theme.ink)
+            }
+            .padding(.vertical, 9)
+            Rule()
+            HStack {
+                Text("정답률")
+                Spacer()
+                Text(verbatim: "\(Int((summary.accuracy * 100).rounded()))%").font(Theme.numeral(18)).foregroundStyle(Theme.ink)
+            }
+            .padding(.vertical, 9)
+            Rule()
             Text("당신은 가짜를 골라낼 수 있나요?")
-                .font(.system(size: 14, weight: .semibold))
-                .foregroundStyle(Color.accentColor)
+                .font(.system(size: 13))
+                .italic()
+                .padding(.top, 14)
         }
-        .padding(32)
+        .font(.system(size: 13))
+        .foregroundStyle(Theme.ink)
+        .padding(28)
         .frame(width: 360, height: 450)
-        .background(Theme.background)
+        .background(Theme.wall)
+        .overlay { Rectangle().strokeBorder(Theme.ink, lineWidth: 1).padding(10) }
     }
 
     @MainActor
     static func render(_ summary: GameSummary) -> Image? {
-        let renderer = ImageRenderer(content: ShareCard(summary: summary).environment(\.colorScheme, .dark))
+        let renderer = ImageRenderer(content: ShareCard(summary: summary).environment(\.colorScheme, .light))
         renderer.scale = 3
         return renderer.uiImage.map(Image.init(uiImage:))
     }

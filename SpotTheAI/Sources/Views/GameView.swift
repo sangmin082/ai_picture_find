@@ -35,13 +35,15 @@ struct GameView: View {
             header
             TimerBar(fraction: engine.timeFraction, seconds: engine.timeRemaining)
             Text("AI가 그린 그림은?")
-                .font(.title3.weight(.bold))
-                .foregroundStyle(.white)
+                .font(Theme.display(24))
+                .foregroundStyle(Theme.ink)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.top, 6)
             grid
             Spacer(minLength: 0)
             footer
         }
-        .padding(.horizontal, 16)
+        .padding(.horizontal, 20)
         .padding(.bottom, 12)
         .onReceive(timer) { now in
             let dt = now.timeIntervalSince(lastTick)
@@ -74,28 +76,30 @@ struct GameView: View {
     // MARK: Sections
 
     private var header: some View {
-        HStack(spacing: 12) {
+        HStack(alignment: .center, spacing: 14) {
             Button { confirmQuit = true } label: {
                 Image(systemName: "xmark")
-                    .font(.headline)
-                    .foregroundStyle(.white.opacity(0.7))
-                    .padding(8)
-                    .background(Theme.card, in: Circle())
+                    .font(.system(size: 17, weight: .light))
+                    .foregroundStyle(Theme.ink)
+                    .padding(.vertical, 8)
+                    .padding(.trailing, 4)
             }
             .accessibilityLabel(Text("그만두기"))
 
             if let total = engine.totalQuestions {
                 Text(verbatim: "\(min(max(engine.questionNumber, 1), total)) / \(total)")
-                    .font(.headline.monospacedDigit())
-                    .foregroundStyle(.white.opacity(0.8))
+                    .font(Theme.numeral(17))
+                    .foregroundStyle(Theme.ink)
             } else {
-                HStack(spacing: 4) {
+                // Lives as gallery dots: filled while you still have them.
+                HStack(spacing: 7) {
                     ForEach(0..<GameEngine.startingLives, id: \.self) { index in
-                        Image(systemName: index < engine.lives ? "heart.fill" : "heart")
-                            .foregroundStyle(index < engine.lives ? Theme.wrong : .white.opacity(0.3))
+                        Circle()
+                            .strokeBorder(Theme.vermilion, lineWidth: 1.5)
+                            .background(Circle().fill(index < engine.lives ? Theme.vermilion : .clear))
+                            .frame(width: 11, height: 11)
                     }
                 }
-                .font(.title3)
                 .accessibilityElement()
                 .accessibilityLabel(Text("목숨 \(engine.lives)개"))
             }
@@ -104,28 +108,26 @@ struct GameView: View {
 
             if engine.combo >= 2 {
                 Text("\(engine.combo) 콤보")
-                    .font(.subheadline.weight(.heavy))
-                    .foregroundStyle(Theme.gold)
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 4)
-                    .background(Theme.gold.opacity(0.15), in: Capsule())
-                    .transition(.scale.combined(with: .opacity))
+                    .font(.system(size: 13, weight: .semibold))
+                    .italic()
+                    .foregroundStyle(Theme.vermilion)
+                    .transition(.opacity)
             }
 
             Text(verbatim: "\(engine.score)")
-                .font(.system(size: 28, weight: .bold, design: .rounded).monospacedDigit())
-                .foregroundStyle(.white)
+                .font(Theme.numeral(26))
+                .foregroundStyle(Theme.ink)
                 .contentTransition(.numericText())
         }
-        .animation(.spring(duration: 0.3), value: engine.combo)
+        .animation(.easeOut(duration: 0.2), value: engine.combo)
         .animation(.default, value: engine.score)
     }
 
     private var grid: some View {
-        let columns = [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)]
-        return LazyVGrid(columns: columns, spacing: 10) {
+        let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
+        return LazyVGrid(columns: columns, spacing: 12) {
             ForEach(Array(engine.question.images.enumerated()), id: \.element.id) { index, image in
-                TileView(image: image, state: tileState(index))
+                TileView(image: image, number: index + 1, state: tileState(index))
                     .onTapGesture { tapped(index) }
                     .onLongPressGesture(minimumDuration: 0.3) { showInfo(index) }
                     .accessibilityAddTraits(.isButton)
@@ -139,30 +141,41 @@ struct GameView: View {
 
     @ViewBuilder private var footer: some View {
         if case .revealed(let outcome) = engine.phase {
-            VStack(spacing: 10) {
+            VStack(alignment: .leading, spacing: 0) {
                 OutcomeBanner(outcome: outcome)
-                HStack(alignment: .top, spacing: 8) {
-                    Image(systemName: "lightbulb.fill").foregroundStyle(Theme.gold)
+                    .padding(.bottom, 12)
+                // Wall label with the tell.
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("감정 포인트")
+                        .font(Theme.label)
+                        .tracking(1.5)
+                        .foregroundStyle(Theme.muted)
                     Text(verbatim: engine.question.round.hint.localized)
-                        .font(.subheadline)
-                        .foregroundStyle(.white.opacity(0.9))
-                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .font(.system(size: 15))
+                        .foregroundStyle(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
-                .padding(12)
-                .background(Theme.card, in: RoundedRectangle(cornerRadius: 12))
+                .padding(14)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(Theme.paper)
+                .overlay(alignment: .leading) { Rectangle().fill(Theme.ink).frame(width: 2) }
                 Text("그림을 길게 누르면 제목과 작가를 볼 수 있어요")
-                    .font(.caption)
-                    .foregroundStyle(.white.opacity(0.5))
+                    .font(.system(size: 12))
+                    .foregroundStyle(Theme.muted)
+                    .padding(.top, 10)
+                    .padding(.bottom, 14)
                 Button { engine.next() } label: {
                     Text(engine.isLastReveal ? LocalizedStringKey("결과 보기") : LocalizedStringKey("다음"))
                 }
                 .buttonStyle(PrimaryButtonStyle())
             }
-            .transition(.move(edge: .bottom).combined(with: .opacity))
+            .transition(.opacity)
         } else {
             Text(verbatim: ContentStore.shared.categoryName(engine.question.round.category))
-                .font(.footnote.weight(.semibold))
-                .foregroundStyle(.white.opacity(0.5))
+                .font(Theme.label)
+                .tracking(1.5)
+                .foregroundStyle(Theme.muted)
+                .frame(maxWidth: .infinity)
                 .padding(.bottom, 8)
         }
     }
@@ -252,19 +265,15 @@ struct TimerBar: View {
     let fraction: Double
     let seconds: TimeInterval
 
-    private var color: Color {
-        fraction > 0.5 ? Theme.correct : (fraction > 0.25 ? Theme.gold : Theme.wrong)
-    }
-
     var body: some View {
         GeometryReader { proxy in
             ZStack(alignment: .leading) {
-                Capsule().fill(Theme.card)
-                Capsule().fill(color)
+                Rectangle().fill(Theme.rule)
+                Rectangle().fill(fraction > 0.25 ? Theme.ink : Theme.vermilion)
                     .frame(width: max(0, proxy.size.width * fraction))
             }
         }
-        .frame(height: 10)
+        .frame(height: 3)
         .accessibilityElement()
         .accessibilityLabel(Text("남은 시간 \(Int(seconds.rounded(.up)))초"))
     }
@@ -274,50 +283,62 @@ struct TileView: View {
     enum Mark { case idle, ai, wrongPick, human }
 
     let image: RoundImage
+    let number: Int
     let state: Mark
 
-    private var borderColor: Color {
-        switch state {
-        case .ai: return Theme.correct
-        case .wrongPick: return Theme.wrong
-        case .idle, .human: return .clear
+    var body: some View {
+        VStack(alignment: .leading, spacing: 7) {
+            Color.black.opacity(0.08)
+                .aspectRatio(1, contentMode: .fit)
+                .overlay {
+                    if let uiImage = ContentStore.shared.image(named: image.file) {
+                        Image(uiImage: uiImage)
+                            .resizable()
+                            .scaledToFill()
+                    }
+                }
+                .clipped()
+                .modifier(Hung(border: state == .ai ? Theme.vermilion : Theme.ink.opacity(0.35),
+                               width: state == .ai ? 3 : 0.5))
+                .overlay(alignment: .topTrailing) {
+                    if state == .ai {
+                        Stamp(text: Text(verbatim: "AI"), size: 22)
+                            .padding(10)
+                            .transition(.scale(scale: 1.6).combined(with: .opacity))
+                    }
+                }
+                .overlay(alignment: .topLeading) {
+                    if state == .wrongPick {
+                        Text("내 선택")
+                            .font(.system(size: 11, weight: .semibold))
+                            .foregroundStyle(Theme.paper)
+                            .padding(.horizontal, 7)
+                            .padding(.vertical, 4)
+                            .background(Theme.ink)
+                    }
+                }
+                .contentShape(Rectangle())
+            caption
+                .font(.system(size: 11))
+                .lineLimit(1)
         }
     }
 
-    var body: some View {
-        Color.black.opacity(0.3)
-            .aspectRatio(1, contentMode: .fit)
-            .overlay {
-                if let uiImage = ContentStore.shared.image(named: image.file) {
-                    Image(uiImage: uiImage)
-                        .resizable()
-                        .scaledToFill()
-                }
-            }
-            .clipShape(RoundedRectangle(cornerRadius: 14))
-            .overlay {
-                RoundedRectangle(cornerRadius: 14)
-                    .strokeBorder(borderColor, lineWidth: 5)
-            }
-            .overlay(alignment: .topLeading) {
-                if state == .ai {
-                    badge(text: Text(verbatim: "AI"), color: Theme.correct)
-                } else if state == .wrongPick {
-                    badge(text: Text("사람"), color: Theme.wrong)
-                }
-            }
-            .opacity(state == .human ? 0.55 : 1)
-            .contentShape(RoundedRectangle(cornerRadius: 14))
-    }
-
-    private func badge(text: Text, color: Color) -> some View {
-        text
-            .font(.caption.weight(.heavy))
-            .foregroundStyle(.black)
-            .padding(.horizontal, 8)
-            .padding(.vertical, 4)
-            .background(color, in: Capsule())
-            .padding(8)
+    /// Wall-label line under the frame: a number while playing, the artist once revealed.
+    @ViewBuilder private var caption: some View {
+        switch state {
+        case .idle:
+            Text(verbatim: "No. \(number)")
+                .foregroundStyle(Theme.muted)
+        case .ai:
+            Text("생성형 AI")
+                .fontWeight(.semibold)
+                .foregroundStyle(Theme.vermilion)
+        case .human, .wrongPick:
+            Text(verbatim: image.artist ?? "")
+                .italic()
+                .foregroundStyle(Theme.muted)
+        }
     }
 }
 
@@ -325,28 +346,26 @@ struct OutcomeBanner: View {
     let outcome: Outcome
 
     var body: some View {
-        HStack(spacing: 8) {
+        HStack(alignment: .firstTextBaseline, spacing: 10) {
             switch outcome {
             case .correct(let points):
-                Image(systemName: "checkmark.circle.fill")
                 Text("정답!")
+                    .font(Theme.display(26))
+                    .foregroundStyle(Theme.green)
+                Spacer()
                 Text(verbatim: "+\(points)")
-                    .monospacedDigit()
+                    .font(Theme.numeral(22))
+                    .foregroundStyle(Theme.green)
             case .wrong:
-                Image(systemName: "xmark.circle.fill")
                 Text("사람이 그린 그림이에요")
+                    .font(Theme.display(22))
+                    .foregroundStyle(Theme.vermilion)
             case .timeout:
-                Image(systemName: "clock.badge.xmark.fill")
                 Text("시간 초과!")
+                    .font(Theme.display(26))
+                    .foregroundStyle(Theme.vermilion)
             }
         }
-        .font(.title3.weight(.heavy))
-        .foregroundStyle(isCorrect ? Theme.correct : Theme.wrong)
-    }
-
-    private var isCorrect: Bool {
-        if case .correct = outcome { return true }
-        return false
     }
 }
 
@@ -357,33 +376,28 @@ struct RevivePrompt: View {
 
     var body: some View {
         ZStack {
-            Color.black.opacity(0.75).ignoresSafeArea()
-            VStack(spacing: 16) {
-                Image(systemName: "heart.fill")
-                    .font(.system(size: 48))
-                    .foregroundStyle(Theme.wrong)
+            Theme.ink.opacity(0.6).ignoresSafeArea()
+            VStack(alignment: .leading, spacing: 0) {
                 Text("한 번 더 기회!")
-                    .font(.title2.weight(.heavy))
-                    .foregroundStyle(.white)
+                    .font(Theme.display(28))
+                    .foregroundStyle(Theme.ink)
                 Text(free ? LocalizedStringKey("목숨 1개로 이어서 할 수 있어요")
                           : LocalizedStringKey("광고를 보면 목숨 1개로 이어서 할 수 있어요"))
-                    .font(.subheadline)
-                    .foregroundStyle(.white.opacity(0.7))
-                    .multilineTextAlignment(.center)
+                    .font(.system(size: 15))
+                    .foregroundStyle(Theme.muted)
+                    .padding(.top, 8)
+                    .padding(.bottom, 22)
                 Button(action: revive) {
-                    if free {
-                        Label("이어하기", systemImage: "play.fill")
-                    } else {
-                        Label("광고 보고 이어하기", systemImage: "play.rectangle.fill")
-                    }
+                    Text(free ? LocalizedStringKey("이어하기") : LocalizedStringKey("광고 보고 이어하기"))
                 }
                 .buttonStyle(PrimaryButtonStyle())
                 Button("결과 보기", action: decline)
                     .buttonStyle(SecondaryButtonStyle())
+                    .padding(.top, 10)
             }
             .padding(24)
-            .background(Color(red: 0.12, green: 0.11, blue: 0.22), in: RoundedRectangle(cornerRadius: 24))
-            .padding(32)
+            .background(Theme.wall)
+            .padding(28)
         }
     }
 }
@@ -393,32 +407,37 @@ struct ArtworkInfoSheet: View {
 
     var body: some View {
         ScrollView {
-            VStack(spacing: 14) {
+            VStack(alignment: .leading, spacing: 0) {
                 if let uiImage = ContentStore.shared.image(named: image.file) {
                     Image(uiImage: uiImage)
                         .resizable()
                         .scaledToFit()
-                        .frame(maxHeight: 220)
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                        .frame(maxHeight: 240)
+                        .modifier(Hung())
+                        .frame(maxWidth: .infinity)
+                        .padding(.bottom, 22)
                 }
-                VStack(spacing: 4) {
-                    Text(verbatim: image.title ?? "")
-                        .font(.headline)
-                        .multilineTextAlignment(.center)
-                    Text(verbatim: [image.artist, image.date].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: ", "))
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                        .multilineTextAlignment(.center)
-                }
+                Text(verbatim: image.artist ?? "")
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundStyle(Theme.ink)
+                Text(verbatim: [image.title, image.date].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: ", "))
+                    .font(.system(size: 15, design: .serif))
+                    .italic()
+                    .foregroundStyle(Theme.ink)
+                    .padding(.top, 2)
                 if let link = image.sourceURL.flatMap(URL.init(string:)) {
                     Link(destination: link) {
-                        Label("메트로폴리탄 미술관에서 보기", systemImage: "arrow.up.right.square")
-                            .font(.subheadline)
+                        Text("메트로폴리탄 미술관에서 보기")
+                            .font(.system(size: 13))
+                            .underline()
+                            .foregroundStyle(Theme.muted)
                     }
+                    .padding(.top, 14)
                 }
             }
-            .padding(20)
-            .frame(maxWidth: .infinity)
+            .padding(24)
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
+        .background(Theme.wall)
     }
 }

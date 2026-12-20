@@ -5,8 +5,8 @@ struct SpotTheAIApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
-                .preferredColorScheme(.dark)
-                .tint(Color.accentColor)
+                .preferredColorScheme(.light)
+                .tint(Theme.vermilion)
         }
     }
 }

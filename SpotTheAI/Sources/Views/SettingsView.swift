@@ -22,7 +22,7 @@ struct SettingsView: View {
                 Section {
                     if purchases.adsRemoved {
                         Label("광고 제거됨", systemImage: "checkmark.seal.fill")
-                            .foregroundStyle(Theme.correct)
+                            .foregroundStyle(Theme.green)
                     } else {
                         Button {
                             Task { await purchases.purchase() }
@@ -46,6 +46,8 @@ struct SettingsView: View {
                     LabeledContent("버전", value: version)
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background(Theme.wall)
             .navigationDestination(for: String.self) { _ in CreditsView() }
             .onAppear {
                 if DebugOptions.screen == "credits", path.isEmpty { path.append("credits") }
@@ -91,6 +93,8 @@ struct CreditsView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Theme.wall)
         .navigationTitle("이미지 출처")
         .navigationBarTitleDisplayMode(.inline)
     }

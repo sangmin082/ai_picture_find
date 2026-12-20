@@ -7,75 +7,98 @@ struct HomeView: View {
 
     private var todayKey: Int { DailyChallenge.dayKey() }
 
+    /// A different painting from the collection greets the player each day.
+    private var hero: RoundImage? {
+        let humans = ContentStore.shared.rounds.flatMap(\.images).filter { !$0.isAI }
+        return humans.isEmpty ? nil : humans[todayKey % humans.count]
+    }
+
     var body: some View {
-        VStack(spacing: 20) {
-            HStack {
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(spacing: 20) {
+                Text(verbatim: "SPOT THE AI")
+                    .font(Theme.label)
+                    .tracking(2.5)
+                    .foregroundStyle(Theme.muted)
                 Spacer()
                 Button { GameCenter.shared.showLeaderboards() } label: {
-                    Image(systemName: "trophy.fill")
-                        .font(.title2)
-                        .foregroundStyle(.white.opacity(0.8))
-                        .padding(10)
+                    Image(systemName: "trophy")
                 }
                 .accessibilityLabel(Text("리더보드"))
                 Button { showSettings = true } label: {
-                    Image(systemName: "gearshape.fill")
-                        .font(.title2)
-                        .foregroundStyle(.white.opacity(0.8))
-                        .padding(10)
+                    Image(systemName: "gearshape")
                 }
                 .accessibilityLabel(Text("설정"))
             }
+            .font(.system(size: 20, weight: .light))
+            .foregroundStyle(Theme.ink)
+            .padding(.bottom, 20)
 
-            Spacer()
+            if let hero, let image = ContentStore.shared.image(named: hero.file) {
+                Color.clear
+                    .aspectRatio(4 / 3, contentMode: .fit)
+                    .overlay { Image(uiImage: image).resizable().scaledToFill() }
+                    .clipped()
+                    .modifier(Hung())
+                    .layoutPriority(-1)
+                Text(verbatim: [hero.artist, hero.title].compactMap { $0 }.joined(separator: ", "))
+                    .font(.system(size: 11))
+                    .italic()
+                    .foregroundStyle(Theme.muted)
+                    .lineLimit(1)
+                    .padding(.top, 10)
+            }
+
+            Text("AI 그림 찾기")
+                .font(Theme.display(46))
+                .foregroundStyle(Theme.ink)
+                .minimumScaleFactor(0.7)
+                .lineLimit(1)
+                .padding(.top, 28)
+            Text("가짜를 골라라")
+                .font(Theme.display(22))
+                .foregroundStyle(Theme.vermilion)
+                .padding(.top, 6)
+            Text("그림 4장 중 AI가 만든 1장을 찾으세요")
+                .font(.system(size: 15))
+                .foregroundStyle(Theme.muted)
+                .padding(.top, 10)
+
+            Spacer(minLength: 16)
+
+            Rule()
+            HStack(alignment: .firstTextBaseline) {
+                Text("최고 점수")
+                    .font(.system(size: 14))
+                    .foregroundStyle(Theme.muted)
+                Spacer()
+                Text(verbatim: "\(settings.bestScore)")
+                    .font(Theme.numeral(30))
+                    .foregroundStyle(Theme.ink)
+            }
+            .padding(.vertical, 12)
+            Rule()
 
             VStack(spacing: 10) {
-                Text("AI 그림 찾기")
-                    .font(.system(size: 44, weight: .heavy, design: .rounded))
-                    .foregroundStyle(.white)
-                Text("가짜를 골라라")
-                    .font(.title3.weight(.semibold))
-                    .foregroundStyle(Color.accentColor)
-                Text("그림 4장 중 AI가 만든 1장을 찾으세요")
-                    .font(.subheadline)
-                    .foregroundStyle(.white.opacity(0.6))
-                    .padding(.top, 4)
-            }
-            .multilineTextAlignment(.center)
-
-            VStack(spacing: 4) {
-                Text("최고 점수")
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(.white.opacity(0.6))
-                Text(verbatim: "\(settings.bestScore)")
-                    .font(.system(size: 40, weight: .bold, design: .rounded))
-                    .foregroundStyle(Theme.gold)
-                    .contentTransition(.numericText())
-            }
-            .padding(.vertical, 16)
-            .frame(maxWidth: .infinity)
-            .background(Theme.card, in: RoundedRectangle(cornerRadius: 20))
-
-            Spacer()
-
-            VStack(spacing: 12) {
-                Button { start(.classic) } label: {
-                    Label("시작", systemImage: "play.fill")
-                }
-                .buttonStyle(PrimaryButtonStyle())
-
+                Button { start(.classic) } label: { Text("시작") }
+                    .buttonStyle(PrimaryButtonStyle())
                 dailyButton
             }
+            .padding(.top, 20)
 
             #if DEBUG
             if ContentStore.shared.usesPlaceholders {
                 Text(verbatim: "DEBUG: placeholder AI images in use")
-                    .font(.caption2)
-                    .foregroundStyle(.orange)
+                    .font(.system(size: 10))
+                    .foregroundStyle(Theme.vermilion)
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 8)
             }
             #endif
         }
-        .padding(24)
+        .padding(.horizontal, 24)
+        .padding(.top, 12)
+        .padding(.bottom, 16)
         .sheet(isPresented: $showSettings) { SettingsView() }
         .onAppear {
             if ["settings", "credits"].contains(DebugOptions.screen ?? "") { showSettings = true }
@@ -84,25 +107,25 @@ struct HomeView: View {
 
     @ViewBuilder private var dailyButton: some View {
         if settings.hasPlayedDaily(on: todayKey) {
-            VStack(spacing: 4) {
-                Label("오늘의 도전 완료", systemImage: "checkmark.seal.fill")
-                    .font(.headline)
+            HStack {
+                Text("오늘의 도전 완료")
+                Spacer()
                 Text("오늘 점수 \(settings.dailyScore)점 · 내일 다시 도전하세요")
-                    .font(.caption)
-                    .foregroundStyle(.white.opacity(0.6))
+                    .foregroundStyle(Theme.muted)
             }
-            .foregroundStyle(.white.opacity(0.8))
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 12)
-            .background(Theme.card, in: RoundedRectangle(cornerRadius: 16))
+            .font(.system(size: 13))
+            .foregroundStyle(Theme.ink)
+            .padding(.vertical, 15)
         } else {
             Button { start(.daily(dayKey: todayKey)) } label: {
-                VStack(spacing: 2) {
-                    Label("오늘의 도전", systemImage: "calendar")
+                HStack {
+                    Text("오늘의 도전")
+                    Spacer()
                     Text("모두 같은 10문제 · 하루 한 번")
-                        .font(.caption)
-                        .opacity(0.7)
+                        .font(.system(size: 12))
+                        .foregroundStyle(Theme.muted)
                 }
+                .padding(.horizontal, 16)
             }
             .buttonStyle(SecondaryButtonStyle())
         }
