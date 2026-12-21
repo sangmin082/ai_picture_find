@@ -111,7 +111,7 @@ struct StageMapView: View {
         Room(first: 21, last: 30, title: "제3전시실"),
         Room(first: 31, last: StageCatalog.count, title: "특별전"),
     ]
-    private static let rowHeight: CGFloat = 112
+    private static let rowHeight: CGFloat = 98
     private static let roomHeight: CGFloat = 78
     private static let frameSize: CGFloat = 70
     private static let topInset: CGFloat = 4
