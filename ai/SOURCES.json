@@ -270,7 +270,7 @@
   "prompt": "Still life Renaissance oil painting with modern gadgets"
  },
  {
-  "file": "animals/59250b74-a072-4afe-a811-bcd0ca46e904.jpg",
+  "file": "cats/59250b74-a072-4afe-a811-bcd0ca46e904.jpg",
   "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
   "license": "CC0 1.0",
   "generator": "Stable Diffusion",
@@ -279,7 +279,7 @@
   "prompt": "cute brown burmese cat eating carrot, in style of Ivan Shishkin, oil painting, renaissance drawing, hd, detailed"
  },
  {
-  "file": "animals/9c90c987-5a1e-4a7d-b1c7-364f0952b042.jpg",
+  "file": "cats/9c90c987-5a1e-4a7d-b1c7-364f0952b042.jpg",
   "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
   "license": "CC0 1.0",
   "generator": "Stable Diffusion",
@@ -297,7 +297,7 @@
   "prompt": "a sheep on roller blades as painted by vermeer "
  },
  {
-  "file": "animals/faf7a404-322f-4348-b8f2-0261b73f3cd7.jpg",
+  "file": "cats/faf7a404-322f-4348-b8f2-0261b73f3cd7.jpg",
   "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
   "license": "CC0 1.0",
   "generator": "Stable Diffusion",
@@ -306,7 +306,7 @@
   "prompt": "a cat with black and white fur, missing it's right eye, oil painting, rembrandt"
  },
  {
-  "file": "animals/fb7ca49a-c6d6-48d9-95af-0f547fbce597.jpg",
+  "file": "cats/fb7ca49a-c6d6-48d9-95af-0f547fbce597.jpg",
   "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
   "license": "CC0 1.0",
   "generator": "Stable Diffusion",
@@ -324,7 +324,7 @@
   "prompt": "bright red oil painting of a rooster, Vincent van Gogh"
  },
  {
-  "file": "animals/6ffdba61-2cbe-4e5d-b652-b9e35f519e80.jpg",
+  "file": "cats/6ffdba61-2cbe-4e5d-b652-b9e35f519e80.jpg",
   "dataset": "DiffusionDB 2M (poloclub/diffusiondb)",
   "license": "CC0 1.0",
   "generator": "Stable Diffusion",

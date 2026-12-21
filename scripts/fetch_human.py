@@ -172,14 +172,15 @@ def download_image(url: str) -> Image.Image | None:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--per-category", type=int, default=30)
-    ap.add_argument("--categories", default=",".join(CATEGORIES), help="comma separated")
+    ap.add_argument("--categories", default=",".join(c for c, v in CATEGORIES.items() if not v.get("curated")),
+                    help="comma separated")
     ap.add_argument("--out", type=Path, default=Path(__file__).resolve().parent.parent / "content" / "human")
     args = ap.parse_args()
 
     wanted = [c.strip() for c in args.categories.split(",") if c.strip()]
-    unknown = [c for c in wanted if c not in CATEGORIES]
+    unknown = [c for c in wanted if c not in CATEGORIES or CATEGORIES[c].get("curated")]
     if unknown:
-        ap.error(f"unknown categories: {unknown}")
+        ap.error(f"unknown or hand-curated categories: {unknown}")
 
     args.out.mkdir(parents=True, exist_ok=True)
     catalog_path = args.out / "catalog.json"
@@ -188,6 +189,8 @@ def main() -> int:
     catalog = [e for e in catalog if (args.out / e["file"]).exists()]
     excluded = load_excluded()
     for e in list(catalog):
+        if CATEGORIES[e["category"]].get("curated"):
+            continue  # hand-picked (fetch_cats.py); ink paintings would fail the colour check
         img = Image.open(args.out / e["file"])
         reason = ("hand-excluded" if e["id"] in excluded else
                   "black-and-white" if is_grayscale(img) else

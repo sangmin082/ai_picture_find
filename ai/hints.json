@@ -1,16 +1,4 @@
 {
-  "animals/59250b74-a072-4afe-a811-bcd0ca46e904.jpg": {
-    "ko": "혀 내민 입이 어색하고, 고양이 옆에 뜬금없이 당근이 놓여 있어요.",
-    "en": "The tongue sits oddly in the mouth, and a cat posed beside carrots makes no sense."
-  },
-  "animals/6ffdba61-2cbe-4e5d-b652-b9e35f519e80.jpg": {
-    "ko": "꼬리가 두 갈래로 나 있고, 앞발이 바닥에 녹아들어요.",
-    "en": "There are two tails, and the front paws melt into the floor."
-  },
-  "animals/9c90c987-5a1e-4a7d-b1c7-364f0952b042.jpg": {
-    "ko": "몸통 줄무늬가 쿠션 무늬로 이어지고, 앞다리가 나오는 자리가 어색해요.",
-    "en": "The stripes flow into the cushion, and the front legs attach in the wrong place."
-  },
   "animals/a60cd28c-6f8f-4408-877e-da0ab2a2810c.jpg": {
     "ko": "부리가 두 겹으로 겹쳐 있고, 눈이 사람 눈처럼 그려졌어요.",
     "en": "The beak is doubled, and the eye looks human."
@@ -19,11 +7,23 @@
     "ko": "양의 다리 끝에 발굽 대신 바퀴 같은 것이 달려 있어요.",
     "en": "The sheep's legs end in something like wheels instead of hooves."
   },
-  "animals/faf7a404-322f-4348-b8f2-0261b73f3cd7.jpg": {
+  "cats/59250b74-a072-4afe-a811-bcd0ca46e904.jpg": {
+    "ko": "혀 내민 입이 어색하고, 고양이 옆에 뜬금없이 당근이 놓여 있어요.",
+    "en": "The tongue sits oddly in the mouth, and a cat posed beside carrots makes no sense."
+  },
+  "cats/6ffdba61-2cbe-4e5d-b652-b9e35f519e80.jpg": {
+    "ko": "꼬리가 두 갈래로 나 있고, 앞발이 바닥에 녹아들어요.",
+    "en": "There are two tails, and the front paws melt into the floor."
+  },
+  "cats/9c90c987-5a1e-4a7d-b1c7-364f0952b042.jpg": {
+    "ko": "몸통 줄무늬가 쿠션 무늬로 이어지고, 앞다리가 나오는 자리가 어색해요.",
+    "en": "The stripes flow into the cushion, and the front legs attach in the wrong place."
+  },
+  "cats/faf7a404-322f-4348-b8f2-0261b73f3cd7.jpg": {
     "ko": "두 눈의 높이와 크기가 다르고, 가슴 털이 형태 없이 번져요.",
     "en": "The eyes differ in height and size, and the chest fur smears into nothing."
   },
-  "animals/fb7ca49a-c6d6-48d9-95af-0f547fbce597.jpg": {
+  "cats/fb7ca49a-c6d6-48d9-95af-0f547fbce597.jpg": {
     "ko": "눈이 지나치게 크고, 한쪽 귀 가장자리가 뭉개져 있어요.",
     "en": "The eyes are far too large, and one ear's edge is smudged away."
   },

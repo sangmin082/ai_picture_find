@@ -28,6 +28,7 @@
 | `landscape` | 17th century Dutch landscape with a large oak, a pond and low clouds, tiny figures on a path |
 | `still_life` | Dutch still life with a pewter plate, peeled lemon, oysters and a roemer glass on a draped table |
 | `animals` | 18th century English painting of a pointer dog standing in a field / 19th century cattle resting by a river |
+| `cats` | 18th century oil painting of a tabby cat sitting on a kitchen floor beside a chair, dim interior (고양이는 `animals` 가 아니라 여기에) |
 | `flowers` | 17th century Flemish flower piece, tulips, roses and irises in a glass vase on a stone ledge, dark background |
 | `seascape` | 17th century Dutch marine, fishing boats in a fresh breeze under a tall grey sky |
 | `cityscape` | 18th century Venetian veduta of a canal with palaces and gondolas / 19th century Paris boulevard in winter |

@@ -17,6 +17,10 @@
    "ko": "동물",
    "en": "Animals"
   },
+  "cats": {
+   "ko": "고양이",
+   "en": "Cats"
+  },
   "flowers": {
    "ko": "꽃",
    "en": "Flowers"
@@ -1225,8 +1229,8 @@
    "id": "animals-002",
    "category": "animals",
    "hint": {
-    "ko": "눈이 지나치게 크고, 한쪽 귀 가장자리가 뭉개져 있어요.",
-    "en": "The eyes are far too large, and one ear's edge is smudged away."
+    "ko": "양의 다리 끝에 발굽 대신 바퀴 같은 것이 달려 있어요.",
+    "en": "The sheep's legs end in something like wheels instead of hooves."
    },
    "images": [
     {
@@ -1255,41 +1259,79 @@
     },
     {
      "isAI": true,
+     "file": "a_dfa1d3817fad.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cats-001",
+   "category": "cats",
+   "hint": {
+    "ko": "눈이 지나치게 크고, 한쪽 귀 가장자리가 뭉개져 있어요.",
+    "en": "The eyes are far too large, and one ear's edge is smudged away."
+   },
+   "images": [
+    {
+     "file": "h_435852.jpg",
+     "isAI": false,
+     "title": "Two Children Teasing a Cat",
+     "artist": "Annibale Carracci",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435852"
+    },
+    {
+     "file": "h_10210.jpg",
+     "isAI": false,
+     "title": "Emma Homan (detail)",
+     "artist": "John Bradley",
+     "date": "ca. 1844",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/10210"
+    },
+    {
+     "file": "h_54747.jpg",
+     "isAI": false,
+     "title": "Cat Seen from Behind (detail)",
+     "artist": "Kawabata Gyokushō",
+     "date": "ca. 1887–92",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/54747"
+    },
+    {
+     "isAI": true,
      "file": "a_499238aa3583.jpg"
     }
    ]
   },
   {
-   "id": "animals-003",
-   "category": "animals",
+   "id": "cats-002",
+   "category": "cats",
    "hint": {
     "ko": "혀 내민 입이 어색하고, 고양이 옆에 뜬금없이 당근이 놓여 있어요.",
     "en": "The tongue sits oddly in the mouth, and a cat posed beside carrots makes no sense."
    },
    "images": [
     {
-     "file": "h_436427.jpg",
+     "file": "h_435887.jpg",
      "isAI": false,
-     "title": "A Partridge and Small Game Birds",
-     "artist": "Jan Fyt",
-     "date": "1650s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436427"
+     "title": "The Silver Tureen (detail)",
+     "artist": "Jean Siméon Chardin",
+     "date": "ca. 1728–30",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/435887"
     },
     {
-     "file": "h_436971.jpg",
+     "file": "h_438779.jpg",
      "isAI": false,
-     "title": "The Flood Gate",
-     "artist": "Emile van Marcke",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436971"
+     "title": "A Peasant Family (detail)",
+     "artist": "Antoine Le Nain",
+     "date": "ca. 1640–48",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438779"
     },
     {
-     "file": "h_782307.jpg",
+     "file": "h_752008.jpg",
      "isAI": false,
-     "title": "Dying Stag",
-     "artist": "Sir Edwin Henry Landseer",
-     "date": "ca. 1830",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/782307"
+     "title": "Dreaming Cat (detail)",
+     "artist": "Hōzōbō Shinkai",
+     "date": "mid-17th century",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/752008"
     },
     {
      "isAI": true,
@@ -1298,36 +1340,74 @@
    ]
   },
   {
-   "id": "animals-004",
-   "category": "animals",
+   "id": "cats-003",
+   "category": "cats",
+   "hint": {
+    "ko": "몸통 줄무늬가 쿠션 무늬로 이어지고, 앞다리가 나오는 자리가 어색해요.",
+    "en": "The stripes flow into the cushion, and the front legs attach in the wrong place."
+   },
+   "images": [
+    {
+     "file": "h_50826.jpg",
+     "isAI": false,
+     "title": "Cat Watching a Spider (detail)",
+     "artist": "Oide Tōkō",
+     "date": "ca. 1888–92",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/50826"
+    },
+    {
+     "file": "h_54626.jpg",
+     "isAI": false,
+     "title": "Cat Catching a Frog",
+     "artist": "Kawanabe Kyōsai 河鍋暁斎",
+     "date": "ca. 1887",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/54626"
+    },
+    {
+     "file": "h_12940.jpg",
+     "isAI": false,
+     "title": "Martha Bartlett with Kitten (detail)",
+     "artist": "Unknown",
+     "date": "ca. 1860",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/12940"
+    },
+    {
+     "isAI": true,
+     "file": "a_a8738f7d3bcb.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cats-004",
+   "category": "cats",
    "hint": {
     "ko": "꼬리가 두 갈래로 나 있고, 앞발이 바닥에 녹아들어요.",
     "en": "There are two tails, and the front paws melt into the floor."
    },
    "images": [
     {
-     "file": "h_437780.jpg",
+     "file": "h_436545.jpg",
      "isAI": false,
-     "title": "Shepherds and Sheep",
-     "artist": "David Teniers the Younger",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437780"
+     "title": "Manuel Osorio Manrique de Zuñiga (1784–1792) (detail)",
+     "artist": "Goya (Francisco de Goya y Lucientes)",
+     "date": "1787–88",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436545"
     },
     {
-     "file": "h_436014.jpg",
+     "file": "h_436816.jpg",
      "isAI": false,
-     "title": "Hunting Dogs with Dead Hare",
-     "artist": "Gustave Courbet",
-     "date": "1857",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436014"
+     "title": "The Lacemaker (detail)",
+     "artist": "Bernhard Keil",
+     "date": "ca. 1665",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436816"
     },
     {
-     "file": "h_437234.jpg",
+     "file": "h_36075.jpg",
      "isAI": false,
-     "title": "Dog Guarding Dead Game",
-     "artist": "Jean-Baptiste Oudry",
-     "date": "1753",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437234"
+     "title": "Black Cat and Narcissus (detail)",
+     "artist": "Zhu Ling",
+     "date": "19th century",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/36075"
     },
     {
      "isAI": true,
@@ -1336,116 +1416,40 @@
    ]
   },
   {
-   "id": "animals-005",
-   "category": "animals",
+   "id": "cats-005",
+   "category": "cats",
    "hint": {
     "ko": "두 눈의 높이와 크기가 다르고, 가슴 털이 형태 없이 번져요.",
     "en": "The eyes differ in height and size, and the chest fur smears into nothing."
    },
    "images": [
     {
-     "file": "h_816621.jpg",
+     "file": "h_10837.jpg",
      "isAI": false,
-     "title": "Roman Landscape with a Shepherd and Sheep",
-     "artist": "Giovanni Benedetto Castiglione (Il Grechetto)",
-     "date": "late 1640s",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/816621"
+     "title": "The Alling Children (detail)",
+     "artist": "Oliver Tarbell Eddy",
+     "date": "ca. 1839",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/10837"
     },
     {
-     "file": "h_437764.jpg",
+     "file": "h_11040.jpg",
      "isAI": false,
-     "title": "The Third Duke of Dorset's Hunter with a Groom and a Dog",
-     "artist": "George Stubbs",
-     "date": "1768",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437764"
+     "title": "Molly Wales Fobes (detail)",
+     "artist": "Rufus Hathaway",
+     "date": "1790",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/11040"
     },
     {
-     "file": "h_436007.jpg",
+     "file": "h_51660.jpg",
      "isAI": false,
-     "title": "After the Hunt",
-     "artist": "Gustave Courbet",
-     "date": "ca. 1859",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436007"
+     "title": "Hollyhocks and Cats (detail)",
+     "artist": "Unidentified artist",
+     "date": "",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/51660"
     },
     {
      "isAI": true,
      "file": "a_c545772265ee.jpg"
-    }
-   ]
-  },
-  {
-   "id": "animals-006",
-   "category": "animals",
-   "hint": {
-    "ko": "양의 다리 끝에 발굽 대신 바퀴 같은 것이 달려 있어요.",
-    "en": "The sheep's legs end in something like wheels instead of hooves."
-   },
-   "images": [
-    {
-     "file": "h_436424.jpg",
-     "isAI": false,
-     "title": "A Basket and Birds",
-     "artist": "Jan Fyt",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436424"
-    },
-    {
-     "file": "h_435703.jpg",
-     "isAI": false,
-     "title": "Weaning the Calves",
-     "artist": "Rosa Bonheur",
-     "date": "1879",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435703"
-    },
-    {
-     "file": "h_436064.jpg",
-     "isAI": false,
-     "title": "Young Herdsmen with Cows",
-     "artist": "Aelbert Cuyp",
-     "date": "ca. 1655–60",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436064"
-    },
-    {
-     "isAI": true,
-     "file": "a_dfa1d3817fad.jpg"
-    }
-   ]
-  },
-  {
-   "id": "animals-007",
-   "category": "animals",
-   "hint": {
-    "ko": "몸통 줄무늬가 쿠션 무늬로 이어지고, 앞다리가 나오는 자리가 어색해요.",
-    "en": "The stripes flow into the cushion, and the front legs attach in the wrong place."
-   },
-   "images": [
-    {
-     "file": "h_438822.jpg",
-     "isAI": false,
-     "title": "The Repast of the Lion",
-     "artist": "Henri Rousseau (le Douanier)",
-     "date": "ca. 1907",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438822"
-    },
-    {
-     "file": "h_437846.jpg",
-     "isAI": false,
-     "title": "Going to Market",
-     "artist": "Constant Troyon",
-     "date": "1860",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437846"
-    },
-    {
-     "file": "h_435887.jpg",
-     "isAI": false,
-     "title": "The Silver Tureen",
-     "artist": "Jean Siméon Chardin",
-     "date": "ca. 1728–30",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/435887"
-    },
-    {
-     "isAI": true,
-     "file": "a_a8738f7d3bcb.jpg"
     }
    ]
   },

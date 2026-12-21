@@ -9,7 +9,8 @@ SwiftUI · iOS 17+ · 세로 고정 · 백엔드 없음.
 | --- | --- |
 | `scripts/fetch_human.py` | Met Museum Open Access API에서 퍼블릭 도메인 회화 수집 |
 | `scripts/build_rounds.py` | 사람 그림 3장 + AI 1장을 묶어 `rounds.json` 생성 |
-| `scripts/categories.py` | 10개 카테고리 정의, 기본 힌트 |
+| `scripts/fetch_cats.py` | 고양이 카테고리 전용: 직접 고른 작품을 고양이 중심으로 잘라 수집 |
+| `scripts/categories.py` | 11개 카테고리 정의, 기본 힌트 |
 | `scripts/exclude_ids.txt` | 검수에서 제외한 작품 ID (카테고리 불일치, 액자·여백 노출 등) |
 | `content/human/catalog.json` | 수집한 작품의 제목·작가·연도·출처 URL (이미지 원본은 git 제외) |
 | `ai/<카테고리>/` | AI 이미지 (현재 95장, 출처는 `ai/SOURCES.json`) |
@@ -25,10 +26,12 @@ pip install requests pillow
 
 # 1) 사람 그림 수집 (카테고리당 30장 = 300장, 이어받기 가능)
 python3 scripts/fetch_human.py --per-category 30
+python3 scripts/fetch_cats.py   # 고양이 그림 15장 (AI가 고양이면 나머지도 고양이여야 한다)
 
 # 2) AI 이미지를 ai/<카테고리>/ 에 넣는다
 #    카테고리: portrait landscape still_life animals flowers
-#              seascape cityscape interior horses mythology
+#              seascape cityscape interior horses mythology cats
+#    고양이가 주인공인 AI 이미지는 animals 가 아니라 cats 에 넣는다
 #    힌트(선택): ai/hints.json
 #    { "portrait/001.png": { "ko": "왼손 손가락이 여섯 개", "en": "Six fingers on the left hand" } }
 

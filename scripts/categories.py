@@ -1,6 +1,7 @@
 """Shared category definitions for the content pipeline.
 
 Each category has:
+  curated  - True when the pictures are hand-picked by their own script
   queries  - search terms sent to the Met search endpoint
   tags     - Met subject tags; an object must carry at least one to be accepted
   ko / en  - display names used by the app
@@ -37,6 +38,12 @@ CATEGORIES = {
                  "Rabbits", "Hares", "Foxes", "Monkeys", "Parrots", "Ducks", "Chickens", "Roosters",
                  "Swans", "Peacocks", "Donkeys", "Oxen", "Pigs", "Hunting"},
         "forbid": FIGURES - {"Men"},
+    },
+    # Hand-picked by fetch_cats.py: the Met has few paintings where a cat is the subject,
+    # so the list (and a crop around the cat) is fixed instead of searched.
+    "cats": {
+        "ko": "고양이", "en": "Cats",
+        "curated": True,
     },
     "flowers": {
         "ko": "꽃", "en": "Flowers",
@@ -86,6 +93,8 @@ DEFAULT_HINTS = {
                    "en": "Check whether shadows and object edges stay consistent."},
     "animals": {"ko": "다리 개수, 발과 눈의 형태가 자연스러운지 보세요.",
                 "en": "Count the legs and check the shape of paws and eyes."},
+    "cats": {"ko": "수염과 눈동자, 발가락 개수, 털 무늬가 이어지는지 보세요.",
+             "en": "Check the whiskers, the pupils, the toes and whether the fur pattern continues."},
     "flowers": {"ko": "꽃잎과 줄기가 이어지는 구조가 말이 되는지 보세요.",
                 "en": "See whether petals and stems actually connect."},
     "seascape": {"ko": "돛대와 밧줄, 파도의 반복 무늬를 살펴보세요.",
