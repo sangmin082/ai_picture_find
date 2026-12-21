@@ -211,10 +211,11 @@ final class VersusTests: XCTestCase {
             XCTAssertEqual(a.index, round)
             XCTAssertEqual(b.index, round)
             let ai = a.questions[round].aiIndex
+            let shown = b.theirScore
             a.select(ai)
             XCTAssertEqual(a.phase, .waiting)
             XCTAssertTrue(b.opponentAnswered)
-            XCTAssertEqual(b.theirScore, 0, "the other score stays hidden until both answered")
+            XCTAssertEqual(b.theirScore, shown, "the other score stays hidden until both answered")
             b.select((ai + 1) % 4)
             XCTAssertEqual(a.phase, .revealed)
             XCTAssertEqual(b.phase, .revealed)
