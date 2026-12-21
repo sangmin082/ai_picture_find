@@ -21,6 +21,11 @@ struct GameView: View {
         let rounds = ContentStore.shared.rounds
         if case .daily(let dayKey) = mode {
             _engine = State(initialValue: GameEngine(rounds: rounds, mode: mode, seed: DailyChallenge.seed(for: dayKey)))
+        } else if case .stage(let number) = mode {
+            let stage = StageCatalog.definition(number, rounds: rounds)
+            _engine = State(initialValue: GameEngine(rounds: stage.rounds, mode: mode,
+                                                     seed: StageCatalog.seed(for: number),
+                                                     timeLimits: { _ in stage.timeLimit }))
         } else {
             _engine = State(initialValue: GameEngine(rounds: rounds, mode: mode))
         }

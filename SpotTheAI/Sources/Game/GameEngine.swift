@@ -4,11 +4,20 @@ import Observation
 enum GameMode: Hashable {
     case classic
     case daily(dayKey: Int)
+    case stage(Int)
 
     var isDaily: Bool {
         if case .daily = self { return true }
         return false
     }
+
+    var stageNumber: Int? {
+        if case .stage(let number) = self { return number }
+        return nil
+    }
+
+    /// Daily challenges and stages play a fixed set of questions and have no lives.
+    var isFixedLength: Bool { isDaily || stageNumber != nil }
 }
 
 enum Outcome: Equatable {
@@ -67,11 +76,16 @@ final class GameEngine {
     @ObservationIgnored private let pool: [Round]
     @ObservationIgnored private var queue: [Round]
     @ObservationIgnored private var rng: SeededGenerator
+    @ObservationIgnored private let timeRule: (Int) -> TimeInterval
 
-    /// - Parameter rounds: must not be empty.
-    init(rounds: [Round], mode: GameMode, seed: UInt64 = .random(in: 0 ... .max)) {
+    /// - Parameters:
+    ///   - rounds: must not be empty.
+    ///   - timeLimits: seconds for the question at an index; defaults to the shrinking classic rule.
+    init(rounds: [Round], mode: GameMode, seed: UInt64 = .random(in: 0 ... .max),
+         timeLimits: ((Int) -> TimeInterval)? = nil) {
         precondition(!rounds.isEmpty, "GameEngine needs at least one round")
         self.mode = mode
+        timeRule = timeLimits ?? GameEngine.timeLimit(forQuestion:)
         var rng = SeededGenerator(seed: seed)
         // Sort first so the same seed gives the same order regardless of file order.
         var ordered = rounds.sorted { $0.id < $1.id }.shuffled(using: &rng)
@@ -81,21 +95,23 @@ final class GameEngine {
         let first = queue.removeFirst()
         question = Question(round: first, images: first.images.shuffled(using: &rng))
         self.rng = rng
+        timeLimit = timeRule(0)
+        timeRemaining = timeLimit
     }
 
     static func timeLimit(forQuestion index: Int) -> TimeInterval {
         max(minTime, maxTime - timeStep * Double(index))
     }
 
-    var totalQuestions: Int? { mode.isDaily ? pool.count : nil }
+    var totalQuestions: Int? { mode.isFixedLength ? pool.count : nil }
     var questionNumber: Int { answeredCount + (phase == .playing ? 1 : 0) }
     var timeFraction: Double { timeLimit == 0 ? 0 : max(0, timeRemaining / timeLimit) }
-    var canRevive: Bool { phase == .gameOver && !mode.isDaily && !reviveUsed && lives == 0 }
+    var canRevive: Bool { phase == .gameOver && !mode.isFixedLength && !reviveUsed && lives == 0 }
 
     /// True when the reveal on screen is the last one before the game ends.
     var isLastReveal: Bool {
         guard case .revealed = phase else { return false }
-        return lives == 0 || (mode.isDaily && queue.isEmpty)
+        return lives == 0 || (mode.isFixedLength && queue.isEmpty)
     }
 
     var summary: GameSummary {
@@ -128,8 +144,8 @@ final class GameEngine {
             bestCombo = max(bestCombo, combo)
         } else {
             combo = 0
-            // The daily challenge always plays all its questions.
-            if !mode.isDaily { lives -= 1 }
+            // Daily challenges and stages always play all their questions.
+            if !mode.isFixedLength { lives -= 1 }
         }
         phase = .revealed(outcome)
     }
@@ -156,7 +172,7 @@ final class GameEngine {
         if queue.isEmpty { queue = pool.shuffled(using: &rng) }
         let round = queue.removeFirst()
         question = Question(round: round, images: round.images.shuffled(using: &rng))
-        timeLimit = Self.timeLimit(forQuestion: answeredCount)
+        timeLimit = timeRule(answeredCount)
         timeRemaining = timeLimit
         questionsStarted += 1
         phase = .playing

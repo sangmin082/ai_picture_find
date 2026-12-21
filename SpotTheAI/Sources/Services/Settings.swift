@@ -15,6 +15,8 @@ final class Settings {
         static let dailyScore = "dailyScore"
         static let dailyCorrect = "dailyCorrect"
         static let gamesPlayed = "gamesPlayed"
+        static let stageStars = "stageStars"
+        static let hearts = "hearts"
     }
 
     @ObservationIgnored private let defaults: UserDefaults
@@ -27,6 +29,9 @@ final class Settings {
     private(set) var dailyCorrect: Int
     /// Finished classic games, used to pace interstitial ads.
     private(set) var gamesPlayed: Int
+    /// Best stars per stage; index 0 is stage 1. Stages never played are missing or 0.
+    private(set) var stageStars: [Int]
+    private(set) var hearts: HeartBank
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
@@ -38,6 +43,52 @@ final class Settings {
         dailyScore = defaults.integer(forKey: Key.dailyScore)
         dailyCorrect = defaults.integer(forKey: Key.dailyCorrect)
         gamesPlayed = defaults.integer(forKey: Key.gamesPlayed)
+        stageStars = (defaults.array(forKey: Key.stageStars) as? [Int]) ?? []
+        hearts = defaults.data(forKey: Key.hearts)
+            .flatMap { try? JSONDecoder().decode(HeartBank.self, from: $0) } ?? HeartBank()
+    }
+
+    // MARK: Stages
+
+    func stars(for stage: Int) -> Int {
+        stageStars.indices.contains(stage - 1) ? stageStars[stage - 1] : 0
+    }
+
+    /// The furthest stage that can be played: one past the last cleared stage.
+    var unlockedStage: Int {
+        let cleared = stageStars.lastIndex { $0 > 0 }.map { $0 + 1 } ?? 0
+        return min(StageCatalog.count, cleared + 1)
+    }
+
+    var totalStars: Int { stageStars.reduce(0, +) }
+
+    /// Keeps the best result. Returns true when the stage was cleared for the first time.
+    @discardableResult
+    func recordStage(_ stage: Int, stars: Int) -> Bool {
+        guard stage >= 1, stage <= StageCatalog.count else { return false }
+        let previous = self.stars(for: stage)
+        guard stars > previous else { return false }
+        if stageStars.count < stage {
+            stageStars += Array(repeating: 0, count: stage - stageStars.count)
+        }
+        stageStars[stage - 1] = stars
+        defaults.set(stageStars, forKey: Key.stageStars)
+        return previous == 0
+    }
+
+    func spendHeart(at now: Date = .now) -> Bool {
+        let spent = hearts.spend(at: now)
+        saveHearts()
+        return spent
+    }
+
+    func addHearts(_ amount: Int, at now: Date = .now) {
+        hearts.add(amount, at: now)
+        saveHearts()
+    }
+
+    private func saveHearts() {
+        defaults.set(try? JSONEncoder().encode(hearts), forKey: Key.hearts)
     }
 
     func hasPlayedDaily(on dayKey: Int = DailyChallenge.dayKey()) -> Bool {
@@ -64,6 +115,10 @@ final class Settings {
             dailyCorrect = summary.correct
             defaults.set(dailyScore, forKey: Key.dailyScore)
             defaults.set(dailyCorrect, forKey: Key.dailyCorrect)
+            return false
+        case .stage:
+            gamesPlayed += 1
+            defaults.set(gamesPlayed, forKey: Key.gamesPlayed)
             return false
         case .classic:
             gamesPlayed += 1

@@ -2,6 +2,9 @@ import SwiftUI
 
 struct HomeView: View {
     let start: (GameMode) -> Void
+    let showStages: () -> Void
+    let showVersus: () -> Void
+    @State private var purchases = PurchaseManager.shared
     @State private var settings = Settings.shared
     @State private var showSettings = false
 
@@ -54,7 +57,7 @@ struct HomeView: View {
                 .foregroundStyle(Theme.ink)
                 .minimumScaleFactor(0.7)
                 .lineLimit(1)
-                .padding(.top, 28)
+                .padding(.top, 20)
             Text("가짜를 골라라")
                 .font(Theme.display(22))
                 .foregroundStyle(Theme.vermilion)
@@ -80,12 +83,30 @@ struct HomeView: View {
             Rule()
 
             VStack(spacing: 10) {
-                Button { start(.classic) } label: { Text("시작") }
-                    .buttonStyle(PrimaryButtonStyle())
-                    .accessibilityIdentifier("start")
+                Button(action: showStages) {
+                    HStack(spacing: 10) {
+                        Text("스테이지 \(settings.unlockedStage)")
+                        Spacer()
+                        HeartsBadge(unlimited: purchases.adsRemoved)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 4)
+                            .background(Theme.paper)
+                    }
+                    .padding(.horizontal, 16)
+                }
+                .buttonStyle(PrimaryButtonStyle())
+                .accessibilityIdentifier("stages")
+                HStack(spacing: 10) {
+                    Button { start(.classic) } label: { Text("무한 모드") }
+                        .buttonStyle(SecondaryButtonStyle())
+                        .accessibilityIdentifier("start")
+                    Button(action: showVersus) { Text("1:1 대전") }
+                        .buttonStyle(SecondaryButtonStyle())
+                        .accessibilityIdentifier("versus")
+                }
                 dailyButton
             }
-            .padding(.top, 20)
+            .padding(.top, 16)
 
             #if DEBUG
             if ContentStore.shared.usesPlaceholders {

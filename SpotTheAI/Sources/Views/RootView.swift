@@ -4,6 +4,9 @@ enum Screen: Hashable {
     case home
     case game(GameMode, id: UUID)
     case result(GameSummary, newBest: Bool)
+    case stages(selected: Int?)
+    case stageResult(GameSummary, stage: Int, stars: Int, firstClear: Bool)
+    case versus(demo: Bool)
 }
 
 struct RootView: View {
@@ -15,16 +18,35 @@ struct RootView: View {
             Theme.wall.ignoresSafeArea()
             switch screen {
             case .home:
-                HomeView(start: start)
+                HomeView(start: start,
+                         showStages: { screen = .stages(selected: nil) },
+                         showVersus: { screen = .versus(demo: false) })
                     .transition(.opacity)
             case .game(let mode, let id):
-                GameView(mode: mode, onFinish: finish, onQuit: { screen = .home })
+                GameView(mode: mode, onFinish: finish, onQuit: {
+                    if let stage = mode.stageNumber {
+                        screen = .stages(selected: stage)
+                    } else {
+                        screen = .home
+                    }
+                })
                     .id(id)
                     .transition(.opacity)
             case .result(let summary, let newBest):
                 ResultView(summary: summary, newBest: newBest,
                            playAgain: { start(.classic) },
                            goHome: { screen = .home })
+                    .transition(.opacity)
+            case .stages(let selected):
+                StageMapView(initial: selected, play: playStage, goHome: { screen = .home })
+                    .transition(.opacity)
+            case .stageResult(let summary, let stage, let stars, let firstClear):
+                StageResultView(summary: summary, stage: stage, stars: stars, firstClear: firstClear,
+                                playStage: playStage,
+                                showStages: { screen = .stages(selected: stage) })
+                    .transition(.opacity)
+            case .versus(let demo):
+                VersusView(demo: demo, goHome: { screen = .home })
                     .transition(.opacity)
             }
         }
@@ -49,7 +71,28 @@ struct RootView: View {
         screen = .game(mode, id: UUID())
     }
 
+    /// Starts a stage if it is unlocked and a heart is available; otherwise shows the stage list.
+    private func playStage(_ stage: Int) {
+        guard !ContentStore.shared.rounds.isEmpty else { return }
+        let unlimited = PurchaseManager.shared.adsRemoved
+        guard stage <= settings.unlockedStage, unlimited || settings.spendHeart() else {
+            screen = .stages(selected: min(stage, settings.unlockedStage))
+            return
+        }
+        screen = .game(.stage(stage), id: UUID())
+    }
+
     private func finish(_ summary: GameSummary) {
+        if let stage = summary.mode.stageNumber {
+            let stars = StageCatalog.stars(stage: stage, correct: summary.correct, total: summary.answered)
+            // A cleared stage gives the heart back.
+            if stars > 0, !PurchaseManager.shared.adsRemoved { settings.addHearts(1) }
+            let firstClear = settings.recordStage(stage, stars: stars)
+            settings.record(summary)
+            screen = .stageResult(summary, stage: stage, stars: stars, firstClear: firstClear)
+            AdsManager.shared.showInterstitialIfDue(gamesPlayed: settings.gamesPlayed)
+            return
+        }
         let newBest = settings.record(summary)
         GameCenter.shared.submit(summary)
         screen = .result(summary, newBest: newBest)
@@ -62,6 +105,15 @@ struct RootView: View {
         switch DebugOptions.screen {
         case "game", "reveal":
             screen = .game(.classic, id: UUID())
+        case "stages":
+            screen = .stages(selected: nil)
+        case "stageresult":
+            let sample = GameSummary(mode: .stage(7), score: 612, correct: 4, answered: 5, bestCombo: 3)
+            screen = .stageResult(sample, stage: 7, stars: 2, firstClear: true)
+        case "versus":
+            screen = .versus(demo: false)
+        case "versusgame":
+            screen = .versus(demo: true)
         case "result":
             let sample = GameSummary(mode: .classic, score: 2480, correct: 17, answered: 20, bestCombo: 9)
             screen = .result(sample, newBest: true)

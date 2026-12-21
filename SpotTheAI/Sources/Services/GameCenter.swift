@@ -35,6 +35,7 @@ final class GameCenter: NSObject, GKGameCenterControllerDelegate {
     }
 
     func submit(_ summary: GameSummary) {
+        guard summary.mode.stageNumber == nil else { return }
         submit(score: summary.score, to: summary.mode.isDaily ? Leaderboard.daily : Leaderboard.best)
     }
 

@@ -96,4 +96,48 @@ final class PlaythroughUITests: XCTestCase {
         XCTAssertTrue(element("next").waitForExistence(timeout: 14))
         XCTAssertEqual(score(), 0)
     }
+
+    func testClearAStage() {
+        let stages = element("stages")
+        XCTAssertTrue(stages.waitForExistence(timeout: 20))
+        stages.tap()
+        let play = element("stage-play")
+        XCTAssertTrue(play.waitForExistence(timeout: 5))
+        XCTAssertTrue(element("stage-1").exists)
+        play.tap()
+        for round in 1...5 {
+            let ai = element("tile-ai")
+            XCTAssertTrue(ai.waitForExistence(timeout: 5), "round \(round)")
+            ai.tap()
+            let next = element("next")
+            XCTAssertTrue(next.waitForExistence(timeout: 5))
+            next.tap()
+        }
+        let result = element("stage-result")
+        XCTAssertTrue(result.waitForExistence(timeout: 5))
+        XCTAssertEqual(result.label, "통과!")
+        // Stage 2 is now open.
+        element("stage-list").tap()
+        XCTAssertTrue(element("stage-2").waitForExistence(timeout: 5))
+        XCTAssertTrue(element("stage-2").isEnabled)
+        XCTAssertFalse(element("stage-3").isEnabled)
+    }
+
+    func testVersusAgainstTheBot() {
+        app.terminate()
+        app.launchArguments = ["-uitest", "1", "-screen", "versusgame", "-AppleLanguages", "(ko)", "-AppleLocale", "ko_KR"]
+        app.launch()
+        for round in 1...7 {
+            // The same tile stays on screen during the reveal, so wait for the counter to move on.
+            let progress = element("versus-progress")
+            let onRound = NSPredicate(format: "label == %@", "\(round) / 7")
+            let moved = XCTNSPredicateExpectation(predicate: onRound, object: progress)
+            XCTAssertEqual(XCTWaiter().wait(for: [moved], timeout: 12), .completed, "round \(round)")
+            pause(0.4)
+            element("tile-ai").tap()
+        }
+        let result = element("versus-result")
+        XCTAssertTrue(result.waitForExistence(timeout: 15))
+        XCTAssertEqual(result.label, "승리!")
+    }
 }
