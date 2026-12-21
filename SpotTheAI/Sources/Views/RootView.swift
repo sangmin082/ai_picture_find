@@ -5,6 +5,7 @@ enum Screen: Hashable {
     case game(GameMode, id: UUID)
     case result(GameSummary, newBest: Bool)
     case stages(selected: Int?)
+    case stagesDemo
     case stageResult(GameSummary, stage: Int, stars: Int, firstClear: Bool)
     case versus(demo: Bool)
 }
@@ -40,6 +41,9 @@ struct RootView: View {
             case .stages(let selected):
                 StageMapView(initial: selected, play: playStage, goHome: { screen = .home })
                     .transition(.opacity)
+            case .stagesDemo:
+                StageMapView(demoStars: [3, 3, 2, 3, 1, 3, 2, 3, 3, 2, 3, 1, 2],
+                             play: { _ in }, goHome: { screen = .home })
             case .stageResult(let summary, let stage, let stars, let firstClear):
                 StageResultView(summary: summary, stage: stage, stars: stars, firstClear: firstClear,
                                 playStage: playStage,
@@ -107,6 +111,8 @@ struct RootView: View {
             screen = .game(.classic, id: UUID())
         case "stages":
             screen = .stages(selected: nil)
+        case "stagesdemo":
+            screen = .stagesDemo
         case "stageresult":
             let sample = GameSummary(mode: .stage(7), score: 612, correct: 4, answered: 5, bestCombo: 3)
             screen = .stageResult(sample, stage: 7, stars: 2, firstClear: true)

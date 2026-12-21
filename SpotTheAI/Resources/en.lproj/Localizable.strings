@@ -136,3 +136,8 @@
 "내 점수" = "Your score";
 "상대 점수" = "Opponent's score";
 "다시 대전" = "Play Again";
+"제1전시실" = "Room 1";
+"제2전시실" = "Room 2";
+"제3전시실" = "Room 3";
+"특별전" = "Special Exhibition";
+"5문제 중 %lld개 이상" = "%lld OF 5 TO PASS";

@@ -1,3 +1,4 @@
+import ImageIO
 import UIKit
 
 /// Loads rounds.json and the bundled images (Resources/Content).
@@ -26,6 +27,23 @@ final class ContentStore {
         guard let url = Bundle.main.url(forResource: file, withExtension: nil, subdirectory: "Content/images"),
               let image = UIImage(contentsOfFile: url.path) else { return nil }
         cache.setObject(image, forKey: file as NSString)
+        return image
+    }
+
+    /// Small decoded copy for lists and the stage map; the full image is 1024 px.
+    func thumbnail(named file: String, maxPixel: Int = 240) -> UIImage? {
+        let key = "thumb-\(maxPixel)-\(file)" as NSString
+        if let hit = cache.object(forKey: key) { return hit }
+        let options: [CFString: Any] = [
+            kCGImageSourceCreateThumbnailFromImageAlways: true,
+            kCGImageSourceCreateThumbnailWithTransform: true,
+            kCGImageSourceThumbnailMaxPixelSize: maxPixel,
+        ]
+        guard let url = Bundle.main.url(forResource: file, withExtension: nil, subdirectory: "Content/images"),
+              let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+              let scaled = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary) else { return nil }
+        let image = UIImage(cgImage: scaled)
+        cache.setObject(image, forKey: key)
         return image
     }
 

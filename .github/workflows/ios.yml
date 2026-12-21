@@ -126,11 +126,11 @@ jobs:
               done
             done
           }
-          shoot "$SIM_UDID" screenshots "ko en" "home game reveal result settings credits stages stageresult versus versusgame"
+          shoot "$SIM_UDID" screenshots "ko en" "home game reveal result settings credits stages stagesdemo stageresult versus versusgame"
           if [ -n "$SMALL_UDID" ]; then
             xcrun simctl shutdown "$SIM_UDID" || true
             xcrun simctl boot "$SMALL_UDID" || true
-            shoot "$SMALL_UDID" screenshots/small "ko en" "home reveal result stages versus versusgame"
+            shoot "$SMALL_UDID" screenshots/small "ko en" "home reveal result stages stagesdemo versus versusgame"
           fi
 
       - uses: actions/upload-artifact@v4
