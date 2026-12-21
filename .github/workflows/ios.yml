@@ -126,7 +126,7 @@ jobs:
               done
             done
           }
-          shoot "$SIM_UDID" screenshots "ko en" "home game reveal result settings credits stages stagesdemo stageresult versus versusgame"
+          shoot "$SIM_UDID" screenshots "ko en" "home game reveal result settings credits stages stagesdemo stagestop stageresult versus versusgame"
           if [ -n "$SMALL_UDID" ]; then
             xcrun simctl shutdown "$SIM_UDID" || true
             xcrun simctl boot "$SMALL_UDID" || true

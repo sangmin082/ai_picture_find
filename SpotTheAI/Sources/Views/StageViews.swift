@@ -35,13 +35,14 @@ struct HeartsBadge: View {
 struct StarsRow: View {
     let stars: Int
     var size: CGFloat = 9
+    var empty: Color = Theme.ink.opacity(0.25)
 
     var body: some View {
         HStack(spacing: size * 0.2) {
             ForEach(0..<3, id: \.self) { index in
                 Image(systemName: index < stars ? "star.fill" : "star")
                     .font(.system(size: size))
-                    .foregroundStyle(index < stars ? Theme.vermilion : Theme.ink.opacity(0.25))
+                    .foregroundStyle(index < stars ? Theme.vermilion : empty)
             }
         }
         .accessibilityElement(children: .ignore)
@@ -99,24 +100,44 @@ struct StageMapView: View {
 
     // MARK: Map geometry
 
+    /// One floor of the museum. The visit starts at the entrance below the
+    /// first floor and climbs; the layout is drawn top-down, so rooms and
+    /// stages are laid out in reverse.
     private struct Room {
         let first: Int
         let last: Int
+        let floor: String
         let title: LocalizedStringKey
+        let wall: Color
+        let dark: Bool
+
+        var count: Int { last - first + 1 }
+        var text: Color { dark ? Theme.paper : Theme.ink }
+        var height: CGFloat { CGFloat(count) * StageMapView.rowHeight + StageMapView.plateHeight }
     }
 
     private static let rooms = [
-        Room(first: 1, last: 10, title: "제1전시실"),
-        Room(first: 11, last: 20, title: "제2전시실"),
-        Room(first: 21, last: 30, title: "제3전시실"),
-        Room(first: 31, last: StageCatalog.count, title: "특별전"),
+        Room(first: 1, last: 10, floor: "1F", title: "제1전시실",
+             wall: Theme.wall, dark: false),
+        Room(first: 11, last: 20, floor: "2F", title: "제2전시실",
+             wall: Color(red: 0.855, green: 0.875, blue: 0.812), dark: false),
+        Room(first: 21, last: 30, floor: "3F", title: "제3전시실",
+             wall: Color(red: 0.898, green: 0.812, blue: 0.769), dark: false),
+        Room(first: 31, last: StageCatalog.count, floor: "4F", title: "특별전",
+             wall: Color(red: 0.137, green: 0.125, blue: 0.114), dark: true),
     ]
-    private static let rowHeight: CGFloat = 98
-    private static let roomHeight: CGFloat = 78
+    fileprivate static let rowHeight: CGFloat = 98
+    /// Floor plate at the bottom of each room: floor number, name, stairs.
+    fileprivate static let plateHeight: CGFloat = 76
+    private static let roofHeight: CGFloat = 120
+    private static let entranceHeight: CGFloat = 96
     private static let frameSize: CGFloat = 70
-    private static let topInset: CGFloat = 4
     /// Frame plus the wall label under it.
     private static let labelledHeight: CGFloat = frameSize + 6 + 12
+
+    private static func room(of stage: Int) -> Room {
+        rooms.first { stage >= $0.first && stage <= $0.last } ?? rooms[0]
+    }
 
     /// Sideways position of a stage on the route, from -1 (left) to 1 (right).
     private static func sway(_ stage: Int) -> CGFloat {
@@ -124,142 +145,231 @@ struct StageMapView: View {
     }
 
     private static func swing(in width: CGFloat) -> CGFloat {
-        max(0, min(width / 2 - frameSize / 2 - 14, 118))
+        max(0, min(width / 2 - frameSize / 2 - 34, 112))
     }
 
     /// Vertical centre of a stage's frame inside the scrolling map.
     private static func centerY(_ stage: Int) -> CGFloat {
-        let roomsBefore = CGFloat(rooms.filter { $0.first <= stage }.count)
-        return topInset + roomsBefore * roomHeight + CGFloat(stage - 1) * rowHeight + (rowHeight - labelledHeight) / 2 + frameSize / 2
+        let own = room(of: stage)
+        let above = rooms.filter { $0.first > own.first }.reduce(CGFloat(0)) { $0 + $1.height }
+        return roofHeight + above + CGFloat(own.last - stage) * rowHeight
+            + (rowHeight - labelledHeight) / 2 + frameSize / 2
+    }
+
+    private static func point(_ stage: Int, in width: CGFloat) -> CGPoint {
+        CGPoint(x: width / 2 + sway(stage) * swing(in: width), y: centerY(stage))
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            HStack(spacing: 14) {
-                Button(action: goHome) {
-                    Image(systemName: "chevron.left")
-                        .font(.system(size: 18, weight: .light))
+            Group {
+                HStack(spacing: 14) {
+                    Button(action: goHome) {
+                        Image(systemName: "chevron.left")
+                            .font(.system(size: 18, weight: .light))
+                            .foregroundStyle(Theme.ink)
+                            .padding(.vertical, 8)
+                            .padding(.trailing, 6)
+                    }
+                    .accessibilityLabel(Text("홈으로"))
+                    .accessibilityIdentifier("stages-back")
+                    Spacer()
+                    HeartsBadge(unlimited: unlimited)
+                }
+                HStack(alignment: .firstTextBaseline) {
+                    Text("스테이지")
+                        .font(Theme.display(34))
                         .foregroundStyle(Theme.ink)
-                        .padding(.vertical, 8)
-                        .padding(.trailing, 6)
-                }
-                .accessibilityLabel(Text("홈으로"))
-                .accessibilityIdentifier("stages-back")
-                Spacer()
-                HeartsBadge(unlimited: unlimited)
-            }
-            HStack(alignment: .firstTextBaseline) {
-                Text("스테이지")
-                    .font(Theme.display(34))
-                    .foregroundStyle(Theme.ink)
-                Spacer()
-                HStack(spacing: 5) {
-                    Image(systemName: "star.fill")
-                        .font(.system(size: 11))
-                        .foregroundStyle(Theme.vermilion)
-                    Text(verbatim: "\(totalStars) / \(StageCatalog.count * 3)")
+                    Text(verbatim: Self.room(of: unlocked).floor)
                         .font(Theme.numeral(15))
-                        .foregroundStyle(Theme.muted)
+                        .foregroundStyle(Theme.vermilion)
+                    Spacer()
+                    HStack(spacing: 5) {
+                        Image(systemName: "star.fill")
+                            .font(.system(size: 11))
+                            .foregroundStyle(Theme.vermilion)
+                        Text(verbatim: "\(totalStars) / \(StageCatalog.count * 3)")
+                            .font(Theme.numeral(15))
+                            .foregroundStyle(Theme.muted)
+                    }
                 }
+                .padding(.top, 6)
+                .padding(.bottom, 14)
             }
-            .padding(.top, 6)
-            .padding(.bottom, 14)
-            Rule()
+            .padding(.horizontal, 20)
 
+            Rectangle().fill(Theme.ink).frame(height: 1)
             ScrollViewReader { proxy in
                 ScrollView(showsIndicators: false) {
                     map
                 }
                 .onAppear { proxy.scrollTo(selected, anchor: .center) }
             }
+            Rectangle().fill(Theme.ink).frame(height: 1)
 
-            Rule()
             panel
                 .padding(.top, 16)
+                .padding(.horizontal, 20)
         }
-        .padding(.horizontal, 20)
         .padding(.top, 8)
         .padding(.bottom, 12)
     }
 
+    /// Top to bottom: roof, 4F ... 1F, entrance. The visit runs the other way.
     private var map: some View {
         VStack(spacing: 0) {
-            ForEach(Self.rooms, id: \.first) { room in
-                roomHeader(room)
-                ForEach(room.first...room.last, id: \.self) { stage in
+            Color.clear.frame(height: Self.roofHeight)
+            ForEach(Self.rooms.reversed(), id: \.first) { room in
+                ForEach((room.first...room.last).reversed(), id: \.self) { stage in
                     GeometryReader { proxy in
-                        node(stage)
+                        node(stage, in: room)
                             .position(x: proxy.size.width / 2 + Self.sway(stage) * Self.swing(in: proxy.size.width),
                                       y: Self.rowHeight / 2)
                     }
                     .frame(height: Self.rowHeight)
                     .id(stage)
                 }
+                Color.clear.frame(height: Self.plateHeight)
+            }
+            Color.clear.frame(height: Self.entranceHeight)
+        }
+        .background(alignment: .top) {
+            ZStack(alignment: .top) {
+                building
+                route
             }
         }
-        .padding(.top, Self.topInset)
-        .padding(.bottom, 20)
-        .background(alignment: .top) { route }
     }
 
-    /// The walking route behind the frames: solid as far as the player has come, dotted beyond.
-    private var route: some View {
-        GeometryReader { proxy in
-            let width = proxy.size.width
-            let point: (Int) -> CGPoint = { stage in
-                CGPoint(x: width / 2 + Self.sway(stage) * Self.swing(in: width), y: Self.centerY(stage))
-            }
-            let line: (Int, Int) -> Path = { from, to in
-                var path = Path()
-                guard from < to else { return path }
-                path.move(to: point(from))
-                for stage in (from + 1)...to {
-                    let previous = point(stage - 1)
-                    let next = point(stage)
-                    let middle = (previous.y + next.y) / 2
-                    path.addCurve(to: next,
-                                  control1: CGPoint(x: previous.x, y: middle),
-                                  control2: CGPoint(x: next.x, y: middle))
+    /// Walls, floors and signs: everything behind the route and the frames.
+    private var building: some View {
+        VStack(spacing: 0) {
+            roof
+            ForEach(Self.rooms.reversed(), id: \.first) { room in
+                VStack(spacing: 0) {
+                    Spacer(minLength: 0)
+                    plate(room)
                 }
-                return path
+                .frame(height: room.height)
+                .frame(maxWidth: .infinity)
+                .background(room.wall)
             }
-            line(unlocked, StageCatalog.count)
-                .stroke(Theme.ink.opacity(0.28), style: StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: [1, 7]))
-            line(1, unlocked)
-                .stroke(Theme.ink.opacity(0.75), style: StrokeStyle(lineWidth: 1.5, lineCap: .round))
+            entrance
         }
     }
 
-    private func roomHeader(_ room: Room) -> some View {
-        let open = unlocked >= room.first
-        return VStack(spacing: 5) {
-            HStack(spacing: 12) {
-                Rectangle().fill(Theme.rule).frame(height: 1)
-                Text(room.title)
-                    .font(Theme.display(17))
-                    .foregroundStyle(open ? Theme.ink : Theme.muted)
-                    .fixedSize()
-                    .padding(.horizontal, 6)
-                    .background(Theme.wall)
-                Rectangle().fill(Theme.rule).frame(height: 1)
+    private var roof: some View {
+        let done = stars(StageCatalog.count) > 0
+        let top = Self.rooms[Self.rooms.count - 1]
+        return VStack(spacing: 8) {
+            Image(systemName: done ? "laurel.leading" : "sparkles")
+                .font(.system(size: 20, weight: .light))
+                .foregroundStyle(done ? Theme.vermilion : Theme.paper.opacity(0.5))
+            Text(done ? LocalizedStringKey("전관 관람 완료") : LocalizedStringKey("관람의 끝"))
+                .font(Theme.display(19))
+                .foregroundStyle(Theme.paper)
+            Text("별 \(StageCatalog.count * 3)개를 모두 모아 보세요")
+                .font(Theme.label)
+                .tracking(1.2)
+                .foregroundStyle(Theme.paper.opacity(0.55))
+        }
+        .frame(height: Self.roofHeight)
+        .frame(maxWidth: .infinity)
+        .background(top.wall)
+    }
+
+    private var entrance: some View {
+        VStack(spacing: 0) {
+            // Doorway the route starts from.
+            Rectangle().fill(Theme.ink).frame(width: 46, height: 3)
+            Spacer(minLength: 0)
+            HStack(spacing: 10) {
+                Image(systemName: "arrow.up")
+                    .font(.system(size: 13, weight: .semibold))
+                Text("입구")
+                    .font(Theme.display(19))
             }
-            Text("5문제 중 \(StageCatalog.required(for: room.first))개 이상")
+            .foregroundStyle(Theme.ink)
+            Text("아래에서 위로 올라가며 관람하세요")
                 .font(Theme.label)
                 .tracking(1.2)
                 .foregroundStyle(Theme.muted)
-                .padding(.horizontal, 8)
-                .padding(.vertical, 2)
-                .background(Theme.wall)
+                .padding(.top, 6)
+            Spacer(minLength: 0)
         }
-        .frame(height: Self.roomHeight)
+        .frame(height: Self.entranceHeight)
         .frame(maxWidth: .infinity)
+        .background(Theme.paper)
     }
 
-    private func node(_ stage: Int) -> some View {
+    /// Sign and floor line at the bottom of a room.
+    private func plate(_ room: Room) -> some View {
+        let open = unlocked >= room.first
+        return VStack(spacing: 0) {
+            HStack(alignment: .center, spacing: 12) {
+                Text(verbatim: room.floor)
+                    .font(Theme.numeral(30))
+                    .foregroundStyle(room.text.opacity(open ? 1 : 0.4))
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(room.title)
+                        .font(Theme.display(16))
+                        .foregroundStyle(room.text.opacity(open ? 1 : 0.5))
+                    Text("5문제 중 \(StageCatalog.required(for: room.first))개 이상")
+                        .font(Theme.label)
+                        .tracking(1.2)
+                        .foregroundStyle(room.text.opacity(0.5))
+                }
+                Spacer()
+                if !open {
+                    Image(systemName: "lock")
+                        .font(.system(size: 14, weight: .light))
+                        .foregroundStyle(room.text.opacity(0.4))
+                }
+                if room.first > 1 {
+                    Image(systemName: "stairs")
+                        .font(.system(size: 20, weight: .light))
+                        .foregroundStyle(room.text.opacity(open ? 0.8 : 0.35))
+                        .accessibilityHidden(true)
+                }
+            }
+            .padding(.horizontal, 20)
+            .frame(maxHeight: .infinity)
+            // Skirting board, then the floor slab.
+            Rectangle().fill(room.text.opacity(0.1)).frame(height: 5)
+            Rectangle().fill(Theme.ink).frame(height: 3)
+        }
+        .frame(height: Self.plateHeight)
+    }
+
+    /// The visitor's route: solid as far as the player has come, dotted beyond.
+    private var route: some View {
+        GeometryReader { proxy in
+            let width = proxy.size.width
+            let start = CGPoint(x: width / 2, y: Self.centerY(1) + Self.rowHeight / 2 + Self.plateHeight + 4)
+            ForEach(1...StageCatalog.count, id: \.self) { stage in
+                let from = stage == 1 ? start : Self.point(stage - 1, in: width)
+                let to = Self.point(stage, in: width)
+                let walked = stage <= unlocked
+                let room = Self.room(of: stage)
+                Path { path in
+                    let middle = (from.y + to.y) / 2
+                    path.move(to: from)
+                    path.addCurve(to: to,
+                                  control1: CGPoint(x: from.x, y: middle),
+                                  control2: CGPoint(x: to.x, y: middle))
+                }
+                .stroke(room.text.opacity(walked ? 0.75 : 0.3),
+                        style: StrokeStyle(lineWidth: 1.5, lineCap: .round, dash: walked ? [] : [1, 7]))
+            }
+        }
+    }
+
+    private func node(_ stage: Int, in room: Room) -> some View {
         let locked = stage > unlocked
         let cleared = stars(stage) > 0
         let isSelected = stage == selected
-        let isNext = stage == unlocked && !cleared
+        let isHere = stage == unlocked
+        let isNext = isHere && !cleared
         return Button {
             Feedback.shared.play(.tap)
             selected = stage
@@ -273,11 +383,11 @@ struct StageMapView: View {
                             .frame(width: Self.frameSize, height: Self.frameSize)
                             .clipped()
                     } else {
-                        (locked ? Theme.wall : Theme.paper)
+                        (locked ? room.wall : Theme.paper)
                         if locked {
                             Image(systemName: "lock")
                                 .font(.system(size: 15, weight: .light))
-                                .foregroundStyle(Theme.ink.opacity(0.28))
+                                .foregroundStyle(room.text.opacity(0.3))
                         } else {
                             Text(verbatim: "\(stage)")
                                 .font(Theme.numeral(28))
@@ -288,27 +398,37 @@ struct StageMapView: View {
                 .frame(width: Self.frameSize, height: Self.frameSize)
                 .overlay {
                     Rectangle().strokeBorder(
-                        isNext ? Theme.vermilion : Theme.ink.opacity(locked ? 0.18 : (isSelected ? 1 : 0.4)),
+                        isNext ? Theme.vermilion : room.text.opacity(locked ? 0.25 : (isSelected ? 1 : 0.45)),
                         style: StrokeStyle(lineWidth: isNext || isSelected ? 2.5 : 0.5, dash: locked ? [3, 3] : []))
                 }
-                .shadow(color: .black.opacity(locked ? 0 : 0.2), radius: 4, x: 0, y: 3)
+                .shadow(color: .black.opacity(locked ? 0 : 0.25), radius: 4, x: 0, y: 3)
                 .overlay(alignment: .topTrailing) {
                     if isNext {
                         Stamp(text: Text("도전"), size: 11)
                             .offset(x: 16, y: -9)
                     }
                 }
+                .overlay(alignment: .bottomLeading) {
+                    // The visitor stands at the furthest stage reached.
+                    if isHere {
+                        Image(systemName: "figure.walk")
+                            .font(.system(size: 22, weight: .regular))
+                            .foregroundStyle(Theme.vermilion)
+                            .offset(x: -26, y: 2)
+                            .accessibilityHidden(true)
+                    }
+                }
                 // Wall label under the frame.
                 HStack(spacing: 5) {
                     Text(verbatim: "No. \(stage)")
                         .font(.system(size: 10, weight: isSelected ? .bold : .regular))
-                        .foregroundStyle(locked ? Theme.ink.opacity(0.3) : (isSelected ? Theme.ink : Theme.muted))
-                    if cleared { StarsRow(stars: stars(stage), size: 8) }
+                        .foregroundStyle(room.text.opacity(locked ? 0.35 : (isSelected ? 1 : 0.6)))
+                    if cleared { StarsRow(stars: stars(stage), size: 8, empty: room.text.opacity(0.3)) }
                 }
                 .frame(height: 12)
             }
             .padding(.horizontal, 10)
-            .background(Theme.wall.opacity(0.001))
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .disabled(locked)

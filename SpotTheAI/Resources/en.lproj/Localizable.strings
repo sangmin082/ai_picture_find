@@ -141,3 +141,8 @@
 "제3전시실" = "Room 3";
 "특별전" = "Special Exhibition";
 "5문제 중 %lld개 이상" = "%lld OF 5 TO PASS";
+"전관 관람 완료" = "Every room visited";
+"관람의 끝" = "End of the visit";
+"별 %lld개를 모두 모아 보세요" = "COLLECT ALL %lld STARS";
+"입구" = "Entrance";
+"아래에서 위로 올라가며 관람하세요" = "THE VISIT CLIMBS FROM HERE";
