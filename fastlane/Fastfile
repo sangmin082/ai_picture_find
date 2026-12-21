@@ -10,6 +10,26 @@ def is_b64_key(key)
   !key.include?("BEGIN PRIVATE KEY")
 end
 
+# Internal TestFlight group that gets every build automatically, with the
+# account holder in it. Failures here are logged and never block the upload.
+def ensure_internal_testers(app)
+  name = "Internal"
+  group = app.get_beta_groups(filter: { name: name }).first
+  if group.nil?
+    group = app.create_beta_group(group_name: name, is_internal_group: true, has_access_to_all_builds: true)
+    UI.success("Created internal TestFlight group")
+  else
+    UI.message("Internal TestFlight group already exists")
+  end
+  owners = Spaceship::ConnectAPI::User.all.select { |u| Array(u.roles).include?("ACCOUNT_HOLDER") }
+  UI.important("No account holder found among App Store Connect users") if owners.empty?
+  testers = owners.map { |u| { email: u.username, firstName: u.first_name, lastName: u.last_name } }
+  Spaceship::ConnectAPI.post_bulk_beta_tester_assignments(beta_group_id: group.id, beta_testers: testers) unless testers.empty?
+  UI.success("Internal testers in group: #{testers.length}")
+rescue => e
+  UI.important("Could not set up internal testers: #{e.class}: #{e.message.lines.first}")
+end
+
 platform :ios do
   desc "Build with App Store signing and upload to TestFlight"
   lane :beta do
@@ -75,6 +95,7 @@ platform :ios do
     if app.nil?
       UI.important("No app record for #{APP_ID} yet. Create it in App Store Connect (+ > New App), then rerun. Upload skipped.")
     else
+      ensure_internal_testers(app)
       pilot(api_key: api_key, skip_waiting_for_build_processing: true)
     end
   end
