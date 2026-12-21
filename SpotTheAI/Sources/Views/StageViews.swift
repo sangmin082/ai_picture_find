@@ -156,6 +156,22 @@ struct StageMapView: View {
             + (rowHeight - labelledHeight) / 2 + frameSize / 2
     }
 
+    private static let mapID = "map"
+    private static var mapHeight: CGFloat {
+        roofHeight + rooms.reduce(CGFloat(0)) { $0 + $1.height } + entranceHeight
+    }
+
+    /// Scrolls so that a stage's frame sits in the middle of the visible map.
+    /// The map's size is known, so the position is computed instead of asking
+    /// for a row by its identity: `scrollTo` lines up the same relative point
+    /// of the content and of the viewport.
+    private func center(on stage: Int, viewport: CGFloat, with proxy: ScrollViewProxy) {
+        let range = Self.mapHeight - viewport
+        guard range > 0 else { return }
+        let fraction = min(1, max(0, (Self.centerY(stage) - viewport / 2) / range))
+        proxy.scrollTo(Self.mapID, anchor: UnitPoint(x: 0.5, y: fraction))
+    }
+
     private static func point(_ stage: Int, in width: CGFloat) -> CGPoint {
         CGPoint(x: width / 2 + sway(stage) * swing(in: width), y: centerY(stage))
     }
@@ -199,11 +215,22 @@ struct StageMapView: View {
             .padding(.horizontal, 20)
 
             Rectangle().fill(Theme.ink).frame(height: 1)
-            ScrollViewReader { proxy in
-                ScrollView(showsIndicators: false) {
-                    map
+            GeometryReader { viewport in
+                ScrollViewReader { proxy in
+                    ScrollView(showsIndicators: false) {
+                        map.id(Self.mapID)
+                    }
+                    // A new visitor starts at the entrance, at the bottom.
+                    .defaultScrollAnchor(.bottom)
+                    .onAppear {
+                        let height = viewport.size.height
+                        center(on: selected, viewport: height, with: proxy)
+                        // Once more after the first layout pass, which can ignore the request.
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) {
+                            center(on: selected, viewport: height, with: proxy)
+                        }
+                    }
                 }
-                .onAppear { proxy.scrollTo(selected, anchor: .center) }
             }
             Rectangle().fill(Theme.ink).frame(height: 1)
 
@@ -227,7 +254,6 @@ struct StageMapView: View {
                                       y: Self.rowHeight / 2)
                     }
                     .frame(height: Self.rowHeight)
-                    .id(stage)
                 }
                 Color.clear.frame(height: Self.plateHeight)
             }
