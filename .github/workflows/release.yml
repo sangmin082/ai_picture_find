@@ -6,12 +6,34 @@ name: Release (TestFlight)
 #   3. Replace the test AdMob IDs and the placeholder AI images (docs/release-checklist.md)
 on:
   workflow_dispatch:
+    inputs:
+      task:
+        description: "testflight = build and upload, store-setup = create leaderboards and in-app purchase"
+        type: choice
+        default: testflight
+        options: [testflight, store-setup]
 
 permissions:
   contents: read
 
 jobs:
+  store-setup:
+    if: inputs.task == 'store-setup'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create leaderboards and in-app purchase
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          pip install --quiet pyjwt cryptography
+          python3 scripts/asc_setup.py
+
   testflight:
+    if: inputs.task != 'store-setup'
     runs-on: macos-26
     timeout-minutes: 45
     steps:
