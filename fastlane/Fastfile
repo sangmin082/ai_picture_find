@@ -48,6 +48,7 @@ platform :ios do
 
     match(
       type: "appstore",
+      readonly: false,
       app_identifier: APP_ID,
       git_url: "https://github.com/#{ENV.fetch('GITHUB_REPOSITORY_OWNER')}/ios-certificates.git",
       api_key: api_key
