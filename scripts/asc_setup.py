@@ -6,6 +6,7 @@ Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (PEM text or base64 of it).
 """
 import base64
 import datetime
+import hashlib
 import json
 import os
 import sys
@@ -228,12 +229,12 @@ def in_app_purchase(app_id):
 
     def set_price():
         try:
-            cur = call("GET", f"/v2/inAppPurchases/{iid}/iapPriceSchedule/manualPrices", params={"limit": 1})
+            cur = call("GET", f"/v1/inAppPurchasePriceSchedules/{iid}/manualPrices", params={"limit": 1})
             if cur.get("data"):
                 print("     price already set, left as is")
                 return
-        except ApiError:
-            pass
+        except ApiError as e:
+            print(f"     could not read current price ({e})")
         points = call("GET", f"/v2/inAppPurchases/{iid}/pricePoints",
                       params={"filter[territory]": IAP_PRICE_TERRITORY, "limit": 8000})["data"]
         best = min(points, key=lambda p: abs(float(p["attributes"]["customerPrice"]) - IAP_PRICE))
@@ -260,6 +261,29 @@ def in_app_purchase(app_id):
                                            {"type": "territories", "id": t["id"]} for t in terr]}}}})
 
     step("set IAP availability", set_availability)
+    def upload_screenshot():
+        cur = call("GET", f"/v2/inAppPurchases/{iid}/appStoreReviewScreenshot")
+        if cur.get("data"):
+            print("     review screenshot already uploaded")
+            return
+        path = os.path.join(os.path.dirname(__file__), "..", "fastlane", "review", "iap-remove-ads.png")
+        blob = open(path, "rb").read()
+        made = call("POST", "/v1/inAppPurchaseAppStoreReviewScreenshots", {
+            "data": {"type": "inAppPurchaseAppStoreReviewScreenshots",
+                     "attributes": {"fileName": "iap-remove-ads.png", "fileSize": len(blob)},
+                     "relationships": {"inAppPurchaseV2": rel("inAppPurchases", iid)}}})["data"]
+        for op in made["attributes"]["uploadOperations"]:
+            req = urllib.request.Request(op["url"], method=op["method"],
+                                         data=blob[op["offset"]:op["offset"] + op["length"]])
+            for h in op.get("requestHeaders", []):
+                req.add_header(h["name"], h["value"])
+            urllib.request.urlopen(req, timeout=120).read()
+        call("PATCH", f"/v1/inAppPurchaseAppStoreReviewScreenshots/{made['id']}", {
+            "data": {"type": "inAppPurchaseAppStoreReviewScreenshots", "id": made["id"],
+                     "attributes": {"uploaded": True, "sourceFileChecksum": hashlib.md5(blob).hexdigest()}}})
+
+    step("upload IAP review screenshot", upload_screenshot)
+    time.sleep(20)
     final = step("read IAP state", lambda: call("GET", f"/v2/inAppPurchases/{iid}"))
     if final:
         print(f"     IAP state: {final['data']['attributes'].get('state')}")
