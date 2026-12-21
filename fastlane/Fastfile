@@ -24,7 +24,7 @@ def ensure_internal_testers(app)
   owners = Spaceship::ConnectAPI::User.all.select { |u| Array(u.roles).include?("ACCOUNT_HOLDER") }
   UI.important("No account holder found among App Store Connect users") if owners.empty?
   testers = owners.map { |u| { email: u.username, firstName: u.first_name, lastName: u.last_name } }
-  Spaceship::ConnectAPI.post_bulk_beta_tester_assignments(beta_group_id: group.id, beta_testers: testers) unless testers.empty?
+  testers.each { |t| Spaceship::ConnectAPI.post_beta_tester_assignment(beta_group_ids: [group.id], attributes: t) }
   UI.success("Internal testers in group: #{testers.length}")
 rescue => e
   UI.important("Could not set up internal testers: #{e.class}: #{e.message.lines.first}")
