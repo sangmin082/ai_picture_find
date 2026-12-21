@@ -118,6 +118,29 @@ def game_center(app_id):
         print("OK   Game Center already enabled")
     did = detail["id"]
 
+    def enable_on_version():
+        versions = call("GET", f"/v1/apps/{app_id}/appStoreVersions", params={"limit": 10})["data"]
+        editable = [v for v in versions if v["attributes"].get("appStoreState") in (
+            "PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED")]
+        if not editable:
+            raise ApiError("no editable App Store version")
+        vid = editable[0]["id"]
+        try:
+            cur = call("GET", f"/v1/appStoreVersions/{vid}/gameCenterAppVersion")
+            if cur.get("data"):
+                if not cur["data"]["attributes"].get("enabled"):
+                    call("PATCH", f"/v1/gameCenterAppVersions/{cur['data']['id']}", {
+                        "data": {"type": "gameCenterAppVersions", "id": cur["data"]["id"],
+                                 "attributes": {"enabled": True}}})
+                return
+        except ApiError:
+            pass
+        call("POST", "/v1/gameCenterAppVersions", {
+            "data": {"type": "gameCenterAppVersions",
+                     "relationships": {"appStoreVersion": rel("appStoreVersions", vid)}}})
+
+    step("enable Game Center on the app version", enable_on_version)
+
     existing = {}
     got = step("list leaderboards", lambda: call(
         "GET", f"/v1/gameCenterDetails/{did}/gameCenterLeaderboards", params={"limit": 200}))
@@ -141,7 +164,7 @@ def game_center(app_id):
             if lb["recurring"]:
                 attrs.update({
                     "recurrenceStartDate": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                    "recurrenceDuration": "P1D",
+                    "recurrenceDuration": "PT24H",
                     "recurrenceRule": "FREQ=DAILY;INTERVAL=1",
                 })
             made = step(f"create leaderboard {lb['id']}", lambda: call("POST", "/v1/gameCenterLeaderboards", {
@@ -162,6 +185,10 @@ def game_center(app_id):
                          "attributes": {"locale": locale, "name": name},
                          "relationships": {"gameCenterLeaderboard": rel("gameCenterLeaderboards", lid)}}}))
 
+        rels = step(f"list releases {lb['id']}", lambda: call(
+            "GET", f"/v1/gameCenterLeaderboards/{lid}/releases", params={"limit": 10}))
+        if rels and rels.get("data"):
+            continue
         step(f"add {lb['id']} to release", lambda: call("POST", "/v1/gameCenterLeaderboardReleases", {
             "data": {"type": "gameCenterLeaderboardReleases", "relationships": {
                 "gameCenterDetail": rel("gameCenterDetails", did),
