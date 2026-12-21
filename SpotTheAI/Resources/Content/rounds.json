@@ -1196,28 +1196,28 @@
    },
    "images": [
     {
-     "file": "h_436425.jpg",
+     "file": "h_436427.jpg",
      "isAI": false,
-     "title": "A Hare and Birds",
+     "title": "A Partridge and Small Game Birds",
      "artist": "Jan Fyt",
+     "date": "1650s",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436427"
+    },
+    {
+     "file": "h_436971.jpg",
+     "isAI": false,
+     "title": "The Flood Gate",
+     "artist": "Emile van Marcke",
      "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436425"
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436971"
     },
     {
-     "file": "h_436554.jpg",
+     "file": "h_437234.jpg",
      "isAI": false,
-     "title": "Bullfight in a Divided Ring",
-     "artist": "Goya (Francisco de Goya y Lucientes)",
-     "date": "ca. 1810",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436554"
-    },
-    {
-     "file": "h_437095.jpg",
-     "isAI": false,
-     "title": "Calling the Cows Home",
-     "artist": "Jean-François Millet",
-     "date": "ca. 1872",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/437095"
+     "title": "Dog Guarding Dead Game",
+     "artist": "Jean-Baptiste Oudry",
+     "date": "1753",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/437234"
     },
     {
      "isAI": true,
@@ -1234,20 +1234,20 @@
    },
    "images": [
     {
-     "file": "h_436062.jpg",
+     "file": "h_436064.jpg",
      "isAI": false,
-     "title": "Piping Shepherds",
+     "title": "Young Herdsmen with Cows",
      "artist": "Aelbert Cuyp",
-     "date": "ca. 1643–44",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/436062"
+     "date": "ca. 1655–60",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/436064"
     },
     {
-     "file": "h_438636.jpg",
+     "file": "h_438822.jpg",
      "isAI": false,
-     "title": "Cow in a Barn",
-     "artist": "Camille Corot",
-     "date": "",
-     "sourceURL": "https://www.metmuseum.org/art/collection/search/438636"
+     "title": "The Repast of the Lion",
+     "artist": "Henri Rousseau (le Douanier)",
+     "date": "ca. 1907",
+     "sourceURL": "https://www.metmuseum.org/art/collection/search/438822"
     },
     {
      "file": "h_782306.jpg",

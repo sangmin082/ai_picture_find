@@ -50,7 +50,11 @@ DETAIL_BELOW = 0.80
 def main() -> int:
     catalog_path = OUT / "catalog.json"
     catalog: list[dict] = json.loads(catalog_path.read_text()) if catalog_path.exists() else []
-    catalog = [e for e in catalog if e["category"] != CATEGORY]
+    # A work lives in one category only: the bundled file name is its object ID.
+    for e in catalog:
+        if e["id"] in WORKS and e["category"] != CATEGORY:
+            (OUT / e["file"]).unlink(missing_ok=True)
+    catalog = [e for e in catalog if e["id"] not in WORKS]
     (OUT / CATEGORY).mkdir(parents=True, exist_ok=True)
     for oid, crop in WORKS.items():
         r = get(f"{OBJECT}/{oid}")
