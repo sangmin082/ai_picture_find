@@ -3,7 +3,7 @@ import GoogleMobileAds
 import Observation
 import UIKit
 
-/// AdMob rewarded (revive) and interstitial (every third game) ads.
+/// AdMob rewarded (revive), interstitial (every third game) and banner ads.
 @MainActor
 @Observable
 final class AdsManager: NSObject, FullScreenContentDelegate {
@@ -14,11 +14,14 @@ final class AdsManager: NSObject, FullScreenContentDelegate {
     enum UnitID {
         static let rewarded = "ca-app-pub-3940256099942544/1712485313"
         static let interstitial = "ca-app-pub-3940256099942544/4411468910"
+        static let banner = "ca-app-pub-3940256099942544/2435281174"
     }
 
     static let interstitialEvery = 3
 
     private(set) var rewardedReady = false
+    /// True once the SDK is running; banners wait for it (and for the tracking prompt).
+    private(set) var sdkStarted = false
     @ObservationIgnored private var rewarded: RewardedAd?
     @ObservationIgnored private var interstitial: InterstitialAd?
     @ObservationIgnored private var started = false
@@ -31,6 +34,7 @@ final class AdsManager: NSObject, FullScreenContentDelegate {
         started = true
         _ = await ATTrackingManager.requestTrackingAuthorization()
         MobileAds.shared.start(completionHandler: { _ in })
+        sdkStarted = true
         loadRewarded()
         if !PurchaseManager.shared.adsRemoved { loadInterstitial() }
     }

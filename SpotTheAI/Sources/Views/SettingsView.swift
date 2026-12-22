@@ -36,7 +36,7 @@ struct SettingsView: View {
                         .disabled(purchases.isWorking)
                     }
                 } footer: {
-                    Text("광고 제거를 구매하면 전면 광고가 사라지고, 광고 없이 한 번 이어할 수 있어요.")
+                    Text("광고 제거를 구매하면 배너와 전면 광고가 사라지고, 광고 없이 한 번 이어할 수 있어요.")
                 }
                 Section("정보") {
                     NavigationLink("이미지 출처 및 라이선스", value: "credits")

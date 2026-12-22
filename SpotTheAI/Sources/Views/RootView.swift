@@ -19,6 +19,15 @@ struct RootView: View {
     ]
 
     @State private var screen: Screen = .home
+
+    /// Banner on the menu screens only, and never for players who bought Remove Ads.
+    private var showsBanner: Bool {
+        guard AdsManager.shared.sdkStarted, !PurchaseManager.shared.adsRemoved else { return false }
+        switch screen {
+        case .home, .stages, .result, .stageResult: return true
+        default: return false
+        }
+    }
     @State private var settings = Settings.shared
 
     var body: some View {
@@ -60,6 +69,9 @@ struct RootView: View {
                 VersusView(demo: demo, goHome: { screen = .home })
                     .transition(.opacity)
             }
+        }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if showsBanner { BannerSlot() }
         }
         .animation(.easeInOut(duration: 0.25), value: screen)
         .onAppear(perform: applyDebugScreen)

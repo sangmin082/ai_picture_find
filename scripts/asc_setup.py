@@ -37,8 +37,8 @@ LEADERBOARDS = [
     },
 ]
 IAP_TEXT = {
-    "ko": ("광고 제거", "전면 광고를 없애고 광고 없이 부활합니다."),
-    "en-US": ("Remove Ads", "No interstitials, and revive without an ad."),
+    "ko": ("광고 제거", "배너와 전면 광고를 없애고 광고 없이 부활합니다."),
+    "en-US": ("Remove Ads", "No banners or interstitials; revive without an ad."),
 }
 
 
