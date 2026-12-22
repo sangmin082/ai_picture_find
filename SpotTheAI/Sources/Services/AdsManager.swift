@@ -9,12 +9,18 @@ import UIKit
 final class AdsManager: NSObject, FullScreenContentDelegate {
     static let shared = AdsManager()
 
-    /// Google's public test unit IDs. Replace with the real IDs from the AdMob
-    /// console before release, together with GADApplicationIdentifier in project.yml.
+    /// Debug builds use Google's public test units, so development and CI never
+    /// count as traffic on the real ones. The app ID is GADApplicationIdentifier in project.yml.
     enum UnitID {
+        #if DEBUG
         static let rewarded = "ca-app-pub-3940256099942544/1712485313"
         static let interstitial = "ca-app-pub-3940256099942544/4411468910"
         static let banner = "ca-app-pub-3940256099942544/2435281174"
+        #else
+        static let rewarded = "ca-app-pub-1063542820867439/2486684531"
+        static let interstitial = "ca-app-pub-1063542820867439/5681346593"
+        static let banner = "ca-app-pub-1063542820867439/7911410769"
+        #endif
     }
 
     static let interstitialEvery = 3

@@ -11,8 +11,8 @@
 | 항목 | 현재 값 | 위치 |
 | --- | --- | --- |
 | 번들 ID | `com.aipicturefind.game` | `project.yml` |
-| AdMob 앱 ID | Google 샘플 ID | `project.yml` `GADApplicationIdentifier` |
-| 보상형·전면·배너 광고 단위 ID | Google 테스트 ID | `Sources/Services/AdsManager.swift` |
+| AdMob 앱 ID | 실제 ID | `project.yml` `GADApplicationIdentifier` |
+| 보상형·전면·배너 광고 단위 ID | 릴리스: 실제 ID, 디버그: Google 테스트 ID | `Sources/Services/AdsManager.swift` |
 | 광고 제거 상품 ID | `com.aipicturefind.game.removeads` | `PurchaseManager.swift` |
 | 리더보드 ID | `…game.highscore`, `…game.daily` | `GameCenter.swift` |
 
@@ -32,9 +32,11 @@ API로 할 수 없어 App Store Connect 웹에서 직접 하는 것:
 - [ ] "심사에 추가" > "심사 제출"
 
 ## AdMob
-- [ ] AdMob 콘솔에서 앱과 광고 단위(보상형, 전면, 배너) 생성 후 ID 교체
-- [ ] `SKAdNetworkItems` 를 Google 최신 목록으로 갱신
+- [x] 실제 앱 ID(`project.yml`)와 광고 단위 ID 3개(보상형, 전면, 배너: `AdsManager.swift`).
+      디버그 빌드는 Google 테스트 ID를 쓴다.
+- [x] `SKAdNetworkItems` 를 Google 목록(50개)으로 갱신
 - [ ] 유럽 배포 시 UMP 동의 양식 추가 (현재는 ATT 팝업만 구현)
+- [ ] AdMob 콘솔에서 앱을 App Store 앱과 연결 (출시 후), 결제 정보 입력
 
 ## 스크린샷·미리보기
 CI(`iOS build`)가 푸시마다 아티팩트로 만든다. 실제 AI 이미지로 라운드를 다시 만든 뒤의 것을 쓴다.
