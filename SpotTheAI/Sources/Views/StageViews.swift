@@ -188,7 +188,8 @@ struct StageMapView: View {
     private func center(on stage: Int, viewport: CGFloat, with proxy: ScrollViewProxy) {
         let range = Self.mapHeight - viewport
         guard range > 0 else { return }
-        let fraction = min(1, max(0, (Self.centerY(stage) - viewport / 2) / range))
+        // The first stages are shown together with the front door below them.
+        let fraction = stage <= 2 ? 1 : min(1, max(0, (Self.centerY(stage) - viewport / 2) / range))
         proxy.scrollTo(Self.mapID, anchor: UnitPoint(x: 0.5, y: fraction))
     }
 
@@ -461,7 +462,6 @@ struct StageMapView: View {
                     if locked {
                         // Not on show yet: still under its dust sheet.
                         Image("MapFrameVeiled")
-                            .opacity(room.dark ? 0.8 : 1)
                     } else if cleared, let file = paintings[stage - 1],
                               let image = ContentStore.shared.thumbnail(named: file) {
                         Image(uiImage: image)
@@ -489,7 +489,7 @@ struct StageMapView: View {
                     // The visitor stands at the furthest stage reached.
                     if isHere {
                         Image("MapVisitor")
-                            .offset(x: -30, y: 10)
+                            .offset(x: -33, y: 10)
                             .accessibilityHidden(true)
                     }
                 }
@@ -506,7 +506,8 @@ struct StageMapView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .disabled(locked)
+        // Not `.disabled`: that would grey out the drawing of the covered frame.
+        .allowsHitTesting(!locked)
         .accessibilityLabel(Text("스테이지 \(stage)"))
         .accessibilityIdentifier("stage-\(stage)")
     }
