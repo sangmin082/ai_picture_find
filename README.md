@@ -10,6 +10,7 @@ SwiftUI · iOS 17+ · 세로 고정 · 백엔드 없음.
 | `scripts/fetch_human.py` | Met Museum Open Access API에서 퍼블릭 도메인 회화 수집 |
 | `scripts/build_rounds.py` | 사람 그림 3장 + AI 1장을 묶어 `rounds.json` 생성 |
 | `scripts/fetch_cats.py` | 고양이 카테고리 전용: 직접 고른 작품을 고양이 중심으로 잘라 수집 |
+| `scripts/draw_map_art.py`, `scripts/render_map_art.js` | 스테이지 지도 일러스트(액자, 관람객, 계단, 입구, 지붕, 소품)를 그려 에셋으로 내보냄 |
 | `scripts/categories.py` | 11개 카테고리 정의, 기본 힌트 |
 | `scripts/exclude_ids.txt` | 검수에서 제외한 작품 ID (카테고리 불일치, 액자·여백 노출 등) |
 | `content/human/catalog.json` | 수집한 작품의 제목·작가·연도·출처 URL (이미지 원본은 git 제외) |

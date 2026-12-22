@@ -11,6 +11,13 @@ enum Screen: Hashable {
 }
 
 struct RootView: View {
+    /// Progress shown by the map's screenshot states.
+    private static let demoStars: [String: [Int]] = [
+        "stagesfloor": Array(repeating: 3, count: 10),
+        "stagestop": Array(repeating: 3, count: 33),
+        "stagesroof": Array(repeating: 3, count: StageCatalog.count),
+    ]
+
     @State private var screen: Screen = .home
     @State private var settings = Settings.shared
 
@@ -42,7 +49,7 @@ struct RootView: View {
                 StageMapView(initial: selected, play: playStage, goHome: { screen = .home })
                     .transition(.opacity)
             case .stagesDemo:
-                StageMapView(demoStars: DebugOptions.screen == "stagestop" ? Array(repeating: 3, count: 33) : [3, 3, 2, 3, 1, 3, 2, 3, 3, 2, 3, 1, 2],
+                StageMapView(demoStars: Self.demoStars[DebugOptions.screen ?? ""] ?? [3, 3, 2, 3, 1, 3, 2, 3, 3, 2, 3, 1, 2],
                              play: { _ in }, goHome: { screen = .home })
             case .stageResult(let summary, let stage, let stars, let firstClear):
                 StageResultView(summary: summary, stage: stage, stars: stars, firstClear: firstClear,
@@ -111,7 +118,7 @@ struct RootView: View {
             screen = .game(.classic, id: UUID())
         case "stages":
             screen = .stages(selected: nil)
-        case "stagesdemo", "stagestop":
+        case "stagesdemo", "stagestop", "stagesfloor", "stagesroof":
             screen = .stagesDemo
         case "stageresult":
             let sample = GameSummary(mode: .stage(7), score: 612, correct: 4, answered: 5, bestCombo: 3)

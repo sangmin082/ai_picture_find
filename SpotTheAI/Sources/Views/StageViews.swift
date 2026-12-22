@@ -110,6 +110,12 @@ struct StageMapView: View {
         let title: LocalizedStringKey
         let wall: Color
         let dark: Bool
+        /// Drawings hung between the frames, bottom to top, and the one standing on the floor.
+        let wallProps: [String]
+        let floorProp: String
+
+        /// Light line work on the dark wall.
+        func art(_ name: String) -> String { dark ? name + "Dark" : name }
 
         var count: Int { last - first + 1 }
         var text: Color { dark ? Theme.paper : Theme.ink }
@@ -118,22 +124,36 @@ struct StageMapView: View {
 
     private static let rooms = [
         Room(first: 1, last: 10, floor: "1F", title: "제1전시실",
-             wall: Theme.wall, dark: false),
+             wall: Theme.wall, dark: false,
+             wallProps: ["MapWindow", "MapSconce", "MapClock"], floorProp: "MapPalm"),
         Room(first: 11, last: 20, floor: "2F", title: "제2전시실",
-             wall: Color(red: 0.855, green: 0.875, blue: 0.812), dark: false),
+             wall: Color(red: 0.855, green: 0.875, blue: 0.812), dark: false,
+             wallProps: ["MapBust", "MapSconce", "MapVase"], floorProp: "MapPlinth"),
         Room(first: 21, last: 30, floor: "3F", title: "제3전시실",
-             wall: Color(red: 0.898, green: 0.812, blue: 0.769), dark: false),
+             wall: Color(red: 0.898, green: 0.812, blue: 0.769), dark: false,
+             wallProps: ["MapClock", "MapWindow", "MapVase"], floorProp: "MapStanchions"),
         Room(first: 31, last: StageCatalog.count, floor: "4F", title: "특별전",
-             wall: Color(red: 0.137, green: 0.125, blue: 0.114), dark: true),
+             wall: Color(red: 0.137, green: 0.125, blue: 0.114), dark: true,
+             wallProps: ["MapSconce", "MapBust", "MapWindow", "MapVase", "MapClock"], floorProp: "MapBench"),
     ]
-    fileprivate static let rowHeight: CGFloat = 98
+    fileprivate static let rowHeight: CGFloat = 110
     /// Floor plate at the bottom of each room: floor number, name, stairs.
-    fileprivate static let plateHeight: CGFloat = 76
-    private static let roofHeight: CGFloat = 120
-    private static let entranceHeight: CGFloat = 96
-    private static let frameSize: CGFloat = 70
+    fileprivate static let plateHeight: CGFloat = 96
+    private static let roofHeight: CGFloat = 214
+    private static let entranceHeight: CGFloat = 186
+    /// The frame drawings are this size, with a square opening for the painting.
+    private static let frameSize: CGFloat = 84
+    private static let openingSize: CGFloat = 56
+    private static let sky = Color(red: 0.863, green: 0.902, blue: 0.894)
+    private static let stone = Color(red: 0.741, green: 0.706, blue: 0.635)
     /// Frame plus the wall label under it.
-    private static let labelledHeight: CGFloat = frameSize + 6 + 12
+    private static let labelledHeight: CGFloat = frameSize + 2 + 12
+
+    /// Which frame a finished stage hangs in. The ebony one would vanish on the dark wall.
+    private static func frameArt(_ stage: Int, dark: Bool) -> String {
+        let frames = dark ? ["MapFrameGilt", "MapFrameWood"] : ["MapFrameGilt", "MapFrameWood", "MapFrameEbony"]
+        return frames[(stage * 7) % frames.count]
+    }
 
     private static func room(of stage: Int) -> Room {
         rooms.first { stage >= $0.first && stage <= $0.last } ?? rooms[0]
@@ -262,6 +282,7 @@ struct StageMapView: View {
         .background(alignment: .top) {
             ZStack(alignment: .top) {
                 building
+                props
                 route
             }
         }
@@ -286,28 +307,39 @@ struct StageMapView: View {
 
     private var roof: some View {
         let done = stars(StageCatalog.count) > 0
-        let top = Self.rooms[Self.rooms.count - 1]
-        return VStack(spacing: 8) {
-            Image(systemName: done ? "laurel.leading" : "sparkles")
-                .font(.system(size: 20, weight: .light))
-                .foregroundStyle(done ? Theme.vermilion : Theme.paper.opacity(0.5))
+        return VStack(spacing: 0) {
+            Spacer(minLength: 0)
             Text(done ? LocalizedStringKey("전관 관람 완료") : LocalizedStringKey("관람의 끝"))
                 .font(Theme.display(19))
-                .foregroundStyle(Theme.paper)
+                .foregroundStyle(done ? Theme.vermilion : Theme.ink)
             Text("별 \(StageCatalog.count * 3)개를 모두 모아 보세요")
                 .font(Theme.label)
                 .tracking(1.2)
-                .foregroundStyle(Theme.paper.opacity(0.55))
+                .foregroundStyle(Theme.muted)
+                .padding(.top, 6)
+            Spacer(minLength: 0)
+            Image("MapRoof")
+                .accessibilityHidden(true)
+                .background(alignment: .bottom) {
+                    // The parapet carries on to both edges of the screen.
+                    Rectangle().fill(Self.stone)
+                        .frame(width: 2000, height: 6)
+                        .overlay(alignment: .top) { Rectangle().fill(Theme.ink).frame(height: 1.3) }
+                        .padding(.bottom, 4)
+                }
+            Rectangle().fill(Theme.ink).frame(height: 2)
         }
         .frame(height: Self.roofHeight)
         .frame(maxWidth: .infinity)
-        .background(top.wall)
+        .background(Self.sky)
+        .clipped()
     }
 
     private var entrance: some View {
         VStack(spacing: 0) {
-            // Doorway the route starts from.
-            Rectangle().fill(Theme.ink).frame(width: 46, height: 3)
+            // Street front: the door, its steps and the bay trees.
+            Image("MapEntrance")
+                .accessibilityHidden(true)
             Spacer(minLength: 0)
             HStack(spacing: 10) {
                 Image(systemName: "arrow.up")
@@ -328,6 +360,25 @@ struct StageMapView: View {
         .background(Theme.paper)
     }
 
+    /// Windows, lamps and sculpture on the stretches of wall the route leaves free.
+    private var props: some View {
+        GeometryReader { proxy in
+            let width = proxy.size.width
+            ForEach(Self.rooms, id: \.first) { room in
+                let spots = (room.first..<room.last).filter { abs(Self.sway($0) + Self.sway($0 + 1)) > 1.5 }
+                ForEach(Array(spots.enumerated()), id: \.element) { index, stage in
+                    let side: CGFloat = Self.sway(stage) > 0 ? -1 : 1
+                    Image(room.art(room.wallProps[index % room.wallProps.count]))
+                        .opacity(unlocked >= room.first ? 1 : 0.45)
+                        .position(x: width / 2 + side * Self.swing(in: width),
+                                  y: (Self.centerY(stage) + Self.centerY(stage + 1)) / 2)
+                }
+            }
+        }
+        .accessibilityHidden(true)
+        .allowsHitTesting(false)
+    }
+
     /// Sign and floor line at the bottom of a room.
     private func plate(_ room: Room) -> some View {
         let open = unlocked >= room.first
@@ -345,20 +396,25 @@ struct StageMapView: View {
                         .tracking(1.2)
                         .foregroundStyle(room.text.opacity(0.5))
                 }
-                Spacer()
-                if !open {
-                    Image(systemName: "lock")
-                        .font(.system(size: 14, weight: .light))
-                        .foregroundStyle(room.text.opacity(0.4))
+                Spacer(minLength: 4)
+                // A closed floor is roped off; an open one shows what stands in the room.
+                ViewThatFits(in: .horizontal) {
+                    HStack(alignment: .bottom, spacing: 10) {
+                        Image(room.art(open ? room.floorProp : "MapStanchions"))
+                        if room.last < StageCatalog.count { Image(room.art("MapStairs")) }
+                    }
+                    if room.last < StageCatalog.count {
+                        Image(room.art("MapStairs"))
+                    } else {
+                        Image(room.art(open ? room.floorProp : "MapStanchions"))
+                    }
                 }
-                if room.first > 1 {
-                    Image(systemName: "stairs")
-                        .font(.system(size: 20, weight: .light))
-                        .foregroundStyle(room.text.opacity(open ? 0.8 : 0.35))
-                        .accessibilityHidden(true)
-                }
+                .opacity(open ? 1 : 0.6)
+                .frame(maxHeight: .infinity, alignment: .bottom)
+                .accessibilityHidden(true)
             }
-            .padding(.horizontal, 20)
+            .padding(.leading, 20)
+            .padding(.trailing, 12)
             .frame(maxHeight: .infinity)
             // Skirting board, then the floor slab.
             Rectangle().fill(room.text.opacity(0.1)).frame(height: 5)
@@ -371,7 +427,7 @@ struct StageMapView: View {
     private var route: some View {
         GeometryReader { proxy in
             let width = proxy.size.width
-            let start = CGPoint(x: width / 2, y: Self.centerY(1) + Self.rowHeight / 2 + Self.plateHeight + 4)
+            let start = CGPoint(x: width / 2, y: Self.mapHeight - Self.entranceHeight + 10)
             ForEach(1...StageCatalog.count, id: \.self) { stage in
                 let from = stage == 1 ? start : Self.point(stage - 1, in: width)
                 let to = Self.point(stage, in: width)
@@ -400,47 +456,40 @@ struct StageMapView: View {
             Feedback.shared.play(.tap)
             selected = stage
         } label: {
-            VStack(spacing: 6) {
+            VStack(spacing: 2) {
                 ZStack {
-                    if cleared, let file = paintings[stage - 1], let image = ContentStore.shared.thumbnail(named: file) {
+                    if locked {
+                        // Not on show yet: still under its dust sheet.
+                        Image("MapFrameVeiled")
+                            .opacity(room.dark ? 0.8 : 1)
+                    } else if cleared, let file = paintings[stage - 1],
+                              let image = ContentStore.shared.thumbnail(named: file) {
                         Image(uiImage: image)
                             .resizable()
                             .scaledToFill()
-                            .frame(width: Self.frameSize, height: Self.frameSize)
+                            .frame(width: Self.openingSize + 2, height: Self.openingSize + 2)
                             .clipped()
+                        Image(Self.frameArt(stage, dark: room.dark))
                     } else {
-                        (locked ? room.wall : Theme.paper)
-                        if locked {
-                            Image(systemName: "lock")
-                                .font(.system(size: 15, weight: .light))
-                                .foregroundStyle(room.text.opacity(0.3))
-                        } else {
-                            Text(verbatim: "\(stage)")
-                                .font(Theme.numeral(28))
-                                .foregroundStyle(Theme.ink)
-                        }
+                        Image("MapFrameNext")
+                        Text(verbatim: "\(stage)")
+                            .font(Theme.numeral(26))
+                            .foregroundStyle(Theme.ink)
                     }
                 }
                 .frame(width: Self.frameSize, height: Self.frameSize)
-                .overlay {
-                    Rectangle().strokeBorder(
-                        isNext ? Theme.vermilion : room.text.opacity(locked ? 0.25 : (isSelected ? 1 : 0.45)),
-                        style: StrokeStyle(lineWidth: isNext || isSelected ? 2.5 : 0.5, dash: locked ? [3, 3] : []))
-                }
-                .shadow(color: .black.opacity(locked ? 0 : 0.25), radius: 4, x: 0, y: 3)
+                .scaleEffect(isSelected ? 1.07 : 1)
                 .overlay(alignment: .topTrailing) {
                     if isNext {
                         Stamp(text: Text("도전"), size: 11)
-                            .offset(x: 16, y: -9)
+                            .offset(x: 12, y: -4)
                     }
                 }
                 .overlay(alignment: .bottomLeading) {
                     // The visitor stands at the furthest stage reached.
                     if isHere {
-                        Image(systemName: "figure.walk")
-                            .font(.system(size: 22, weight: .regular))
-                            .foregroundStyle(Theme.vermilion)
-                            .offset(x: -26, y: 2)
+                        Image("MapVisitor")
+                            .offset(x: -30, y: 10)
                             .accessibilityHidden(true)
                     }
                 }
