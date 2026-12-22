@@ -17,14 +17,19 @@
 | 리더보드 ID | `…game.highscore`, `…game.daily` | `GameCenter.swift` |
 
 ## App Store Connect
-- [ ] 앱 등록 (기본 언어 한국어, 영어 현지화 이름 "Spot the AI")
-- [ ] Game Center 사용 설정, 리더보드 2개 생성
-  - `com.aipicturefind.game.highscore`: 일반(Classic), 높은 점수 순
-  - `com.aipicturefind.game.daily`: 반복(Recurring), 매일 초기화
-- [ ] 인앱 구매: 비소모성 `com.aipicturefind.game.removeads`
-- [ ] 개인정보 처리방침 URL: `docs/privacy-policy.md`
-- [ ] 앱 개인정보 설문: AdMob 수집 항목(기기 ID, 광고 데이터, 진단) 신고, 추적 사용 "예"
-- [ ] 연령 등급 설문 (고전 회화만 사용, 누드·폭력 주제는 수집 단계에서 제외)
+Actions > "Release (TestFlight)" 의 `store-setup`, `store-listing` 작업이 API로 입력한다.
+- [x] 앱 등록, Game Center 리더보드 2개, 인앱 구매 `com.aipicturefind.game.removeads` (₩2,200)
+- [x] 이름·부제·설명·키워드·홍보 문구 (ko, en-US): `fastlane/metadata`
+- [x] 스크린샷 6.9인치 6장 (ko, en-US): `fastlane/screenshots`
+- [x] 카테고리 게임(퀴즈, 퍼즐), 연령 등급 설문, 콘텐츠 권리, 저작권, 심사 메모, 빌드 연결
+- [x] 가격 무료, 판매 지역 144곳 (EEA·영국·스위스 제외: 광고 동의 양식(UMP)이 아직 없음)
+- [x] 개인정보 처리방침 URL: `docs/privacy-policy.md` (GitHub 공개 페이지)
+
+API로 할 수 없어 App Store Connect 웹에서 직접 하는 것:
+- [ ] 앱 개인정보(App Privacy) 설문
+- [ ] 심사 연락처 (이름, 전화번호, 이메일)
+- [ ] 버전 페이지 "앱 내 구입 및 구독" 에서 광고 제거 상품 선택
+- [ ] "심사에 추가" > "심사 제출"
 
 ## AdMob
 - [ ] AdMob 콘솔에서 앱과 광고 단위(보상형, 전면) 생성 후 ID 교체

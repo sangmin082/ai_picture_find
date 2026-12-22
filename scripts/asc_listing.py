@@ -228,7 +228,13 @@ def version(app_id):
         except ApiError:
             detail = None
         attrs = {"notes": REVIEW_NOTES, "demoAccountRequired": False}
-        if detail:
+        if detail and detail["attributes"].get("notes") == REVIEW_NOTES:
+            print("     notes already saved")
+        elif detail and not detail["attributes"].get("contactEmail"):
+            # Changing the notes needs the contact fields, which are filled in by hand.
+            raise ApiError("notes differ, but the review contact must be entered in App Store Connect first")
+        elif detail:
+            attrs = {"notes": REVIEW_NOTES}
             call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}", {"data": {
                 "type": "appStoreReviewDetails", "id": detail["id"], "attributes": attrs}})
         else:
