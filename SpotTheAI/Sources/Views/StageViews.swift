@@ -52,6 +52,13 @@ struct StarsRow: View {
 
 /// The stage mode as a walk through a museum: a winding route past one frame
 /// per stage, grouped into rooms. Cleared stages have their painting hung.
+/// Shows a stage's frame as drawn, whether or not it can be tapped yet.
+private struct FrameButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label.opacity(configuration.isPressed ? 0.7 : 1)
+    }
+}
+
 struct StageMapView: View {
     let play: (Int) -> Void
     let goHome: () -> Void
@@ -505,9 +512,9 @@ struct StageMapView: View {
             .padding(.horizontal, 10)
             .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
-        // Not `.disabled`: that would grey out the drawing of the covered frame.
-        .allowsHitTesting(!locked)
+        // The plain style would grey out the drawing of a covered frame.
+        .buttonStyle(FrameButtonStyle())
+        .disabled(locked)
         .accessibilityLabel(Text("스테이지 \(stage)"))
         .accessibilityIdentifier("stage-\(stage)")
     }
