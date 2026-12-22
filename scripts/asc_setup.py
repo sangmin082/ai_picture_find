@@ -83,7 +83,7 @@ def call(method, path, body=None, params=None):
             text = "; ".join(f"{x.get('code')}: {x.get('detail')}" for x in errs) or text
         except ValueError:
             pass
-        raise ApiError(f"{method} {path} -> {e.code} {text[:600]}")
+        raise ApiError(f"{method} {path} -> {e.code} {text[:6000]}")
 
 
 def rel(kind, ident):

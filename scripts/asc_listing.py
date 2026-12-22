@@ -13,6 +13,7 @@ Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (PEM text or base64 of it).
 """
 import datetime
 import hashlib
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -42,7 +43,10 @@ AGE_RATING = {
     "advertising": True,
 }
 AGE_RATING_SKIP = {"kidsAgeBand", "ageRatingOverride", "ageRatingOverrideV2", "koreaAgeRatingOverride",
-                   "developerAgeRatingInfoUrl", "seventeenPlus"}
+                   "developerAgeRatingInfoUrl", "seventeenPlus", "gracRatingClassificationNumber"}
+AGE_RATING_YES_NO = {"advertising", "gambling", "lootBox", "parentalControls", "ageAssurance",
+                     "healthOrWellnessTopics", "messagingAndChat", "unrestrictedWebAccess", "userGeneratedContent",
+                     "sharedLocation", "socialMedia", "socialMediaAgeRestricted", "datingAndRelationships"}
 
 REVIEW_NOTES = """No account or login is needed.
 
@@ -102,28 +106,31 @@ def app_info(app_id):
 
     def age_rating():
         decl = call("GET", f"/v1/appInfos/{info_id}/ageRatingDeclaration")["data"]
-        problems = []
-        for key in decl["attributes"]:
-            if key in AGE_RATING_SKIP:
-                continue
-            # Questions are either a frequency or yes/no; the API does not say which, so try both.
-            wanted = [AGE_RATING[key]] if key in AGE_RATING else ["NONE", False]
-            for value in wanted:
-                try:
-                    call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}", {"data": {
-                        "type": "ageRatingDeclarations", "id": decl["id"], "attributes": {key: value}}})
-                    break
-                except ApiError as e:
-                    last = str(e)
-            else:
-                problems.append(f"{key}: {last[-160:]}")
+        # Every question has to be answered in one request. Each is either a frequency
+        # ("NONE") or yes/no (false); the API does not say which, so start from a guess
+        # and switch the ones it rejects.
+        answers = {k: (False if k in AGE_RATING_YES_NO else "NONE")
+                   for k in decl["attributes"] if k not in AGE_RATING_SKIP}
+        answers.update({k: v for k, v in AGE_RATING.items() if k in answers})
+        for _ in range(8):
+            try:
+                call("PATCH", f"/v1/ageRatingDeclarations/{decl['id']}", {"data": {
+                    "type": "ageRatingDeclarations", "id": decl["id"], "attributes": answers}})
+                break
+            except ApiError as e:
+                wrong = re.findall(r"not a valid value for the attribute '(\w+)'\.?( Expected one of)?", str(e))
+                fixable = [(k, enum) for k, enum in wrong if k in answers and k not in AGE_RATING]
+                if not fixable:
+                    raise ApiError(str(e)[:900])
+                for key, enum in fixable:
+                    answers[key] = "NONE" if enum else False
+        else:
+            raise ApiError("could not find accepted answers")
         after = call("GET", f"/v1/appInfos/{info_id}/ageRatingDeclaration")["data"]["attributes"]
         print("     " + ", ".join(f"{k}={v}" for k, v in sorted(after.items()) if v not in (None, "NONE", False)))
         unanswered = [k for k, v in after.items() if v is None and k not in AGE_RATING_SKIP]
         if unanswered:
-            print("     unanswered: " + ", ".join(unanswered))
-        if problems:
-            raise ApiError("; ".join(problems)[:500])
+            raise ApiError("unanswered: " + ", ".join(unanswered))
     step("age rating questionnaire", age_rating)
 
 
