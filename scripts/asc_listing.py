@@ -10,9 +10,11 @@ Still done by hand in App Store Connect (the API has no endpoint, or it is perso
   - adding the in-app purchase to the version, and "Add for Review"
 
 Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (PEM text or base64 of it).
+     REVIEW_PHONE (optional, "+82 10 ..."): sets the review contact; REVIEW_EMAIL (optional)
+     overrides the account holder's address.
 """
-import datetime
 import hashlib
+import os
 import re
 import sys
 import urllib.request
@@ -47,6 +49,9 @@ AGE_RATING_SKIP = {"kidsAgeBand", "ageRatingOverride", "ageRatingOverrideV2", "k
 AGE_RATING_YES_NO = {"advertising", "gambling", "lootBox", "parentalControls", "ageAssurance",
                      "healthOrWellnessTopics", "messagingAndChat", "unrestrictedWebAccess", "userGeneratedContent",
                      "sharedLocation", "socialMedia", "socialMediaAgeRestricted", "datingAndRelationships"}
+
+COPYRIGHT = "2026 Lipsy Studio"
+REVIEW_CONTACT = ("Lipsy", "Studio")      # first and last name shown to App Review
 
 REVIEW_NOTES = """No account or login is needed.
 
@@ -167,15 +172,9 @@ def version(app_id):
     print(f"     version {ver['attributes']['versionString']}")
 
     def copyright_line():
-        owners = call("GET", "/v1/users", params={"filter[roles]": "ACCOUNT_HOLDER"})["data"]
-        if not owners:
-            raise ApiError("no account holder found")
-        a = owners[0]["attributes"]
-        name = " ".join(x for x in (a.get("firstName"), a.get("lastName")) if x)
         call("PATCH", f"/v1/appStoreVersions/{ver_id}", {"data": {
-            "type": "appStoreVersions", "id": ver_id,
-            "attributes": {"copyright": f"{datetime.date.today().year} {name}"}}})
-    step("copyright (account holder's name)", copyright_line)
+            "type": "appStoreVersions", "id": ver_id, "attributes": {"copyright": COPYRIGHT}}})
+    step(f"copyright: {COPYRIGHT}", copyright_line)
 
     existing = by_locale(call("GET", f"/v1/appStoreVersions/{ver_id}/appStoreVersionLocalizations")["data"])
     for locale in LOCALES:
@@ -222,26 +221,37 @@ def version(app_id):
         print(f"     build {builds[0]['attributes']['version']}")
     step("attach the newest build", build)
 
-    def review_notes():
+    def review_detail():
         try:
             detail = call("GET", f"/v1/appStoreVersions/{ver_id}/appStoreReviewDetail").get("data")
         except ApiError:
             detail = None
         attrs = {"notes": REVIEW_NOTES, "demoAccountRequired": False}
-        if detail and detail["attributes"].get("notes") == REVIEW_NOTES:
-            print("     notes already saved")
+        phone = os.environ.get("REVIEW_PHONE", "").strip()
+        if phone:
+            # The phone number comes from a repository secret: this repository is public.
+            email = os.environ.get("REVIEW_EMAIL", "").strip()
+            if not email:
+                owners = call("GET", "/v1/users", params={"filter[roles]": "ACCOUNT_HOLDER"})["data"]
+                if not owners:
+                    raise ApiError("no account holder found for the contact e-mail")
+                email = owners[0]["attributes"]["username"]
+            attrs.update(contactFirstName=REVIEW_CONTACT[0], contactLastName=REVIEW_CONTACT[1],
+                         contactEmail=email, contactPhone=phone)
         elif detail and not detail["attributes"].get("contactEmail"):
-            # Changing the notes needs the contact fields, which are filled in by hand.
-            raise ApiError("notes differ, but the review contact must be entered in App Store Connect first")
-        elif detail:
-            attrs = {"notes": REVIEW_NOTES}
+            if detail["attributes"].get("notes") == REVIEW_NOTES:
+                print("     notes already saved; contact not set (no REVIEW_PHONE secret)")
+                return
+            raise ApiError("the review contact must be set before the notes can change (REVIEW_PHONE secret)")
+        if detail:
             call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}", {"data": {
                 "type": "appStoreReviewDetails", "id": detail["id"], "attributes": attrs}})
         else:
             call("POST", "/v1/appStoreReviewDetails", {"data": {
                 "type": "appStoreReviewDetails", "attributes": attrs,
                 "relationships": {"appStoreVersion": rel("appStoreVersions", ver_id)}}})
-    step("review notes", review_notes)
+        print("     contact " + ("saved" if phone else "not set (no REVIEW_PHONE secret)"))
+    step("review notes and contact", review_detail)
 
 
 def pricing(app_id):
