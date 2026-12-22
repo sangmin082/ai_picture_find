@@ -1,9 +1,10 @@
 Four paintings hang on the wall. Three were painted centuries ago. One was made by AI.
 Pick the fake before the clock runs out.
 
-• A game takes a minute or two
-You have three lives. The time for each round shrinks from 10 seconds down to 4.
-Answer several in a row for combo points.
+• 50 stages, one museum floor at a time
+Start at the front door and climb through the galleries to the roof. Each stage is five
+rounds; pass it and the painting goes up in its frame, with up to three stars.
+A stage costs one heart, which you get back when you pass. Hearts refill every 20 minutes.
 
 • Learn what gives AI away
 After each answer the AI image gets stamped and a one-line note tells you where to look.
@@ -12,7 +13,14 @@ A few games in, you start noticing the fingers, the shadows and the perspective.
 • Real masterpieces
 Every human-made painting is a public-domain work from The Metropolitan Museum of Art
 Open Access collection: portraits, landscapes, still lifes, flowers, seascapes, cities,
-interiors, horses, animals and myth. Long-press a painting to see its title and artist.
+interiors, horses, cats, animals and myth. Long-press a painting to see its title and artist.
+
+• Endless mode
+You have three lives. The time for each round shrinks from 10 seconds down to 4.
+Answer several in a row for combo points.
+
+• 1-on-1 match
+Create a room code, give it to a friend and play the same seven rounds. (Requires Game Center)
 
 • Daily Challenge
 The same ten rounds for everyone, once a day. Compare scores on the leaderboard.
@@ -20,4 +28,4 @@ The same ten rounds for everyone, once a day. Compare scores on the leaderboard.
 • Share your result
 Send friends a card that says how many AI images you caught.
 
-Contains ads. A one-time purchase removes full-screen ads.
+Contains ads. A one-time purchase removes full-screen ads and the heart limit.
