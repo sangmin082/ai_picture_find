@@ -539,27 +539,56 @@ def palm(name: str, ink: str = INK) -> Sketch:
 
 
 def plinth(name: str, ink: str = INK) -> Sketch:
-    """Small bronze on a stone plinth."""
-    s = Sketch(name, 46, 74, ink)
-    s.ellipse(23, 70.5, 17, 2.2, fill=INK, stroke=False, off=(0, 0), fop=0.15)
-    s.rect(11, 36, 24, 32, fill=STONE, w=1.3)
-    s.rect(8, 32, 30, 5, fill=STONE_DARK, w=1.2)
-    s.rect(8, 65, 30, 4, fill=STONE_DARK, w=1.2)
-    s.hatch([(25, 38), (35, 38), (35, 64), (25, 64)], spacing=2.6, angle=-45, op=0.35)
-    s.rect(16, 44, 12, 7, fill=PAPER, w=0.7)
-    s.line((18, 46.5), (26, 46.8), w=0.5, over=0)
-    s.line((18, 48.8), (24, 49), w=0.5, over=0)
-    # horse figure
-    bronze = "#6f7d5c"
-    s.blob([(12, 20), (16, 15), (25, 15.5), (31, 13), (33, 17), (31, 22), (25, 23), (17, 23)], fill=bronze, w=1.2,
-           jit=0.3)
-    s.blob([(29, 15), (30, 8), (34, 4), (38, 7), (40, 11), (37, 12), (35, 10), (34, 16)], fill=bronze, w=1.2,
-           jit=0.3)
-    for x0, x1 in ((15, 13.5), (19, 20), (27, 26), (30.5, 32)):
-        s.line((x0, 22), (x1, 32), w=1.6, over=0.2, color=bronze)
-        s.line((x0, 22), (x1, 32), w=0.6, over=0.2)
-    s.blob([(12, 20), (8, 23), (7.5, 28)], closed=False, w=1.2, jit=0.3)
-    s.line((36.5, 7.2), (36.8, 7.6), w=1.0, over=0)
+    """Bronze horse, one foreleg raised, on a stone plinth."""
+    s = Sketch(name, 58, 82, ink)
+    bronze, deep = "#7c8a66", "#56634a"
+    s.ellipse(29, 78.5, 21, 2.4, fill=INK, stroke=False, off=(0, 0), fop=0.15)
+    # plinth
+    s.rect(14, 47, 30, 27, fill=STONE, w=1.3)
+    s.rect(10, 42, 38, 5, fill=STONE_DARK, w=1.2)
+    s.rect(10, 73, 38, 4.5, fill=STONE_DARK, w=1.2)
+    s.hatch([(31, 48), (44, 48), (44, 73), (31, 73)], spacing=2.6, angle=-45, op=0.35)
+    s.rect(19, 54, 14, 8, fill=PAPER, w=0.7)
+    s.line((21, 57), (31, 57.3), w=0.5, over=0)
+    s.line((21, 59.6), (28, 59.8), w=0.5, over=0)
+    # bronze base
+    s.rect(11, 38.5, 35, 3.5, fill=deep, w=1.1)
+    # far-side legs, darker
+    s.blob([(20.5, 24.5), (23.8, 25.5), (22.8, 30.5), (24.2, 34), (23.8, 38), (21.6, 38), (21.8, 34.5), (20.4, 31)],
+           fill=deep, w=1.0, jit=0.2)
+    s.blob([(37.5, 22), (40, 22), (43.6, 26.2), (42.2, 29.4), (42.6, 32.6), (40.6, 32.8), (40.2, 29.2), (41, 27),
+            (37.6, 25.2)], fill=deep, w=1.0, jit=0.2)
+    # tail, falling clear of the hocks
+    s.blob([(16.4, 16.6), (12.4, 17.6), (9.6, 22), (9, 28), (10.2, 33), (12, 31), (12, 26), (13.4, 22), (16, 20)],
+           fill=deep, w=1.1, jit=0.25)
+    s.blob([(13.6, 19.4), (11.4, 24), (10.8, 30)], closed=False, w=0.6, jit=0.2)
+    # barrel: croup, belly, chest
+    s.blob([(34, 15.2), (28, 16.6), (21, 15), (16.6, 17.4), (15.4, 22.6), (19.6, 26), (28, 27.2), (35.6, 25.8),
+            (39.4, 21.6), (38.8, 17.4)], fill=bronze, w=1.3, jit=0.25)
+    # near-side legs: hind leg bends back at the hock, foreleg stands straight
+    s.blob([(16.2, 22), (21.4, 24.4), (19.6, 29.6), (19.2, 31.4), (20.2, 35), (20, 38), (17.6, 38), (17.6, 35),
+            (16.2, 31), (16.6, 28.4), (15.4, 25.6)], fill=bronze, w=1.1, jit=0.2)
+    s.blob([(34.4, 24.4), (37.8, 24.6), (37.2, 30.6), (37.4, 34.4), (37.6, 38), (35.2, 38), (35.4, 34.4),
+            (34.8, 30.6)], fill=bronze, w=1.1, jit=0.2)
+    for hx in (18.8, 36.4, 22.7):
+        s.wash([(hx - 1.5, 36.4), (hx + 1.5, 36.4), (hx + 1.7, 38.2), (hx - 1.7, 38.2)], INK, off=(0, 0), op=0.55)
+    s.wash([(40.4, 31.2), (42.8, 31), (43, 33), (40.4, 33.2)], INK, off=(0, 0), op=0.55)
+    # arched neck and head
+    s.blob([(33.6, 15.8), (36.4, 9.6), (40, 5), (42.2, 4.2), (44.4, 6.2), (46.4, 9.4), (49.6, 13.2), (49.2, 15.2),
+            (47, 15.6), (44.6, 13.2), (43, 12.8), (41.8, 16.4), (39.6, 20.6), (36, 19.6)],
+           fill=bronze, w=1.3, jit=0.2)
+    s.blob([(41.4, 4.8), (42.2, 1.4), (43.6, 4.6)], fill=bronze, w=1.0, jit=0.15)       # ear
+    s.dab(45.2, 9, 0.8, INK)                                                              # eye
+    s.line((48.4, 13.6), (48.8, 14), w=0.9, over=0)                                       # nostril
+    s.blob([(46.6, 15.2), (47.8, 14.6), (49, 14.8)], closed=False, w=0.6, jit=0.1)       # mouth
+    # mane down the crest
+    for (x, y), (dx, dy) in (((40.2, 4.6), (-2.6, 2.2)), ((38.6, 6.6), (-2.8, 2.4)), ((37.2, 8.8), (-2.8, 2.6)),
+                             ((36, 11), (-2.6, 2.8)), ((34.8, 13.4), (-2.2, 2.6))):
+        s.blob([(x, y), (x + dx * 0.6, y + dy * 0.3), (x + dx, y + dy)], closed=False, w=1.0, jit=0.2)
+    # modelling: shadow under the belly and on the quarters, light along the back
+    s.hatch([(17, 21.5), (38.5, 21.5), (36, 26), (28, 27.2), (19.6, 26)], spacing=2.2, angle=-50, op=0.4)
+    s.blob([(22, 17.2), (27, 18.2), (32, 17.4)], closed=False, w=0.8, color=PAPER, jit=0.2)
+    s.blob([(38.8, 9), (37.6, 12)], closed=False, w=0.8, color=PAPER, jit=0.2)
     return s
 
 

@@ -292,6 +292,7 @@ struct StageMapView: View {
                 building
                 props
                 route
+                signs
             }
         }
     }
@@ -311,6 +312,18 @@ struct StageMapView: View {
             }
             entrance
         }
+    }
+
+    /// The floor signs again, in front of the route.
+    private var signs: some View {
+        VStack(spacing: 0) {
+            Color.clear.frame(height: Self.roofHeight)
+            ForEach(Self.rooms.reversed(), id: \.first) { room in
+                plate(room, front: true)
+                    .frame(height: room.height, alignment: .bottom)
+            }
+        }
+        .allowsHitTesting(false)
     }
 
     private var roof: some View {
@@ -388,22 +401,29 @@ struct StageMapView: View {
     }
 
     /// Sign and floor line at the bottom of a room.
-    private func plate(_ room: Room) -> some View {
+    ///
+    /// The route is drawn over the building, so the sign is laid out a second
+    /// time in front of it (`front`), on a patch of wall: the line passes
+    /// behind the lettering instead of through it.
+    private func plate(_ room: Room, front: Bool = false) -> some View {
         let open = unlocked >= room.first
         return VStack(spacing: 0) {
             HStack(alignment: .center, spacing: 12) {
-                Text(verbatim: room.floor)
-                    .font(Theme.numeral(30))
-                    .foregroundStyle(room.text.opacity(open ? 1 : 0.4))
-                VStack(alignment: .leading, spacing: 3) {
-                    Text(room.title)
-                        .font(Theme.display(16))
-                        .foregroundStyle(room.text.opacity(open ? 1 : 0.5))
-                    Text("5문제 중 \(StageCatalog.required(for: room.first))개 이상")
-                        .font(Theme.label)
-                        .tracking(1.2)
-                        .foregroundStyle(room.text.opacity(0.5))
+                HStack(alignment: .center, spacing: 12) {
+                    Text(verbatim: room.floor)
+                        .font(Theme.numeral(30))
+                        .foregroundStyle(room.text.opacity(open ? 1 : 0.4))
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(room.title)
+                            .font(Theme.display(16))
+                            .foregroundStyle(room.text.opacity(open ? 1 : 0.5))
+                        Text("5문제 중 \(StageCatalog.required(for: room.first))개 이상")
+                            .font(Theme.label)
+                            .tracking(1.2)
+                            .foregroundStyle(room.text.opacity(0.5))
+                    }
                 }
+                .background { if front { room.wall.padding(-7) } }
                 Spacer(minLength: 4)
                 // A closed floor is roped off; an open one shows what stands in the room.
                 ViewThatFits(in: .horizontal) {
@@ -417,7 +437,7 @@ struct StageMapView: View {
                         Image(room.art(open ? room.floorProp : "MapStanchions"))
                     }
                 }
-                .opacity(open ? 1 : 0.6)
+                .opacity(front ? 0 : (open ? 1 : 0.6))
                 .frame(maxHeight: .infinity, alignment: .bottom)
                 .accessibilityHidden(true)
             }
@@ -425,10 +445,11 @@ struct StageMapView: View {
             .padding(.trailing, 12)
             .frame(maxHeight: .infinity)
             // Skirting board, then the floor slab.
-            Rectangle().fill(room.text.opacity(0.1)).frame(height: 5)
-            Rectangle().fill(Theme.ink).frame(height: 3)
+            Rectangle().fill(room.text.opacity(front ? 0 : 0.1)).frame(height: 5)
+            Rectangle().fill(Theme.ink.opacity(front ? 0 : 1)).frame(height: 3)
         }
         .frame(height: Self.plateHeight)
+        .accessibilityHidden(front)
     }
 
     /// The visitor's route: solid as far as the player has come, dotted beyond.
@@ -508,6 +529,10 @@ struct StageMapView: View {
                     if cleared { StarsRow(stars: stars(stage), size: 8, empty: room.text.opacity(0.3)) }
                 }
                 .frame(height: 12)
+                // A patch of wall behind the label keeps the route from running through it.
+                .padding(.horizontal, 5)
+                .background(room.wall)
+                .zIndex(-1)
             }
             .padding(.horizontal, 10)
             .contentShape(Rectangle())
