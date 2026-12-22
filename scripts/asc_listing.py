@@ -228,7 +228,11 @@ def version(app_id):
             detail = None
         attrs = {"notes": REVIEW_NOTES, "demoAccountRequired": False}
         phone = os.environ.get("REVIEW_PHONE", "").strip()
-        if phone:
+        borrowed = None if phone else contact_from_another_app(app_id)
+        if borrowed:
+            attrs.update(borrowed)
+            phone = borrowed["contactPhone"]
+        elif phone:
             # The phone number comes from a repository secret: this repository is public.
             email = os.environ.get("REVIEW_EMAIL", "").strip()
             if not email:
@@ -250,8 +254,27 @@ def version(app_id):
             call("POST", "/v1/appStoreReviewDetails", {"data": {
                 "type": "appStoreReviewDetails", "attributes": attrs,
                 "relationships": {"appStoreVersion": rel("appStoreVersions", ver_id)}}})
-        print("     contact " + ("saved" if phone else "not set (no REVIEW_PHONE secret)"))
+        print("     contact " + ("copied from another app of this account" if borrowed
+                             else "saved" if phone else "not set"))
     step("review notes and contact", review_detail)
+
+
+def contact_from_another_app(app_id):
+    """The review contact already entered for another app of this account. Never printed."""
+    keys = ("contactFirstName", "contactLastName", "contactEmail", "contactPhone")
+    for app in call("GET", "/v1/apps", params={"limit": 200})["data"]:
+        if app["id"] == app_id:
+            continue
+        try:
+            versions = call("GET", f"/v1/apps/{app['id']}/appStoreVersions", params={"limit": 3})["data"]
+            for v in versions:
+                detail = call("GET", f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail").get("data")
+                a = (detail or {}).get("attributes") or {}
+                if all(a.get(k) for k in keys):
+                    return {k: a[k] for k in keys}
+        except ApiError:
+            continue
+    return None
 
 
 def pricing(app_id):
